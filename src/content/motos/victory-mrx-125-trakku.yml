@@ -1,0 +1,37 @@
+id: "victory-mrx-125-trakku"
+slug: "victory-mrx-125-trakku"
+marca: "Victory"
+modelo: "MRX 125 Trakku"
+nombre_completo: "Victory MRX 125 Trakku"
+tipo: "Doble Propósito"
+anio: 2027
+cilindraje: 124.7
+potencia_hp: 9.7
+potencia_rpm: 7500
+torque_nm: 9.2
+torque_rpm: 6000
+peso_kg: 117
+base_peso: "en seco"
+altura_asiento_mm: 840
+capacidad_tanque_l: 11
+alimentacion: "Carburador"
+encendido: "CDI"
+arranque: "Eléctrico y pedal"
+transmision: "Manual de 5 velocidades"
+combustible: "Gasolina corriente"
+freno_delantero: "Disco de 267 mm, CBS"
+freno_trasero: "Disco"
+llanta_delantero: "90/90 R19"
+llanta_trasero: "110/90 R17"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Monoamortiguador"
+precio_cop: 8290000
+actualizado: "2026-12-08"
+descripcion: "Los 124,7 cc sitúan a la MRX junto a otras 125, pero su asiento de 840 mm y su rueda delantera de 19 pulgadas la distinguen de una urbana. Frente a la X1, son 70 mm más de altura y siete litros más de tanque. Ese cambio cuenta cuando alternas un trayecto rural con muchas paradas en ciudad."
+pros:
+  - "Tanque de 11 litros y arranque alternativo por pedal."
+contras:
+  - "El asiento de 840 mm puede dificultar moverla hacia atrás en un parqueadero inclinado."
+fuentes:
+  - nombre: "Auteco · Victory MRX 125 Trakku"
+    url: "https://www.auteco.com.co/moto-victory-mrx-125-trakku/p"

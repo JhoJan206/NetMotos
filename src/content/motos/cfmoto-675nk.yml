@@ -1,0 +1,34 @@
+id: "cfmoto-675nk"
+slug: "cfmoto-675nk"
+marca: "CFMOTO"
+modelo: "675NK"
+nombre_completo: "CFMOTO 675NK"
+anio: 2027
+tipo: "Naked"
+motor: "3 cilindros en línea, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 674
+potencia_hp: 90
+potencia_rpm: 11000
+torque_nm: 68
+torque_rpm: 8250
+peso_kg: 189
+base_peso: "en vacío"
+altura_asiento_mm: 810
+suspension_delantera: "Horquilla invertida de 41 mm ajustable en precarga, compresión y rebote KYB"
+suspension_trasera: "Monoamortiguador ajustable en precarga y rebote KYB"
+freno_delantero: "Doble disco de 300 mm, cuatro pistones J.JUAN"
+freno_trasero: "Disco de 240 mm de un pistón J.JUAN"
+llanta_delantero: "120/70 R17"
+llanta_trasero: "180/55 R17"
+abs: "Doble canal"
+precio_cop: 49990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "La 675NK y la 675SR-R comparten el dato que suele encabezar la comparación, 90 HP. También coinciden en los 810 mm de asiento. Si la usarás para desplazamientos diarios, pide las cotizaciones de la llanta trasera 180/55 y del primer servicio junto con la del vehículo."
+pros:
+  - "Horquilla KYB con ajustes de precarga, compresión y rebote."
+contras:
+  - "El neumático trasero de 180 mm exige presupuestar un repuesto de otra medida que el de una 450NK."
+fuentes:
+  - nombre: "CFMOTO Colombia · 675NK"
+    url: "https://cfmotocolombia.com/motos-cfmotos/675nk/"

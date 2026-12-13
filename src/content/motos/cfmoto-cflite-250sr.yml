@@ -1,0 +1,35 @@
+id: "cfmoto-cflite-250sr"
+slug: "cfmoto-cflite-250sr"
+marca: "CFMOTO"
+modelo: "CFLITE 250SR"
+nombre_completo: "CFMOTO CFLITE 250SR"
+anio: 2027
+tipo: "Deportiva"
+motor: "Monocilíndrico, refrigeración líquida, DOHC"
+cilindraje: 249
+potencia_hp: 27.5
+potencia_rpm: 9750
+torque_nm: 22
+torque_rpm: 7250
+capacidad_tanque_l: 12
+peso_kg: 165
+base_peso: "en vacío"
+altura_asiento_mm: 765
+suspension_delantera: "Horquilla telescópica con recorrido de 120 mm"
+suspension_trasera: "Monoamortiguador central hidráulico de resorte"
+freno_delantero: "Disco único de 292 mm cuatro pistones"
+freno_trasero: "Disco de 220 mm de un pistón"
+llanta_delantero: "110/70 R17"
+llanta_trasero: "140/60 R17"
+abs: "Doble canal"
+precio_cop: 16490000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "La 250SR y la 250NK comparten los 27,5 HP. La diferencia que se nota antes de encenderlas está en el asiento. En la carenada queda 30 mm más bajo, aunque la moto suma 7 kg en vacío. Si estacionas en una pendiente, prueba cómo apoyas ambos pies y cómo la mueves desde el manillar."
+pros:
+  - "Asiento de 765 mm, el más bajo de las tres CFLITE 250 de esta selección."
+contras:
+  - "Las tapas laterales añaden piezas que cotizar después de una caída en parado."
+fuentes:
+  - nombre: "CFMOTO Colombia · CFLITE 250SR"
+    url: "https://cfmotocolombia.com/motos-cfmotos/250sr-cflite/"

@@ -1,58 +1,35 @@
 ---
-title: "Yamaha NMAX 155 vs Honda PCX160 ABS 2026: ¿Vale la Pena Pagar el Salto de Precio?"
+title: "Yamaha NMAX Connected y Honda PCX160 ABS: dos scooters para comparar en Colombia"
 slug: nmax-155-vs-pcx-160-comparativa-scooters-colombia-2026
 category: "Guías"
 date: "2026-06-28"
-excerpt: "Honda relanzó el PCX160 en versión ABS premium a $14.800.000, mucho más caro que la Yamaha NMAX 155. Comparamos ambos scooters en 2026 para ayudarte a decidir si el salto de precio se justifica."
+actualizado: "2026-12-08"
+excerpt: "El tamaño de rueda, el sistema de frenos y el espacio de carga ayudan a decidir entre estos dos scooters automáticos."
 cover_image: "/images/blog/nmax-vs-pcx.webp"
 author: "Jhojan Jacome"
 ---
-Hasta hace poco, la Yamaha NMAX 155 y la Honda PCX 160 competían casi al mismo nivel de precio. Eso cambió: tras la Feria 2 Ruedas 2026, Honda relanzó su scooter como **PCX160 ABS**, una versión notablemente más premium y más cara. Te contamos si la diferencia se justifica.
 
-## Precio: la Brecha se Amplió
+Si alternas tráfico y diligencias con un casco o una mochila, compara estas dos scooters con los objetos que llevas a diario. Honda publica un baúl de 30 litros para la PCX160 ABS. La forma del casco y de la abertura también cuentan. Llevar tu casco a la vitrina permite verificar si el asiento cierra sin presión.
 
-| Moto | Precio 2026 |
-|------|--------------|
-| Yamaha NMAX 155 | $8.690.000 (aprox., puede variar por versión) |
-| Honda PCX160 ABS | $14.800.000 |
-
-La diferencia ya no es de unos cientos de miles de pesos: ahora hablamos de más de **$6 millones** entre ambos modelos. La NMAX se consolida como la opción de scooter premium "accesible", mientras la PCX160 ABS se posiciona en un segmento propio, más cerca de una moto de gama alta que de un scooter urbano tradicional.
-
-## Qué Trae la Nueva PCX160 ABS
-
-- Freno de disco en ambas ruedas
-- ABS de fábrica
-- Control de tracción desconectable
-- Tablero TFT con conectividad
-
-Es, en esencia, el salto tecnológico que Honda necesitaba para diferenciarse claramente del resto del segmento 150-160cc, pero ese salto viene con una etiqueta de precio que la sitúa fuera del alcance de buena parte del público que antes consideraba un PCX.
-
-## Motor y Rendimiento
-
-| Especificación | Yamaha NMAX 155 | Honda PCX160 ABS |
-|----------------|-------------------|---------------------|
-| Cilindraje | 155 cc | 157 cc |
+| Dato | Yamaha NMAX Connected | Honda PCX160 ABS |
+| --- | --- | --- |
+| Motor | 155 cc | 156,9 cc |
+| Potencia | 15,15 HP a 8.000 rpm | 15,8 HP a 8.500 rpm |
+| Torque | 14,2 Nm a 6.500 rpm | 14,7 Nm a 6.500 rpm |
 | Transmisión | CVT | CVT |
-| Frenos | ABS ambas ruedas | ABS + control de tracción |
-| Consumo | ~45 km/l | Ligeramente inferior, priorizando confort y tecnología |
+| Rueda delantera | 110/70-13 | 110/70-14 |
+| Rueda trasera | 130/70-13 | 130/70-13 |
 
-## ¿Sigue Teniendo Sentido Comparar Ambos?
+## Qué mirar además de la cilindrada
 
-Depende de qué esté buscando el comprador:
+En los 13 y 14 de la última parte de las medidas está el diámetro del rin en pulgadas. Las dos motos usan la misma medida nominal trasera, pero requieren referencias delanteras distintas. Si comparas precios de llantas, verifica índices de carga y velocidad en el manual de cada scooter.
 
-- **Si el presupuesto manda**: la Yamaha NMAX 155 sigue siendo, por mucho, la opción más razonable. Mantiene ABS, buen espacio bajo el asiento y la red de servicio Yamaha en todo el país.
-- **Si buscas lo último en tecnología y no te importa pagar por ello**: la PCX160 ABS ahora compite en un terreno distinto, más cercano a scooters de lujo que a la movilidad urbana económica.
+Yamaha especifica ABS en los dos discos. Honda identifica el ABS en el disco delantero de 220 mm y describe el trasero de 220 mm como hidráulico. Pide confirmar el equipamiento por rueda para la versión exacta que te ofrecen.
 
-## Una Alternativa que Está Ganando Terreno: los Scooters Eléctricos
+## Cómo cerrar la comparación
 
-En la misma feria donde Honda presentó la nueva PCX160 ABS, TVS lanzó oficialmente su scooter eléctrico **iQube** (100 km de autonomía, carga en toma doméstica, $15.499.000) y Suzuki mostró su **e-Address** eléctrico. Si tu uso es principalmente urbano y de trayectos cortos, vale la pena tenerlos en el radar antes de decidirte por un scooter de combustión de gama alta.
+Solicita dos precios finales el mismo día e incluye matrícula, SOAT y cualquier accesorio en líneas separadas. Pide también el precio del servicio de la transmisión CVT. En un recorrido con muchas paradas, ese presupuesto y el espacio real bajo el asiento pueden ayudarte más a elegir que los 0,65 HP de diferencia entre las potencias máximas.
 
-## ¿Cuál Recomendamos?
+**Corrección editorial.** Retiramos una comparación de precios que mezclaba versiones y que exageraba el ahorro atribuido a la NMAX. Conservamos las especificaciones verificables de las versiones identificadas. [Yamaha NMAX](/fichas-tecnicas/yamaha-nmax-155) · [Honda PCX160](/fichas-tecnicas/honda-pcx160-abs)
 
-**Compra la Yamaha NMAX 155 si:** quieres el mejor equilibrio entre precio, consumo y funcionalidad, sin pagar de más por tecnología que quizás no vayas a usar a diario.
-
-**Compra la Honda PCX160 ABS si:** tu presupuesto lo permite y valoras estar en la cima tecnológica del segmento, con el respaldo de marca y concesionarios Honda en el país.
-
-> **Relacionado**: Consulta la [ficha técnica de la Yamaha NMAX 155](/fichas-tecnicas/yamaha-nmax-155).
-
-¿Quieres comparar estos u otros modelos, incluyendo las nuevas opciones eléctricas? Usa nuestro [comparador interactivo](/comparador).
+Documentación local. [Incolmotos Yamaha](https://www.incolmotos-yamaha.com.co/vehiculo/gpd155a/15956/) · [Honda Motos Colombia](https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026)

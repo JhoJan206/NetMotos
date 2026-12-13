@@ -1,67 +1,36 @@
 ---
-title: "SOAT para Motos en Colombia 2026: Precios Actualizados y Cómo Pagarlo"
+title: "SOAT de motos en Colombia 2026 según cilindraje"
 slug: soat-motos-colombia-2026-precios
 category: "Normativa"
 date: "2026-01-15"
-actualizado: "2026-10-26"
-excerpt: "Conoce los precios oficiales del SOAT para motos en Colombia 2026 según cilindraje, incluyendo ciclomotores y motocarros. Te explicamos qué cubre, cómo pagarlo y qué pasa si te cogen sin él."
+actualizado: "2026-12-08"
+excerpt: "Consulta la tarifa de tu categoría y compara cuánto representa al mes pasar de una moto de hasta 200 cc a una de mayor cilindrada."
 cover_image: "/images/blog/soat.webp"
-author: "Jhojan Jacome"
+author: "Redacción NetMotos"
 ---
-El SOAT (Seguro Obligatorio de Accidentes de Tránsito) sigue siendo un requisito indispensable para circular en Colombia. La Superintendencia Financiera publicó las tarifas oficiales vigentes desde el 1 de enero de 2026 y, para la mayoría de motociclistas, la noticia es buena: los valores por cilindraje se mantuvieron prácticamente iguales a los de 2025.
 
-## Precios SOAT 2026 por Categoría
+Al comparar dos motos de precio parecido, el SOAT puede cambiar el presupuesto de todo el año. Para identificar la fila que te corresponde, consulta la clase de vehículo y el cilindraje en la licencia de tránsito. El número comercial del modelo puede estar redondeado.
 
-| Categoría | Precio SOAT 2026 |
-|-----------|-------------------|
-| Ciclomotores (≤50cc) | $124.100 |
-| Menos de 100cc | $256.200 |
-| 100cc a 200cc | $343.300 |
-| Motocarros / tricimotos / cuadriciclos | $386.900 |
-| Más de 200cc | $761.400 |
+## Cuánto cuesta en 2026
 
-> *Tarifas máximas oficiales fijadas por la Superintendencia Financiera de Colombia, vigentes desde el 1 de enero de 2026. Incluyen la contribución ADRES y la tasa RUNT. Verifica siempre el valor exacto en tu aseguradora o en superfinanciera.gov.co, ya que pueden actualizarse durante el año.*
+| Clase o rango registrado | Total anual en pesos |
+| --- | ---: |
+| Ciclomotor | $124.100 |
+| Moto de menos de 100 cc | $256.200 |
+| Moto de 100 a 200 cc | $343.300 |
+| Moto de más de 200 cc | $761.400 |
+| Motocarro, tricimoto o cuadriciclo | $386.900 |
 
-La categoría 100-200cc es la que más le importa a la mayoría: ahí caen la AKT NKD 125, la Bajaj Boxer CT125, la TVS Raider 125, la Honda CB125 Hornet y prácticamente todas las 125-160cc del mercado. Todas pagan exactamente lo mismo, sin importar la marca.
+Tomamos la columna **total a pagar**. Ya suma la prima, la contribución a la ADRES y la tasa RUNT. Una motocicleta registrada con exactamente 200 cc pertenece al rango de 100 a 200 cc. La tabla destina una fila distinta a los vehículos registrados como ciclomotor. [Tabla 2026 de Fasecolda (PDF)](https://www.fasecolda.com/wp-content/uploads/Tarifas-SOAT-2026-referencia.pdf)
 
-## ¿Qué Cubre el SOAT?
+## Lo que cambia al comparar dos modelos
 
-- **Gastos médicos**: hasta 701 UVT por víctima
-- **Incapacidad permanente**: hasta 180 salarios mínimos diarios legales vigentes (SMDLV)
-- **Muerte y gastos funerarios**: hasta 750 SMDLV
-- **Transporte de lesionados**: cobertura adicional para traslado a centros médicos
+La [Bajaj Boxer CT125 Sport](/fichas-tecnicas/bajaj-ct-125) figura en su ficha con 124,45 cc. Para su categoría, dividir $343.300 por doce da un ahorro mensual de unos **$28.608** para preparar la renovación. En una moto de más de 200 cc, reservarías **$63.450** mensuales. Son **$418.100 de diferencia al año** aunque recorras exactamente los mismos kilómetros.
 
-## Multa por No Tener SOAT
+Ese reparto mensual sirve para armar un presupuesto personal. La cifra anual de la tabla es el total de referencia para la póliza. Puedes sumar el combustible de tu recorrido y tus gastos de taller en la [calculadora de NetMotos](/calculadora-consumo).
 
-Circular sin SOAT vigente equivale a una multa de **30 SMDLV** —aproximadamente **$1.250.000 COP** en 2026— y la inmovilización inmediata del vehículo. Además, si causas un accidente sin SOAT, asumes responsabilidad civil ilimitada: los gastos médicos, incapacidades y muerte de las víctimas salen de tu bolsillo.
+## Qué revisar en la cotización
 
-Según estimaciones de la Superintendencia Financiera, cerca del **35% de las motos matriculadas en Colombia** circula todavía sin SOAT vigente. Es una de las principales causas de que las víctimas de accidentes de tránsito queden sin atención garantizada.
+Compara la vigencia ofrecida con la fecha de vencimiento de tu póliza actual. Comprueba que la placa y la clase de vehículo coincidan con la licencia. Si la cotización incluye asistencia en carretera u otros servicios, pide el desglose para comparar el seguro obligatorio por separado. Después de la expedición, verifica la póliza en la consulta de vehículos del [RUNT](https://www.runt.gov.co/).
 
-## Cómo Pagarlo
-
-Puedes comprar o renovar tu SOAT en:
-- Aseguradoras autorizadas (Sura, Bolívar, AXA Colpatria, Mapfre, entre otras)
-- Bancos y corresponsales bancarios (Efecty, Baloto, SuperGiros)
-- Aplicaciones móviles de aseguradoras
-- Corredores de seguros certificados
-
-Puedes renovarlo hasta 30 días antes de que venza sin perder continuidad en la cobertura. Verifica siempre la vigencia de tu SOAT en runt.com.co o fasecolda.com ingresando la placa.
-
-## Cuidado con las Estafas
-
-En los últimos meses han aumentado las denuncias por "SOAT" falsos vendidos por WhatsApp o páginas no oficiales. No consignes a cuentas de personas naturales y compra siempre a través de canales vigilados por la Superintendencia Financiera.
-
-> Calcula tu **costo anual total de rodar en moto** (SOAT + mantenimiento + gasolina) con nuestra [calculadora de consumo](/calculadora-consumo).
-
-## Conclusión
-
-El SOAT no es un gasto, es una inversión en tu seguridad y en la de terceros. Para 2026 las tarifas se mantuvieron estables para la mayoría de motos, así que no hay excusa para dejarlo vencer.
-
-## Fuentes
-
-- [Superintendencia Financiera de Colombia](https://www.superfinanciera.gov.co/) — vigilancia de las entidades que expiden el SOAT.
-- [Fasecolda](https://www.fasecolda.com/) — tarifas y estadísticas del seguro obligatorio.
-- [RUNT](https://www.runt.com.co/) — verificación de la vigencia del SOAT por placa.
-- [Ministerio de Transporte](https://www.mintransporte.gov.co/) — normativa del seguro obligatorio.
-
-*Las tarifas del SOAT cambian cada año. Confirma el valor vigente con tu aseguradora antes de pagar.*
+Estos valores corresponden al año tarifario 2026. Para una expedición en otro año, consulta la tabla que publique la [Superintendencia Financiera](https://www.superfinanciera.gov.co/publicaciones/10114908/soat/).

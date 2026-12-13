@@ -62,7 +62,7 @@ const schema = {
   datePublished: isoDate,
   dateModified: isoModificado,
   inLanguage: 'es-CO',
-  author: { '@type': 'Person', name: post.author || 'NetMotos', url: 'https://netmotos.lat/sobre-nosotros#quien-escribe' },
+  author: { '@type': post.author === 'Redacción NetMotos' ? 'Organization' : 'Person', name: post.author || 'NetMotos', url: 'https://netmotos.lat/sobre-nosotros#quien-escribe' },
   publisher: {
     '@type': 'Organization',
     name: 'NetMotos',
@@ -90,7 +90,7 @@ const schema = {
   ]}
   articleMeta={{
     publishedTime: isoDate,
-    modifiedTime: isoDate,
+    modifiedTime: isoModificado,
     section: post.category,
     tags,
     keywords: tags.join(', '),

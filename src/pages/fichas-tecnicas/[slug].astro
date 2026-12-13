@@ -1,393 +1,115 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro'
-import AdSlot from '../../components/AdSlot.astro'
-import CompararBoton from '../../components/CompararBoton'
 import { getCollection } from 'astro:content'
-import { formatCOP } from '../../utils/formatCurrency'
-import { formatDate } from '../../utils/formatDate'
-import { slugify } from '../../utils/slugify'
-import { findRelatedPosts } from '../../utils/related'
+import BaseLayout from '@layouts/BaseLayout.astro'
+import AdSlot from '@components/AdSlot.astro'
+import CompararBoton from '@components/CompararBoton'
+import { formatCOP } from '@utils/formatCurrency'
+import { formatDate } from '@utils/formatDate'
+import { slugify } from '@utils/slugify'
+import { findRelatedPosts } from '@utils/related'
 
 export async function getStaticPaths() {
-  const motos = await getCollection('motos')
-  return motos.map(moto => ({
-    params: { slug: moto.data.slug },
-    props: { moto: moto.data },
-  }))
+  const entries = await getCollection('motos')
+  const catalogo = entries.map(entry => entry.data)
+  return catalogo.map(moto => ({ params: { slug: moto.slug }, props: { moto, catalogo } }))
 }
 
-const { moto } = Astro.props
-const marcaSlug = slugify(moto.marca)
-const motoPath = `/fichas-tecnicas/${moto.slug}`
-const motoUrl = `https://netmotos.lat${motoPath}`
-const image = moto.imagen || '/images/logo-netmotos.png'
-const imageUrl = image.startsWith('http') ? image : `https://netmotos.lat${image}`
-
-const posts = (await getCollection('blog')).map(post => ({ ...post.data, slug: post.slug }))
-const relatedPosts = findRelatedPosts(moto, posts, 3)
-
-const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
-const fechaActualizacion = (() => {
-  if (!moto.actualizado) return ''
-  const [year, month] = moto.actualizado.split('-')
-  return `${MESES[Number(month) - 1]} de ${year}`
-})()
-
-const reviewBody = `La ${moto.nombre_completo} obtiene ${moto.rating} de 5 en nuestra evaluación editorial. Destaca por ${moto.pros.slice(0, 2).map(p => p.toLowerCase()).join(' y ')}. Entre sus puntos débiles: ${moto.contras.slice(0, 2).map(c => c.toLowerCase()).join(' y ')}.`
-
-const MOTO_COLORS = ['#E63946', '#1D3557', '#F4A261', '#2A9D8F', '#6B4CE6', '#E07A2F']
-let hash = 0
-for (let i = 0; i < moto.modelo.length; i++) hash = moto.modelo.charCodeAt(i) + ((hash << 5) - hash)
-const color = MOTO_COLORS[Math.abs(hash) % MOTO_COLORS.length]
-
-const specs = [
-  { label: 'Marca', value: moto.marca },
-  { label: 'Modelo', value: moto.modelo },
-  { label: 'Año', value: String(moto.anio) },
-  { label: 'Tipo', value: moto.tipo },
-  { label: 'Cilindraje', value: `${moto.cilindraje} cc` },
-  { label: 'Potencia', value: `${moto.potencia_hp} HP @ ${moto.potencia_rpm} rpm` },
-  { label: 'Torque', value: `${moto.torque_nm} Nm @ ${moto.torque_rpm} rpm` },
-  { label: 'Alimentación', value: moto.alimentacion },
-  { label: 'Encendido', value: moto.encendido },
-  { label: 'Arranque', value: moto.arranque },
-  { label: 'Transmisión', value: moto.transmision },
-  { label: 'Combustible', value: moto.combustible },
-  { label: 'Capacidad del tanque', value: `${moto.capacidad_tanque_l} L` },
-  { label: 'Consumo', value: moto.consumo_km_l > 0 ? `${moto.consumo_km_l} km/l` : 'No aplica' },
-  { label: 'Peso', value: `${moto.peso_kg} kg` },
-  { label: 'Altura del asiento', value: moto.altura_asiento_mm > 0 ? `${moto.altura_asiento_mm} mm` : 'No aplica' },
-  { label: 'Distancia al suelo', value: `${moto.distancia_suelo_mm} mm` },
-  { label: 'Suspensión delantera', value: moto.suspension_delantera },
-  { label: 'Suspensión trasera', value: moto.suspension_trasera },
-  { label: 'Freno delantero', value: moto.freno_delantero },
-  { label: 'Freno trasero', value: moto.freno_trasero },
-  { label: 'Llanta delantera', value: moto.llanta_delantero },
-  { label: 'Llanta trasera', value: moto.llanta_trasero },
-  { label: 'Precio', value: formatCOP(moto.precio_cop) },
+const { moto, catalogo } = Astro.props
+const path = '/fichas-tecnicas/' + moto.slug
+const marcaPath = '/marcas/' + slugify(moto.marca)
+const documentada = Boolean(moto.fuentes?.length)
+const alternatives = catalogo.filter(other => other.tipo === moto.tipo && other.id !== moto.id)
+  .sort((a, b) => Math.abs(a.cilindraje - moto.cilindraje) - Math.abs(b.cilindraje - moto.cilindraje)
+    || a.nombre_completo.localeCompare(b.nombre_completo, 'es')).slice(0, 2)
+const comparisonPath = '/comparador?motos=' + [moto, ...alternatives].map(item => item.id).join(',')
+const number = (n: number) => n.toLocaleString('es-CO', { maximumFractionDigits: 2 })
+const unit = (n: number | undefined, suffix: string) => n && n > 0 ? number(n) + ' ' + suffix : undefined
+const rated = (n: number | undefined, suffix: string, rpm?: number) => n ? unit(n, suffix) + (rpm ? ' a ' + number(rpm) + ' rpm' : '') : undefined
+const asiento = [moto.altura_asiento_mm, moto.asiento_alternativo_mm].filter(n => n && n > 0).join(' / ')
+const description = 'Ficha de la ' + moto.nombre_completo + ' en Colombia. ' + number(moto.cilindraje) + ' cc' + (moto.potencia_hp ? ' y ' + number(moto.potencia_hp) + ' HP' : '') + '. Consulta la versión, el equipo y las alternativas de su segmento.'
+const groups = [
+  { title: 'Motor y transmisión', rows: [
+    ['Motor', moto.motor], ['Cilindraje', unit(moto.cilindraje, 'cc')], ['Potencia', rated(moto.potencia_hp, 'HP', moto.potencia_rpm)],
+    ['Torque', rated(moto.torque_nm, 'Nm', moto.torque_rpm)], ['Alimentación', moto.alimentacion], ['Transmisión', moto.transmision],
+    ['Encendido', moto.encendido], ['Arranque', moto.arranque], ['Combustible', moto.combustible], ['Tanque', unit(moto.capacidad_tanque_l, 'L')],
+    ['Rendimiento de referencia', unit(moto.consumo_km_l, 'km/L') || 'Sin cifra documentada'],
+  ] },
+  { title: 'Medidas y parte ciclo', rows: [
+    ['Peso' + (moto.base_peso ? ' ' + moto.base_peso : ' de referencia'), unit(moto.peso_kg, 'kg')],
+    ['Altura del asiento', asiento && asiento + ' mm'], ['Distancia al suelo', unit(moto.distancia_suelo_mm, 'mm')],
+    ['Suspensión delantera', moto.suspension_delantera], ['Suspensión trasera', moto.suspension_trasera],
+    ['Freno delantero', moto.freno_delantero], ['Freno trasero', moto.freno_trasero], ['ABS', moto.abs],
+    ['Llanta delantera', moto.llanta_delantero], ['Llanta trasera', moto.llanta_trasero],
+  ] },
 ]
-
+const posts = (await getCollection('blog')).map(p => ({...p.data, slug: p.slug}))
+const related = findRelatedPosts(moto, posts, 2)
 const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'Product',
-  name: moto.nombre_completo,
-  url: motoUrl,
-  image: [imageUrl],
-  sku: moto.id,
-  mpn: moto.id,
+  '@context': 'https://schema.org', '@type': 'Product', name: moto.nombre_completo,
+  url: new URL(path, Astro.site).href, category: moto.tipo, description,
   brand: { '@type': 'Brand', name: moto.marca },
-  description: moto.descripcion || `Ficha técnica de la ${moto.nombre_completo}. ${moto.cilindraje}cc, ${moto.potencia_hp} HP, consumo ${moto.consumo_km_l} km/l. Precio en Colombia: ${formatCOP(moto.precio_cop)}.`,
-  category: `Moto ${moto.tipo}`,
-  vehicleEngine: {
-    '@type': 'EngineSpecification',
-    enginePower: { '@type': 'QuantitativeValue', value: moto.potencia_hp, unitText: 'HP' },
-    torque: { '@type': 'QuantitativeValue', value: moto.torque_nm, unitText: 'Nm' },
-    engineDisplacement: { '@type': 'QuantitativeValue', value: moto.cilindraje, unitText: 'CC' },
-    fuelType: moto.combustible,
-  },
-  offers: {
-    '@type': 'Offer',
-    url: motoUrl,
-    price: moto.precio_cop,
-    priceCurrency: 'COP',
-    availability: 'https://schema.org/InStock',
-    itemCondition: 'https://schema.org/NewCondition',
-  },
-  review: {
-    '@type': 'Review',
-    name: `Reseña de la ${moto.nombre_completo}`,
-    reviewBody,
-    reviewRating: {
-      '@type': 'Rating',
-      ratingValue: moto.rating,
-      bestRating: 5,
-      worstRating: 1,
-    },
-    author: { '@type': 'Organization', name: 'NetMotos', url: 'https://netmotos.lat' },
-    publisher: { '@type': 'Organization', name: 'NetMotos', url: 'https://netmotos.lat' },
-    datePublished: moto.actualizado,
-  },
+  image: moto.imagen ? new URL(moto.imagen, Astro.site).href : undefined,
+  additionalProperty: [{ '@type': 'PropertyValue', name: 'Cilindraje', value: moto.cilindraje, unitText: 'cc' }],
 }
-
-const allMotos = (await getCollection('motos')).map(m => m.data)
-const otherMotos = allMotos.filter(m => m.marca === moto.marca && m.id !== moto.id)
-
-const faqSchema = moto.faq?.length
-  ? {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      mainEntity: moto.faq.map(f => ({
-        '@type': 'Question',
-        name: f.pregunta,
-        acceptedAnswer: { '@type': 'Answer', text: f.respuesta },
-      })),
-    }
-  : null
-
-const schemas = faqSchema ? [schema, faqSchema] : schema
-const costoAnual = moto.costo_anual_cop ? formatCOP(moto.costo_anual_cop) : ''
-const costoPorKm = moto.costo_anual_cop && moto.consumo_km_l
-  ? Math.round(moto.costo_anual_cop / 12000)
-  : null
 ---
-
-<BaseLayout
-  title={`${moto.nombre_completo} - Ficha Técnica, Precio en Colombia`}
-  description={`Ficha técnica de la ${moto.nombre_completo}: ${moto.cilindraje}cc, ${moto.potencia_hp} HP, consumo ${moto.consumo_km_l} km/l, precio ${formatCOP(moto.precio_cop)}. Pros, contras y especificaciones completas.`}
-  canonical={motoPath}
-  schema={schemas}
-  type="product"
-  image={moto.imagen}
-  breadcrumbs={[
-    { name: 'Inicio', path: '/' },
-    { name: 'Fichas Técnicas', path: '/fichas-tecnicas' },
-    { name: moto.nombre_completo, path: `/fichas-tecnicas/${moto.slug}` },
-  ]}
->
-  <div class="page-wrapper">
-    <div class="container ficha-detalle">
-      <nav class="breadcrumbs">
-        <a href="/">Inicio</a>
-        <span>/</span>
-        <a href="/fichas-tecnicas">Fichas Técnicas</a>
-        <span>/</span>
-        <span>{moto.nombre_completo}</span>
-      </nav>
-
-      <div class="ficha-header">
-        <div class="ficha-image" style={moto.imagen ? {} : `background: linear-gradient(135deg, ${color}, ${color}dd)`}>
-          {moto.imagen ? (
-            <img src={moto.imagen} alt={moto.nombre_completo} class="ficha-img" loading="lazy" />
-          ) : (
-            <div class="ficha-placeholder">
-              <span>{moto.modelo[0]}</span>
-            </div>
-          )}
+<BaseLayout title={moto.nombre_completo + ' en Colombia · ficha y comparativa'} description={description} canonical={path} schema={schema} image={moto.imagen}
+  breadcrumbs={[{name:'Inicio',path:'/'},{name:moto.marca,path:marcaPath},{name:moto.nombre_completo,path}]}>
+  <div class="page-wrapper"><article class="container ficha-detalle">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href={marcaPath}>{moto.marca}</a> / {moto.modelo}</nav>
+    <header class:list={['ficha-header', { 'sin-foto': !moto.imagen }]}>
+      {moto.imagen && <a class="ficha-image" href={moto.imagen} aria-label={'Abrir imagen de referencia de ' + moto.nombre_completo}><img class="ficha-img" src={moto.imagen} alt={moto.nombre_completo} fetchpriority="high" /></a>}
+      <div class="ficha-header-info">
+        <p class="ficha-anio"><a href={marcaPath}>{moto.marca}</a> · {moto.tipo}{moto.anio && <> · Modelo {moto.anio}</>}</p>
+        <h1>{moto.nombre_completo}</h1>
+        <p class="ficha-anio">{moto.actualizado && <>Ficha del <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></>}</p>
+        <div class="ficha-highlights">
+          {[[unit(moto.cilindraje,'cc'),'Cilindraje'],[unit(moto.potencia_hp,'HP'),'Potencia'],[formatCOP(moto.precio_cop),'Precio de referencia']].filter(([value]) => value).map(([value,label]) => <div class="highlight"><strong class="highlight-value">{value}</strong><span class="highlight-label">{label}</span></div>)}
         </div>
-        <div class="ficha-header-info">
-          <div class="ficha-bread">
-            <a href={`/marcas/${marcaSlug}`} class="tag tag-guias">{moto.marca}</a>
-            <span class="tag tag-lanzamientos">{moto.tipo}</span>
-          </div>
-          <h1>{moto.nombre_completo}</h1>
-          <p class="ficha-anio">
-            Modelo {moto.anio}
-            {fechaActualizacion && <span> · Actualizada en {fechaActualizacion}</span>}
-          </p>
-          <div class="ficha-highlights">
-            <div class="highlight">
-              <span class="highlight-value">{moto.cilindraje}cc</span>
-              <span class="highlight-label">Cilindraje</span>
-            </div>
-            <div class="highlight">
-              <span class="highlight-value">{moto.potencia_hp} HP</span>
-              <span class="highlight-label">Potencia</span>
-            </div>
-            <div class="highlight">
-              <span class="highlight-value">{moto.consumo_km_l > 0 ? `${moto.consumo_km_l} km/l` : 'No aplica'}</span>
-              <span class="highlight-label">Consumo</span>
-            </div>
-            <div class="highlight">
-              <span class="highlight-value">{formatCOP(moto.precio_cop)}</span>
-              <span class="highlight-label">Precio</span>
-            </div>
-          </div>
-          <div class="ficha-actions">
-            <CompararBoton client:load motoId={moto.id} />
-          </div>
-        </div>
+        <CompararBoton client:load motoId={moto.id} />
       </div>
-
-      {moto.descripcion && (
-        <section class="ficha-section ficha-descripcion">
-          <p>{moto.descripcion}</p>
-        </section>
-      )}
-
-      <div class="ficha-content">
-        <div class="ficha-main">
-          <section class="ficha-section">
-            <h2>Especificaciones Técnicas</h2>
-            <div class="specs-table-wrapper">
-              <table class="specs-table">
-                <tbody>
-                  {specs.map(spec => (
-                    <tr>
-                      <td class="spec-label">{spec.label}</td>
-                      <td class="spec-value">{spec.value}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-
-          {moto.uso_diario && (
-            <section class="ficha-section">
-              <h2>¿Cómo se comporta en el día a día?</h2>
-              <p>{moto.uso_diario}</p>
-            </section>
-          )}
-
-          {moto.costos?.length && (
-            <section class="ficha-section ficha-costos">
-              <h2>Costos reales de propiedad</h2>
-              <div class="specs-table-wrapper">
-                <table class="specs-table costos-table">
-                  <thead>
-                    <tr>
-                      <th>Concepto</th>
-                      <th>Intervalo</th>
-                      <th>Costo aproximado</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {moto.costos.map(item => (
-                      <tr>
-                        <td class="spec-label">{item.concepto}</td>
-                        <td>{item.intervalo}</td>
-                        <td class="spec-value">{formatCOP(item.costo_cop)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              {costoAnual && (
-                <div class="costo-resumen">
-                  <div class="costo-resumen-item">
-                    <span class="costo-resumen-label">Mantenimiento al año</span>
-                    <span class="costo-resumen-valor">{costoAnual}</span>
-                  </div>
-                  {costoPorKm && (
-                    <div class="costo-resumen-item">
-                      <span class="costo-resumen-label">Por kilómetro</span>
-                      <span class="costo-resumen-valor">${costoPorKm.toLocaleString('es-CO')}</span>
-                    </div>
-                  )}
-                  <div class="costo-resumen-item">
-                    <span class="costo-resumen-label">Base de cálculo</span>
-                    <span class="costo-resumen-valor">12.000 km/año</span>
-                  </div>
-                </div>
-              )}
-              {moto.costos_nota && <p class="costo-nota">{moto.costos_nota}</p>}
-            </section>
-          )}
-
-          <div class="ficha-pros-contras">
-            <div class="pros-card">
-              <h3>Pros</h3>
-              <ul>
-                {moto.pros.map((p: string) => <li>{p}</li>)}
-              </ul>
-            </div>
-            <div class="contras-card">
-              <h3>Contras</h3>
-              <ul>
-                {moto.contras.map((c: string) => <li>{c}</li>)}
-              </ul>
-            </div>
-          </div>
-
-          {(moto.comparativa || otherMotos.length > 0) && (
-            <section class="ficha-section">
-              <h2>¿Con qué se compara?</h2>
-              {moto.comparativa && <p>{moto.comparativa}</p>}
-              {otherMotos.length > 0 && (
-                <div class="grid-3">
-                  {otherMotos.slice(0, 3).map(m => (
-                    <a href={`/fichas-tecnicas/${m.slug}`} class="moto-mini-card" style={`border-left-color: ${color}`}>
-                      <strong>{m.nombre_completo}</strong>
-                      <span>{m.cilindraje}cc | {formatCOP(m.precio_cop)}</span>
-                    </a>
-                  ))}
-                </div>
-              )}
-              <p class="ficha-marca-link">
-                <a href={`/marcas/${marcaSlug}`}>Ver todas las motos {moto.marca} →</a>
-              </p>
-            </section>
-          )}
-
-          {moto.faq?.length && (
-            <section class="ficha-section ficha-faq">
-              <h2>Preguntas frecuentes</h2>
-              {moto.faq.map(item => (
-                <details class="faq-item">
-                  <summary>{item.pregunta}</summary>
-                  <p>{item.respuesta}</p>
-                </details>
-              ))}
-            </section>
-          )}
-
-          {moto.veredicto && (
-            <section class="ficha-section ficha-veredicto">
-              <h2>Veredicto</h2>
-              <p>{moto.veredicto}</p>
-              {fechaActualizacion && (
-                <p class="veredicto-fecha">Precios y datos revisados en {fechaActualizacion}.</p>
-              )}
-            </section>
-          )}
-
-          {relatedPosts.length > 0 && (
-            <section class="ficha-section">
-              <h2>Artículos relacionados</h2>
-              <ul class="ficha-related-list">
-                {relatedPosts.map(post => (
-                  <li>
-                    <a href={`/blog/${post.slug}`}>{post.title}</a>
-                    <span class="ficha-related-meta">{post.category} · {formatDate(post.date)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-
-          <div class="ficha-ad">
-            <AdSlot id="ficha-inline" />
-          </div>
-        </div>
-        <aside class="ficha-sidebar">
-          <AdSlot id="sidebar-ficha" />
-          <div class="sidebar-card">
-            <h4>Calcula tu consumo</h4>
-            <p>Estima cuánto gastarás en gasolina al mes.</p>
-            <a href="/calculadora-consumo" class="btn btn-primary btn-sm">Calcular</a>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </div>
-
-  <div id="moto-lightbox" class="lightbox" aria-hidden="true">
-    <button class="lightbox-close" aria-label="Cerrar">&times;</button>
-    <img class="lightbox-img" alt="" />
-  </div>
-
-  <script>
-    const img = document.querySelector('.ficha-img')
-    const lb = document.getElementById('moto-lightbox')
-    if (img && lb) {
-      const lbImg = lb.querySelector('.lightbox-img')
-      const lbClose = lb.querySelector('.lightbox-close')
-
-      img.addEventListener('click', () => {
-        lbImg.src = img.src
-        lbImg.alt = img.alt
-        lb.setAttribute('aria-hidden', 'false')
-        document.body.style.overflow = 'hidden'
-      })
-
-      function closeLb() {
-        lb.setAttribute('aria-hidden', 'true')
-        document.body.style.overflow = ''
-      }
-
-      lb.addEventListener('click', e => { if (e.target === lb) closeLb() })
-      lbClose.addEventListener('click', closeLb)
-      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb() })
-    }
-  </script>
+    </header>
+    {documentada && moto.descripcion && <p class="intro">{moto.descripcion}</p>}
+    <div class="ficha-content"><div class="ficha-main">
+      <section class="ficha-section">
+        <h2>Modelos de cilindrada cercana para comparar</h2>
+        {alternatives.length ? <>
+          <p>Las referencias más cercanas por cilindrada en esta categoría son las siguientes. El precio corresponde a la versión registrada en cada ficha.</p>
+          <div class="specs-table-wrapper"><table class="specs-table">
+            <thead><tr><th>Modelo</th><th>Cilindraje</th><th>Potencia</th><th>Precio de referencia</th></tr></thead>
+            <tbody>{[moto, ...alternatives].map(item => <tr><th scope="row">{item.id === moto.id ? item.nombre_completo : <a href={'/fichas-tecnicas/'+item.slug}>{item.nombre_completo}</a>}</th><td>{unit(item.cilindraje,'cc')}</td><td>{unit(item.potencia_hp,'HP') || 'Sin dato'}</td><td>{formatCOP(item.precio_cop)}</td></tr>)}</tbody>
+          </table></div><a class="text-link" href={comparisonPath}>Comparar estas {alternatives.length + 1} motos →</a>
+        </> : <p>Puedes elegir una moto de otra categoría en el <a href={comparisonPath}>comparador</a>.</p>}
+      </section>
+      {documentada && (moto.pros.length > 0 || moto.contras.length > 0) && <section class="ficha-section"><h2>Antes de cotizar</h2><div class="ficha-pros-contras">
+        <div class="pros-card"><h3>A favor</h3><ul>{moto.pros.map(p => <li>{p}</li>)}</ul></div>
+        <div class="contras-card"><h3>Ten en cuenta</h3><ul>{moto.contras.map(p => <li>{p}</li>)}</ul></div>
+      </div></section>}
+      {groups.filter(group => group.rows.some(([,value]) => value)).map(group => <section class="ficha-section"><h2>{group.title}</h2><table class="specs-table"><tbody>{group.rows.filter(([,v])=>v).map(([label,value])=><tr><th scope="row" class="spec-label">{label}</th><td class="spec-value">{value}</td></tr>)}</tbody></table></section>)}
+      <section class="ficha-section"><h2>Fuentes y alcance de la ficha</h2>
+        {documentada ? <><p>La documentación de esta versión se puede consultar aquí.</p>
+          <ul>{moto.fuentes?.map(s=><li><a href={s.url}>{s.nombre}</a></li>)}</ul></> :
+          <p>Esta referencia procede del archivo de NetMotos. Su precio y rendimiento son orientativos. La ficha documental de esta versión está pendiente de cotejo con el fabricante.</p>}
+        <p>{moto.precio_nota || 'Solicita una cotización que separe el vehículo, la matrícula, el SOAT y los accesorios.'}</p>
+        <a href="/politica-editorial">Criterios editoriales</a> · <a href="/contacto">Reportar una corrección</a>
+      </section>
+      <AdSlot id="ficha-inline" />
+    </div><aside class="ficha-sidebar">
+      <div class="sidebar-card"><h2>Tu gasto mensual</h2><p>Calcula el combustible con el kilometraje de tu recorrido y el precio del galón en tu ciudad.</p><a class="btn btn-primary btn-sm" href={'/calculadora-consumo?moto='+moto.slug}>Calcular para esta moto</a></div>
+      <div class="sidebar-card"><h2>Para seguir leyendo</h2><ul>{related.map(p=><li><a href={'/blog/'+p.slug}>{p.title}</a></li>)}</ul></div>
+      <AdSlot id="sidebar-ficha" />
+    </aside></div>
+  </article></div>
 </BaseLayout>
+<style>
+  .ficha-header {background:white;border:1px solid var(--color-border);border-radius:16px;padding:clamp(1rem,3vw,2rem);align-items:center}
+  .sin-foto {grid-template-columns:1fr;border-top:5px solid var(--color-secondary)}
+  .ficha-img {object-fit:contain}
+  .intro {font-size:1.13rem;max-width:80ch;margin:0 0 2rem;line-height:1.75}
+  .ficha-section p,.ficha-section ul {margin:.8rem 0}
+  .ficha-section ul,.sidebar-card ul {padding-inline-start:1.25rem}
+  .specs-table th {text-align:left;padding:.65rem;vertical-align:top}
+  .ficha-section a,.sidebar-card li a,.ficha-anio a {color:#9e1927;text-decoration:underline;text-underline-offset:3px}
+  .text-link {display:inline-block;margin-top:1rem}
+  .sidebar-card h2 {font-size:1.15rem}
+  .sidebar-card li + li {margin-top:.65rem}
+</style>

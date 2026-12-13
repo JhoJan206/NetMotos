@@ -1,0 +1,34 @@
+id: honda-pcx160-abs
+slug: honda-pcx160-abs
+marca: Honda
+modelo: PCX160 ABS
+nombre_completo: Honda PCX160 ABS
+anio: 2027
+tipo: Scooter
+cilindraje: 156.9
+potencia_hp: 15.8
+potencia_rpm: 8500
+torque_nm: 14.7
+torque_rpm: 6500
+motor: Monocilíndrico de cuatro válvulas con refrigeración líquida
+transmision: Automática CVT
+arranque: Eléctrico
+peso_kg: 126
+freno_delantero: Disco de 220 mm con ABS
+freno_trasero: Disco hidráulico de 220 mm
+llanta_delantero: 110/70-14
+llanta_trasero: 130/70-13
+suspension_delantera: Horquilla telescópica de 31 mm, recorrido de 89 mm
+suspension_trasera: Doble amortiguador, recorrido de 95 mm
+actualizado: "2026-12-08"
+descripcion: >-
+  La PCX160 ABS combina una rueda delantera de 14 pulgadas con una trasera de 13. En la NMAX Connected
+  ambas son de 13 pulgadas. El baúl de 30 litros es otro dato que se puede comprobar en vitrina.
+  Lleva tu propio casco para ver si entra y si el asiento cierra sin presionarlo.
+pros:
+  - Transmisión CVT y espacio de carga integrado para llevar objetos sin montar un baúl externo.
+contras:
+  - Honda especifica ABS en el freno delantero. La ficha describe el disco trasero sin atribuirle un segundo canal.
+fuentes:
+  - nombre: Honda Motos Colombia · PCX160 ABS
+    url: https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica/PCX-160-2026

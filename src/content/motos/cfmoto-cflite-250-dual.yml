@@ -1,0 +1,35 @@
+id: "cfmoto-cflite-250-dual"
+slug: "cfmoto-cflite-250-dual"
+marca: "CFMOTO"
+modelo: "CFLITE 250 DUAL"
+nombre_completo: "CFMOTO CFLITE 250 DUAL"
+anio: 2027
+tipo: "Doble Propósito"
+motor: "Monocilíndrico, refrigeración líquida, DOHC"
+cilindraje: 249
+potencia_hp: 24.4
+potencia_rpm: 8000
+torque_nm: 22.5
+torque_rpm: 7000
+capacidad_tanque_l: 13
+peso_kg: 154
+base_peso: "en vacío"
+altura_asiento_mm: 840
+suspension_delantera: "Horquilla telescópica YUAN. Recorrido 160 mm"
+suspension_trasera: "Monoamortiguador central hidráulico de resorte YUAN."
+freno_delantero: "Disco de freno flotante de 265 mm y dos pistones."
+freno_trasero: "Disco de 220 mm de un pistón."
+llanta_delantero: "80/100 R21"
+llanta_trasero: "120/80 R18"
+abs: "Doble canal"
+precio_cop: 15990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "El paso de la 250NK a la DUAL se entiende por la suspensión y la altura. La horquilla ofrece 160 mm de recorrido y el asiento sube a 840 mm. Si sales de una vereda y luego haces tráfico en ciudad, vale la pena probar el apoyo de los pies con la moto detenida antes de elegirla."
+pros:
+  - "Horquilla con 40 mm más de recorrido que en la 250NK."
+contras:
+  - "El sillín queda 75 mm por encima del de la 250SR."
+fuentes:
+  - nombre: "CFMOTO Colombia · CFLITE 250 DUAL"
+    url: "https://cfmotocolombia.com/motos-cfmotos/250-dual/"

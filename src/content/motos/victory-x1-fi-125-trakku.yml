@@ -1,0 +1,37 @@
+id: "victory-x1-fi-125-trakku"
+slug: "victory-x1-fi-125-trakku"
+marca: "Victory"
+modelo: "X1 FI 125 Trakku"
+nombre_completo: "Victory X1 FI 125 Trakku"
+tipo: "Semiautomática"
+anio: 2027
+cilindraje: 124.9
+potencia_hp: 10.1
+potencia_rpm: 8000
+torque_nm: 10.5
+torque_rpm: 5500
+peso_kg: 98
+base_peso: "en seco"
+altura_asiento_mm: 770
+capacidad_tanque_l: 4
+alimentacion: "Inyección electrónica"
+encendido: "ECU"
+arranque: "Eléctrico"
+transmision: "Semiautomática de 4 velocidades"
+combustible: "Gasolina corriente"
+freno_delantero: "Disco de 220 mm, CBS"
+freno_trasero: "Tambor de 110 mm"
+llanta_delantero: "70/90-17"
+llanta_trasero: "80/90-17"
+suspension_delantera: "Telescópica, recorrido de 93 mm"
+suspension_trasera: "Doble amortiguador"
+precio_cop: 7949000
+actualizado: "2026-12-08"
+descripcion: "La X1 combina ruedas de 17 pulgadas con una caja semiautomática. Tú eliges entre cuatro marchas. En un scooter CVT la relación cambia automáticamente. Sus 98 kg en seco y su asiento de 770 mm son dos razones para incluirla en una prueba de estacionamiento junto a una moto de calle."
+pros:
+  - "Pesa 19 kg menos en seco que la MRX 125 Trakku."
+contras:
+  - "El tanque de cuatro litros obliga a planear las paradas si las estaciones están alejadas."
+fuentes:
+  - nombre: "Auteco · Victory X1 FI 125 Trakku"
+    url: "https://www.auteco.com.co/moto-victory-x1-fi-125-trakku/p"

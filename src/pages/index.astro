@@ -12,58 +12,55 @@ const posts = (await getCollection('blog'))
 const motos = await getCollection('motos')
 const motosDataMap = motos.map(m => m.data)
 
-const idsDestacadas = ['akt-nkd-125', 'yamaha-nmax-155', 'hero-hunk-160r', 'akt-ttr-125', 'tvs-apache-rtr-160', 'yamaha-mt-15']
+const idsDestacadas = ['akt-nkd-125', 'cfmoto-450sr', 'yamaha-nmax-155', 'victory-mrx-125-trakku', 'hero-hunk-160r', 'yamaha-ybr-125']
 const destacadas = idsDestacadas
   .map(id => motosDataMap.find(m => m.id === id))
   .filter(Boolean)
 ---
 
-<BaseLayout title="Inicio" canonical="/" breadcrumbs={[{ name: 'Inicio', path: '/' }]}>
-  <section class="hero">
-    <div class="container hero-content">
-      <h1>La guía definitiva de motos en Colombia</h1>
-      <p>Fichas técnicas de todos los segmentos y cilindrajes, comparador interactivo y calculadora de consumo para motos en Colombia.</p>
-      <div class="hero-actions">
-        <a href="/fichas-tecnicas" class="btn btn-primary">Ver Fichas Técnicas</a>
-        <a href="/comparador" class="btn btn-outline">Comparar Motos</a>
+<BaseLayout title="Motos en Colombia · fichas técnicas y comparador" description="Compara motos por versión, precio y uso. Consulta el catálogo colombiano de CFMOTO y Victory y calcula tu gasto mensual en gasolina." canonical="/">
+  <section class="portada">
+    <div class="container apertura">
+      <div class="apertura-copy">
+        <h1>¿Qué moto encaja en tu día a día?</h1>
+        <p>Compara el precio, el tamaño y el equipo de {motos.length} motos en Colombia. Lleva tus dos favoritas al comparador y calcula cuánto te costaría recorrer tu ruta.</p>
+        <form class="portada-buscar" action="/fichas-tecnicas" method="get" role="search">
+          <label for="buscar-portada">Encuentra una moto</label>
+          <div><input id="buscar-portada" type="search" name="q" placeholder="Marca o modelo, por ejemplo NMAX" /><button class="btn btn-primary">Buscar</button></div>
+        </form>
+        <div class="accesos"><a href="/fichas-tecnicas">Explorar las fichas →</a><a href="/comparador">Abrir comparador →</a></div>
       </div>
+      <a class="portada-foto" href="/blog/como-elegir-primera-moto-colombia-2026">
+        <img src="/images/blog/como-elegir.webp" alt="Motociclista con equipaje en una curva de carretera" width="680" height="480" fetchpriority="high" />
+        <span>Guía de compra<strong>Cómo elegir tu primera moto <b aria-hidden="true">↗</b></strong></span>
+      </a>
     </div>
   </section>
-
-  <div class="ticker-bar">
-    <div class="ticker-track" id="tickerTrack">
-      <span class="ticker-item">{motos.length}+ fichas técnicas actualizadas</span>
-      <span class="ticker-sep">•</span>
-      <span class="ticker-item">Compara modelos lado a lado</span>
-      <span class="ticker-sep">•</span>
-      <span class="ticker-item">Calcula tu consumo de gasolina</span>
-      <span class="ticker-sep">•</span>
-      <span class="ticker-item">Guías para elegir tu primera moto</span>
-      <span class="ticker-sep">•</span>
-    </div>
-  </div>
+  <nav class="colecciones" aria-label="Explorar catálogos"><div class="container"><strong>Catálogos por marca</strong>
+    {['CFMOTO','Victory','AKT','Yamaha','Bajaj','Honda'].map(m=><a href={'/marcas/'+m.toLowerCase()}>{m}</a>)}<a href="/fichas-tecnicas">Ver todas →</a>
+  </div></nav>
 
   <section class="container section">
     <div class="section-title">
-      <h2>Últimas Noticias</h2>
+      <h2>Guías y actualidad</h2>
     </div>
     <div class="grid-3">
       {posts.map(post => <BlogCard post={post} />)}
     </div>
     <div style="text-align: center; margin-top: 24px">
-      <a href="/blog" class="btn btn-secondary">Ver Todas las Noticias</a>
+      <a href="/blog" class="btn btn-secondary">Explorar el blog</a>
     </div>
   </section>
 
   <section class="container section">
     <div class="section-title">
-      <h2>Motos Destacadas</h2>
+      <h2>Fichas para empezar</h2>
     </div>
     <div class="grid-3">
       {destacadas.map(moto => <MotoCard moto={moto} />)}
     </div>
     <div style="text-align: center; margin-top: 24px">
-      <a href="/fichas-tecnicas" class="btn btn-secondary">Ver Todas las Motos</a>
+      <a href="/fichas-tecnicas" class="btn btn-secondary">Explorar el catálogo</a>
     </div>
   </section>
 
@@ -121,104 +118,25 @@ const destacadas = idsDestacadas
 </BaseLayout>
 
 <style>
-  .ticker-bar {
-    width: 100%;
-    overflow: hidden;
-    background: var(--color-secondary);
-    padding: 12px 0;
-    position: relative;
-    box-shadow: inset 0 2px 6px rgba(0,0,0,0.15);
-  }
-
-  .ticker-bar::before,
-  .ticker-bar::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 48px;
-    z-index: 1;
-    pointer-events: none;
-  }
-
-  .ticker-bar::before {
-    left: 0;
-    background: linear-gradient(to right, var(--color-secondary), transparent);
-  }
-
-  .ticker-bar::after {
-    right: 0;
-    background: linear-gradient(to left, var(--color-secondary), transparent);
-  }
-
-  .ticker-track {
-    display: flex;
-    align-items: center;
-    width: fit-content;
-    will-change: transform;
-    backface-visibility: hidden;
-  }
-
-  .ticker-track.paused {
-    animation-play-state: paused;
-  }
-
-  .ticker-item {
-    color: var(--color-text-light);
-    font-size: 0.9rem;
-    font-weight: 500;
-    white-space: nowrap;
-    padding: 0 4px;
-    letter-spacing: 0.01em;
-  }
-
-  .ticker-sep {
-    color: var(--color-accent);
-    font-size: 0.9rem;
-    font-weight: 700;
-    padding: 0 16px;
-    user-select: none;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .ticker-track {
-      animation: none !important;
-    }
-  }
+  .portada {padding:calc(var(--nav-height) + 3rem) 0 2.4rem;background:#112638;color:#eef4f5}
+  .apertura {display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:stretch}
+  .apertura-copy {align-self:center;padding:1rem 0}
+  .apertura h1 {color:white;font-size:clamp(2.6rem,4.7vw,4.4rem);line-height:1.02;letter-spacing:-.052em;max-width:15ch}
+  .apertura-copy p {margin:1.15rem 0 1.5rem;color:#d4e1e9;max-width:52ch}
+  .portada-buscar label {display:block;font-weight:650;margin-bottom:.4rem}
+  .portada-buscar div {display:flex;gap:.35rem;background:white;padding:.32rem;border-radius:.55rem}
+  .portada-buscar input {width:0;min-width:0;flex:1;background:white;color:#192e40;border:0;padding:.55rem}
+  .portada-buscar button {background:#b82234}
+  .accesos {margin-top:1rem;display:flex;flex-wrap:wrap;gap:1.5rem}
+  .accesos a,.portada-foto {color:white}
+  .accesos a {text-decoration:underline;text-underline-offset:.25em}
+  .portada-foto {min-height:290px;position:relative;overflow:hidden;border-radius:.75rem;isolation:isolate;background:#33534b}
+  .portada-foto img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+  .portada-foto::before {content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(5,18,28,.95));z-index:-1}
+  .portada-foto span {position:absolute;inset:auto 1.4rem 1.3rem;color:white;font-size:.9rem}
+  .portada-foto strong {display:flex;justify-content:space-between;gap:.6rem;font-size:clamp(1.25rem,2.3vw,1.9rem);line-height:1.16}
+  .colecciones {border-bottom:1px solid #cfdae0;background:white}
+  .colecciones div {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1.45rem;padding-block:1.1rem}
+  .colecciones a {color:#9e1927;font-weight:600}
+  @media(max-width:760px){.portada {padding:calc(var(--nav-height) + 1.3rem) 0 1.2rem}.apertura{grid-template-columns:1fr;gap:1.1rem}.apertura-copy{padding:0}.portada-foto{min-height:190px}.colecciones div{gap:.5rem .9rem}.apertura h1{font-size:2.85rem}}
 </style>
-
-<script>
-  (function() {
-    var track = document.getElementById('tickerTrack')
-    if (!track || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-
-    var html = track.innerHTML
-    var itemCount = track.children.length
-    track.innerHTML = html + html
-    var oneSet = track.scrollWidth / 2
-    track.innerHTML = html + html + html
-    var pos = 0
-    var playing = true
-
-    function tick() {
-      if (!playing) { requestAnimationFrame(tick); return }
-      pos -= 0.4
-      if (pos <= -oneSet) {
-        pos += oneSet
-        for (var i = 0; i < itemCount; i++) {
-          track.appendChild(track.children[0])
-        }
-      }
-      track.style.transform = 'translateX(' + pos + 'px)'
-      requestAnimationFrame(tick)
-    }
-
-    var bar = track.parentElement
-    bar.addEventListener('mouseenter', function() { playing = false })
-    bar.addEventListener('mouseleave', function() { playing = true })
-    bar.addEventListener('touchstart', function() { playing = false })
-    bar.addEventListener('touchend', function() { playing = true })
-
-    requestAnimationFrame(tick)
-  })()
-</script>

@@ -24,6 +24,12 @@ const CATEGORY_COLORS: Record<string, string> = {
   Deportes: '#E8D6FF',
   'Seguridad Vial': '#FFD6E8',
 }
+const portadas: Record<string, [string, string]> = {
+  'cfmoto-colombia-250-450-nk-sr-mt': ['30 mm', 'Entre los asientos de la 250NK y la 250SR'],
+  'medir-consumo-moto-dos-tanqueos': ['km ÷ litros', 'Cómo leer tu recibo de gasolina'],
+  'deportivas-carenadas-16-millones-colombia': ['$9.000', 'Entre la RS200 y la Gixxer SF 250 en vitrina'],
+}
+const portada = portadas[post.slug]
 const bgColor = CATEGORY_COLORS[post.category] || '#F0F0F0'
 ---
 
@@ -32,9 +38,7 @@ const bgColor = CATEGORY_COLORS[post.category] || '#F0F0F0'
     {post.cover_image ? (
       <img src={post.cover_image} alt={post.title} class="blog-card-img" loading="lazy" />
     ) : (
-      <div class="blog-card-placeholder">
-        <span>{post.category[0]}</span>
-      </div>
+      <div class="dato-portada"><strong>{portada?.[0] || post.category}</strong>{portada && <span>{portada[1]}</span>}</div>
     )}
   </a>
   <div class="blog-card-body">

@@ -3,6 +3,7 @@ title: "Guía de Mantenimiento Básico para Motos 125cc en Colombia (2026)"
 slug: guia-mantenimiento-basico-motos-125cc-2026
 category: "Guías"
 date: "2026-06-08"
+actualizado: "2026-12-08"
 excerpt: "Todo lo que necesitas saber sobre el mantenimiento de tu moto 125cc en Colombia en 2026: aceite, frenos, cadena, llantas y costos aproximados por servicio."
 cover_image: "/images/blog/guia-mantenimiento.webp"
 author: "Jhojan Jacome"
@@ -38,11 +39,7 @@ Si tu moto ya trae CBS o ABS (cada vez más común en los modelos 2026, adelant�
 ## 4. Llantas
 
 Revisa la presión al menos cada 15 días. La presión recomendada generalmente es:
-- **Delantera**: 28 PSI
-- **Trasera**: 32 PSI
-- **Juego de llantas 125cc**: $220.000 - $380.000 COP
-
-Recuerda que la nueva normativa exige llantas certificadas en las motos nuevas desde octubre de 2026; al reemplazar las tuyas, prioriza siempre llantas con certificación reconocida, sin importar si tu moto es anterior a esa fecha.
+Consulta la presión en frío y las medidas indicadas en el manual o la etiqueta de tu versión. Revisa si el fabricante distingue entre conducción individual y con pasajero.
 
 ## 5. Filtro de Aire
 

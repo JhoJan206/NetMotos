@@ -1,49 +1,35 @@
 ---
-title: "Nuevo impoconsumo del 19%: así suben los precios de las motos en Colombia en 2026"
+title: "Impoconsumo de motos en Colombia: qué pasó con el 19 % y cómo leer tu cotización"
 slug: nuevo-impoconsumo-19-motos-colombia-2026
-category: "Guías"
+category: "Normativa"
 date: "2026-07-10"
-excerpt: "El Decreto 1474 de 2025 ajustó el impoconsumo aplicado a motocicletas y ya se refleja en los precios de venta al público. Te explicamos qué cambió, a qué modelos afecta más y cómo calcular el precio real antes de comprar."
-cover_image: /images/blog/impoconsumo-motos-colombia.webp
-author: "Jhojan Jacome"
+actualizado: "2026-12-08"
+excerpt: "La Corte declaró inexequible el Decreto 1474 de 2025. Revisa qué dice la DIAN sobre las motos de más de 200 cc y cómo evitar sumar dos veces un impuesto al cotizar."
+cover_image: "/images/blog/impoconsumo-motos-colombia.webp"
+author: "Redacción NetMotos"
 ---
 
-Si notaste que el precio de tu moto soñada subió unos cuantos cientos de miles de pesos frente a lo que recordabas del año pasado, no es solo percepción. Varios concesionarios en Colombia ya están anunciando sus listas de precios con la leyenda "ajustados con nuevo impoconsumo del 19% de acuerdo al Decreto 1474 del 2025", y el efecto se nota más en las motocicletas de gama media y alta. Entender cómo funciona este impuesto te ayuda a calcular cuánto vas a pagar realmente y a no llevarte sorpresas cuando llegues al concesionario.
+**Corrección del 8 de diciembre de 2026.** Una versión anterior de esta guía atribuía al Decreto 1474 de 2025 un alza vigente del impoconsumo al 19 %. La Corte Constitucional declaró inexequible ese decreto en la Sentencia C-079 de 2026. Retiramos el cálculo anterior y los ejemplos de marcas a las que atribuía aumentos de precio. [Decisión de la Corte Constitucional](https://www.corteconstitucional.gov.co/relatoria/2026/C-079-26.htm)
 
-## Qué es el impoconsumo y por qué afecta a las motos
+## Qué dato de la moto importa
 
-El impuesto al consumo es un gravamen adicional al IVA que aplica sobre ciertos bienes, entre ellos motocicletas por encima de determinados rangos de cilindraje o valor. El Decreto 1474 de 2025 modificó las tarifas aplicables, y el ajuste ya se refleja en los precios de venta al público (PVP) que publican las marcas desde comienzos de 2026.
+Para las motocicletas de motor de pistón de la partida 87.11, la DIAN identifica en el artículo 512-3 del Estatuto Tributario una tarifa general del 8 % cuando la cilindrada supera los 200 cc. El nombre comercial puede estar redondeado. Revisa la cilindrada exacta de la versión en la ficha del fabricante antes de interpretar el desglose. [Concepto 003084 de 2026 de la DIAN](https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_3084_2026.htm)
 
-A diferencia del IVA (que actualmente es del 19% para motos en Colombia), el impoconsumo es selectivo: no todas las motos lo pagan, y las que lo pagan no siempre tienen la misma tarifa. El decreto estableció dos escalas principales: una para motos de hasta 200 cc (que suelen quedar exentas o con tarifas reducidas, salvo que el valor supere un umbral específico) y otra para motocicletas de mayor cilindraje o precio, donde la tarifa puede alcanzar el 19%. Esa es la razón por la que ves ajustes fuertes en modelos como la Classic 350 o la KTM 200 Duke, mientras que las AKT NKD 125 o Bajaj CT 125 siguen prácticamente igual.
+Por ejemplo, una referencia de 199,5 cc y otra de 249 cc quedan a lados distintos de ese umbral aunque en una lista comercial pertenezcan a la misma categoría de uso. El impuesto nacional al consumo y el IVA son conceptos distintos. Para interpretar la cotización, pide que el vendedor te diga qué impuestos están incluidos en el valor publicado.
 
-## Cómo calcular cuánto impoconsumo pagas
+## Cómo comparar dos cotizaciones
 
-Para el comprador promedio, lo más sencillo es revisar el precio de lista actualizado publicado por la marca. Los concesionarios oficiales están obligados a desglosar el valor del vehículo y los impuestos aplicados en la factura de compra. Sin embargo, puedes hacerte una idea aproximada con esta fórmula:
+Supón que una vitrina anuncia $20.000.000 con impuestos incluidos. Aplicar otro 8 % al total le añadiría $1.600.000 que el anuncio no te está pidiendo pagar. La comparación relevante es cuánto te cuesta recibir la misma versión en tu ciudad. Solicita por escrito estos cuatro datos a cada vendedor.
 
-- Busca el precio base de la moto sin impuestos (no siempre es fácil de encontrar, pero algunas marcas lo publican en sus páginas corporativas).
-- Súmale el 19% de IVA.
-- Si la moto entra en las categorías gravadas, súmale el porcentaje de impoconsumo que corresponda según el cilindraje y el valor. Puede ir desde el 8% hasta el 19% adicional sobre el valor base.
+| Dato | Qué comprobar |
+| --- | --- |
+| Referencia exacta | Cilindrada, versión y año modelo |
+| Precio del vehículo | Impuestos ya incluidos y vigencia de la cotización |
+| Gastos de entrega | Matrícula, placa, SOAT y qué conceptos pagas por separado |
+| Descuento ofrecido | Si exige crédito, accesorios o un medio de pago determinado |
 
-En la práctica, los precios que ves en las fichas técnicas de NetMotos ya incluyen todos los impuestos, porque los tomamos de las listas oficiales de cada concesionario. Pero entender la estructura te sirve si estás comparando cotizaciones de distintos vendedores y ves diferencias que no sabes explicar.
+Mantén separadas la cotización de compra y la estimación de uso. El combustible mensual depende de tu recorrido y puedes proyectarlo en la [calculadora de consumo](/calculadora-consumo).
 
-## A quién le pega más el cambio
+## Si tu factura cita el decreto
 
-El impacto no es uniforme. Las motos de cilindraje bajo (125cc, la mayoría de las más vendidas en Colombia como la AKT NKD 125 o la Bajaj CT125) prácticamente no sienten el ajuste, porque suelen estar fuera del rango donde aplica la tarifa más alta. El golpe se nota más en motocicletas de gama media-alta y en modelos premium importados, donde el precio base ya es mayor y el porcentaje adicional se traduce en cifras más altas en pesos.
-
-Un ejemplo claro es la **Royal Enfield Classic 350**: en 2023, cuando se lanzó su versión ensamblada en Antioquia, el precio de venta al público rondaba los $17.500.000. Hoy, con el ajuste tributario ya incorporado, el valor de referencia supera los $19.900.000, un salto que no responde a cambios mecánicos del modelo sino, en buena parte, al nuevo componente impositivo. Otro caso que hemos registrado es la **Suzuki Gixxer SF 250**, que también refleja un incremento cercano al 10% frente a su precio de 2024.
-
-## Modelos que se salvan del ajuste
-
-Si tu presupuesto es ajustado y quieres evitar el impacto del impoconsumo, las motos de 125 cc y hasta 150 cc son tu mejor opción. Modelos como la **Yamaha YBR 125**, la **Suzuki GN 125**, la **AKT NKD 125** o la **Bajaj Pulsar NS125** mantienen precios estables porque el impoconsumo no aplica (o aplica tarifas muy reducidas) en esos rangos de cilindraje y valor. Incluso algunas de 160 cc como la **Hero Xtreme 160R** o la **TVS Apache RTR 160** se mantienen fuera del radar del ajuste más fuerte, aunque conviene verificar el precio actualizado porque el umbral de valor también importa.
-
-## Cómo lo están comunicando las marcas
-
-Varias marcas, entre ellas Royal Enfield y Suzuki, han optado por ser explícitas al respecto: sus páginas de precios incluyen ahora una nota aclarando que los valores están "ajustados con nuevo impoconsumo" o que "el precio de venta es sugerido al público incluido impuestos (IVA e Impoconsumo si aplica)". Es una forma de anticiparse a las preguntas de los compradores que comparan el precio actual con el que recuerdan de hace uno o dos años.
-
-Otras marcas, particularmente las del segmento económico, simplemente actualizaron sus listas de precios sin mayor explicación, asumiendo que el comprador de motos de bajo cilindraje no se va a ver afectado por el cambio normativo. Lo cierto es que la comunicación ha sido desigual: mientras que algunos concesionarios incluyen una nota al pie en cada cotización, otros entregan el precio sin desglose, lo que puede generar confusión.
-
-## Qué significa esto para tu bolsillo
-
-Si estás planeando comprar una moto de gama media o alta en Colombia durante 2026, conviene que factores este ajuste en tu presupuesto y no te guíes por precios que viste en redes sociales o comparadores desactualizados. En NetMotos actualizamos nuestras fichas técnicas con los precios más recientes de cada concesionario oficial, precisamente para evitar esa clase de sorpresas al momento de cotizar. Te recomendamos visitar la [ficha técnica](/fichas-tecnicas) del modelo que te interesa y verificar el precio publicado antes de hacer cualquier cálculo.
-
-La recomendación de siempre sigue vigente: usa nuestra [calculadora de consumo](/calculadora-consumo) para proyectar el costo total de propiedad —combustible, SOAT y mantenimiento— antes de decidirte, porque el precio de lista es solo una parte de la ecuación. Un ajuste del 19% en el impoconsumo duele al firmar el crédito, pero el gasto recurrente de gasolina y mantenimiento termina pesando más en el largo plazo.
+Guarda la factura y la fecha de la operación. La sentencia distingue los tributos pagados mientras el decreto produjo efectos y contempla condiciones para acreditar pagos. Un aviso antiguo de una marca no determina el tratamiento de una operación concreta. Consulta la decisión completa y el canal de la DIAN si necesitas revisar un cobro individual. [Sentencia C-079 de 2026](https://www.corteconstitucional.gov.co/relatoria/2026/C-079-26.htm)

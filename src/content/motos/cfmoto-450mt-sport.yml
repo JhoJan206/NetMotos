@@ -1,0 +1,36 @@
+id: "cfmoto-450mt-sport"
+slug: "cfmoto-450mt-sport"
+marca: "CFMOTO"
+modelo: "450MT Sport"
+nombre_completo: "CFMOTO 450MT Sport"
+anio: 2027
+tipo: "Doble Propósito"
+motor: "2 cilindros en línea, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 449
+potencia_hp: 42.1
+potencia_rpm: 8500
+torque_nm: 42
+torque_rpm: 6500
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 17.5
+peso_kg: 175
+base_peso: "en vacío"
+altura_asiento_mm: 820
+suspension_delantera: "Horquilla invertida de 41 mm, ajustables compresión y rebote KYB"
+suspension_trasera: "Monoamortiguador precarga, compresión y rebote ajustable KYB"
+freno_delantero: "Disco único de 320 mm cuatro pistones J.JUAN"
+freno_trasero: "Disco de 240 mm de un pistón J.JUAN"
+llanta_delantero: "90/90 R21"
+llanta_trasero: "140/70 R18"
+abs: "Doble canal, BOSCH"
+precio_cop: 38990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "En la ficha colombiana, Sport conserva las medidas de rueda y el motor de la Rally. La marca distingue el guardabarros de esta versión. Si compras para viajar, verifica la compatibilidad de tus soportes de equipaje y solicita el peso máximo autorizado en el manual de la unidad."
+pros:
+  - "Mismo tanque y altura de asiento que la versión Rally."
+contras:
+  - "El peso de 175 kg está expresado en vacío. El equipaje y los líquidos cambian la carga que tendrás que mover."
+fuentes:
+  - nombre: "CFMOTO Colombia · 450MT Sport"
+    url: "https://cfmotocolombia.com/motos-cfmotos/450mt-sport/"

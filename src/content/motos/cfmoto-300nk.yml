@@ -1,0 +1,36 @@
+id: "cfmoto-300nk"
+slug: "cfmoto-300nk"
+marca: "CFMOTO"
+modelo: "300NK"
+nombre_completo: "CFMOTO 300NK"
+anio: 2027
+tipo: "Naked"
+motor: "Monocilíndrico, 4 tiempos, refrigeración líquida,DOHC"
+cilindraje: 292
+potencia_hp: 27.8
+potencia_rpm: 8750
+torque_nm: 25
+torque_rpm: 7000
+alimentacion: "Inyección electrónica BOSCH"
+capacidad_tanque_l: 12.5
+peso_kg: 151
+base_peso: "en vacío"
+altura_asiento_mm: 795
+suspension_delantera: "Horquilla invertida de 35mm"
+suspension_trasera: "Monoamortiguador central hidráulico de resorte"
+freno_delantero: "Disco de 292mm cuatro pistones"
+freno_trasero: "Disco de 220mm de un piston"
+llanta_delantero: "110/70 R17"
+llanta_trasero: "140/60 R17"
+abs: "Doble canal"
+precio_cop: 21990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "Los 300 del nombre corresponden a 292 cc en la ficha colombiana. Frente a la CFLITE 250NK, el asiento queda a la misma altura y el tanque tiene la misma capacidad. El argumento para pagar la diferencia conviene buscarlo en el peso y en el equipamiento de la unidad cotizada."
+pros:
+  - "151 kg en vacío con asiento a 795 mm."
+contras:
+  - "El salto desde la 250NK apenas cambia la potencia máxima declarada."
+fuentes:
+  - nombre: "CFMOTO Colombia · 300NK"
+    url: "https://cfmotocolombia.com/motos-cfmotos/300nk/"

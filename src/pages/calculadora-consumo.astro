@@ -3,6 +3,10 @@ import BaseLayout from '../layouts/BaseLayout.astro'
 import AdSlot from '../components/AdSlot.astro'
 import CalculadoraForm from '../components/CalculadoraForm'
 
+import { getCollection } from 'astro:content'
+
+const catalogo = (await getCollection('motos')).map(({data}) => ({slug:data.slug,nombre:data.nombre_completo,cc:data.cilindraje,rendimiento:data.fuentes?.length ? data.consumo_km_l : undefined})).sort((a,b)=>a.nombre.localeCompare(b.nombre,'es'))
+
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
@@ -34,14 +38,14 @@ const schema = {
       </div>
       <div class="calc-layout">
         <div class="calc-form-wrapper">
-          <CalculadoraForm client:load />
+          <CalculadoraForm client:load catalogo={catalogo} />
         </div>
         <aside class="calc-sidebar">
           <AdSlot id="sidebar-calculadora" />
           <div class="sidebar-card">
-            <h4>¿No sabes el consumo de tu moto?</h4>
-            <p>Revisa la ficha técnica de tu modelo para ver el consumo oficial.</p>
-            <a href="/fichas-tecnicas" class="btn btn-primary btn-sm">Ver fichas</a>
+            <h2>Cómo medir el consumo</h2>
+            <p>Divide los kilómetros recorridos entre los litros que repusiste hasta el mismo nivel. Si el recibo está en galones, multiplica esa cantidad por 3,7854.</p>
+            <a href="/blog/medir-consumo-moto-dos-tanqueos" class="btn btn-primary btn-sm">Ver ejemplo paso a paso</a>
           </div>
         </aside>
       </div>

@@ -1,0 +1,36 @@
+id: "cfmoto-800mt-x"
+slug: "cfmoto-800mt-x"
+marca: "CFMOTO"
+modelo: "800MT-X"
+nombre_completo: "CFMOTO 800MT-X"
+anio: 2026
+tipo: "Doble Propósito"
+motor: "Bicilíndrico, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 799
+potencia_hp: 91
+potencia_rpm: 8250
+torque_nm: 86
+torque_rpm: 6500
+peso_kg: 220
+base_peso: "en vacío"
+altura_asiento_mm: 830
+asiento_alternativo_mm: 870
+distancia_suelo_mm: 240
+suspension_delantera: "Horquilla invertida con 230mm de recorrido y regulable en precarga, compresión y rebote YU'AN"
+suspension_trasera: "Monoamortiguador rebote y compresión ajustable YU'AN"
+freno_delantero: "Doble disco, pinza de fijación radial 320 mm J.JUAN"
+freno_trasero: "Disco 260 mm doble pistón J.JUAN"
+llanta_delantero: "90/90 R21"
+llanta_trasero: "150/70 R18"
+abs: "Doble canal – En curva"
+precio_cop: 51990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "El catálogo indica dos alturas de referencia entre 830 y 870 mm. Al solicitar la unidad, confirma qué configuración te entregan. Entre las 800MT, la X destaca por 240 mm de distancia libre al suelo y rueda delantera de 21 pulgadas, dos datos útiles si alternas asfalto y vías sin pavimentar."
+pros:
+  - "Horquilla de 230 mm de recorrido y rueda delantera de 21 pulgadas."
+contras:
+  - "La configuración alta eleva el sillín a 870 mm."
+fuentes:
+  - nombre: "CFMOTO Colombia · 800MT-X"
+    url: "https://cfmotocolombia.com/motos-cfmotos/800-mt-x/"

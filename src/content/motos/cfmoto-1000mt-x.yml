@@ -1,0 +1,38 @@
+id: "cfmoto-1000mt-x"
+slug: "cfmoto-1000mt-x"
+marca: "CFMOTO"
+modelo: "1000MT-X"
+nombre_completo: "CFMOTO 1000MT-X"
+anio: 2027
+tipo: "Doble Propósito"
+motor: "Bi-cilíndrico en línea, refrigeración líquida, EFI, 8 válvulas, DOHC"
+cilindraje: 946.2
+potencia_hp: 111.3
+potencia_rpm: 8500
+torque_nm: 105
+torque_rpm: 6250
+alimentacion: "Inyección electrónica"
+transmision: "Manual de 6 velocidades"
+capacidad_tanque_l: 22.5
+peso_kg: 222
+base_peso: "en orden de marcha"
+altura_asiento_mm: 830
+asiento_alternativo_mm: 870
+suspension_delantera: "Horquillas USD de 48 mm, totalmente ajustables, KYB"
+suspension_trasera: "Monoamortiguador, totalmente ajustable, KYB"
+freno_delantero: "Discos dobles de 320 mm, pinzas radiales, Brembo"
+freno_trasero: "Disco único de 260 mm, pinza de dos pistones, Brembo"
+llanta_delantero: "90/90 R21, Pirelli STR"
+llanta_trasero: "150/70 R18, Pirelli STR"
+abs: "ABS BOSCH y ABS en curva"
+precio_cop: 64990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "El 1000 de su nombre corresponde a 946,2 cc. La ficha colombiana expresa la potencia en kW y el peso en orden de marcha. Aquí convertimos los 83 kW a aproximadamente 111,3 HP mecánicos. Al compararla con la 800MT-X, ten presente que el peso de esta última se anuncia en vacío."
+pros:
+  - "Depósito de 22,5 litros y dos alturas de asiento publicadas."
+contras:
+  - "La altura y el recorrido de suspensión dependen de la configuración elegida."
+fuentes:
+  - nombre: "CFMOTO Colombia · 1000MT-X"
+    url: "https://cfmotocolombia.com/motos-cfmotos/1000mt-x/"

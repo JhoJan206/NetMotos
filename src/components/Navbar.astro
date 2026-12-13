@@ -8,7 +8,7 @@ const currentPath = Astro.url.pathname
       <img src="/images/Logo.png" alt="NetMotos" class="brand-logo" width="36" height="36" />
       <span class="brand-text">NetMotos</span>
     </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menú">
+    <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-controls="navMenu" aria-expanded="false">
       <span class="hamburger" />
     </button>
     <div class="nav-menu" id="navMenu">
@@ -26,7 +26,7 @@ const currentPath = Astro.url.pathname
   const menu = document.getElementById('navMenu')
   if (toggle && menu) {
     toggle.addEventListener('click', () => {
-      menu.classList.toggle('open')
+      toggle.setAttribute('aria-expanded', String(menu.classList.toggle('open')))
       toggle.querySelector('.hamburger')?.classList.toggle('open')
     })
   }

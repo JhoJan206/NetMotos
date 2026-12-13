@@ -1,10 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { formatCOP } from '../utils/formatCurrency'
 
 interface FormState {
   kmMes: number
   precioGalon: number
-  consumoKmL: number
   categoria: string
 }
 
@@ -17,30 +16,49 @@ interface Resultados {
   totalMes: number
 }
 
-const LITROS_POR_GALON = 3.785
+const LITROS_POR_GALON = 3.785411784
 
 const CATEGORIAS: Record<string, { label: string; soat: number; mantenimiento: number }> = {
-  ciclomotor: { label: 'Ciclomotor (hasta 50cc)', soat: 124100, mantenimiento: 250000 },
+  ciclomotor: { label: 'Ciclomotor registrado', soat: 124100, mantenimiento: 250000 },
   menos100: { label: 'Menos de 100cc', soat: 256200, mantenimiento: 350000 },
   '100a200': { label: '100cc a 200cc', soat: 343300, mantenimiento: 450000 },
   motocarro: { label: 'Motocarro o tricimoto', soat: 386900, mantenimiento: 600000 },
   mas200: { label: 'Más de 200cc', soat: 761400, mantenimiento: 800000 },
 }
 
-export default function CalculadoraForm() {
+type Referencia = { slug: string, nombre: string, cc: number, rendimiento?: number }
+export default function CalculadoraForm({catalogo}: {catalogo: Referencia[]}) {
+  const [modelo,setModelo] = useState('')
+  const [presupuesto,setPresupuesto] = useState('450000')
   const [form, setForm] = useState<FormState>({
     kmMes: 500,
     precioGalon: 16000,
-    consumoKmL: 50,
     categoria: '100a200',
   })
 
   const [resultados, setResultados] = useState<Resultados | null>(null)
 
+  const [rendimiento,setRendimiento] = useState('50')
+  function elegir(slug: string) {
+    setModelo(slug)
+    setResultados(null)
+    const moto = catalogo.find(m => m.slug === slug)
+    if (!moto) return
+    const categoria = moto.slug.includes('karguero') ? 'motocarro' : moto.cc < 100 ? 'menos100' : moto.cc <= 200 ? '100a200' : 'mas200'
+    setForm(f => ({...f,categoria}))
+    setRendimiento(moto.rendimiento ? String(moto.rendimiento) : '')
+    setPresupuesto(String(CATEGORIAS[categoria].mantenimiento))
+  }
+  useEffect(() => {
+    const slug = new URLSearchParams(location.search).get('moto')
+    if (slug && catalogo.some(m => m.slug === slug)) elegir(slug)
+  }, [catalogo])
+
   const calcular = (e: React.FormEvent) => {
     e.preventDefault()
 
-    const consumo = form.consumoKmL > 0 ? form.consumoKmL : 1
+    const consumo = Number(rendimiento)
+    if (!Number.isFinite(consumo) || consumo <= 0) return
     const litrosAno = (form.kmMes * 12) / consumo
     const litrosMes = form.kmMes / consumo
     const costoAnoGasolina = (litrosAno / LITROS_POR_GALON) * form.precioGalon
@@ -48,7 +66,7 @@ export default function CalculadoraForm() {
 
     const categoria = CATEGORIAS[form.categoria] ?? CATEGORIAS['100a200']
     const soat = categoria.soat
-    const mantenimiento = categoria.mantenimiento
+    const mantenimiento = Number(presupuesto)
 
     setResultados({
       costoMesGasolina: Math.round(costoMesGasolina),
@@ -62,11 +80,18 @@ export default function CalculadoraForm() {
 
   return (
     <>
-      <form className="calc-form" onSubmit={calcular}>
+      <form className="calc-form" onSubmit={calcular} onChange={() => setResultados(null)}>
+        <div className="calc-field"><label htmlFor="calc-modelo">Moto de referencia</label>
+          <select id="calc-modelo" value={modelo} onChange={e=>elegir(e.target.value)}>
+            <option value="">Usar mis propios datos</option>
+            {catalogo.map(m=><option key={m.slug} value={m.slug}>{m.nombre}</option>)}
+          </select>
+        </div>
         <div className="calc-field">
-          <label>Kilómetros por mes</label>
+          <label htmlFor="calc-km">Kilómetros por mes</label>
           <input
             type="number"
+            id="calc-km"
             value={form.kmMes}
             onChange={e => setForm(f => ({ ...f, kmMes: Number(e.target.value) }))}
             min={1}
@@ -75,9 +100,10 @@ export default function CalculadoraForm() {
           />
         </div>
         <div className="calc-field">
-          <label>Precio del galón de gasolina corriente (COP)</label>
+          <label htmlFor="calc-galon">Precio local del galón que usas (COP)</label>
           <input
             type="number"
+            id="calc-galon"
             value={form.precioGalon}
             onChange={e => setForm(f => ({ ...f, precioGalon: Number(e.target.value) }))}
             min={1000}
@@ -86,20 +112,19 @@ export default function CalculadoraForm() {
           />
         </div>
         <div className="calc-field">
-          <label>Consumo de tu moto (km por litro)</label>
+          <label htmlFor="calc-rendimiento">Rendimiento medido o estimado (km/L)</label>
           <input
             type="number"
-            value={form.consumoKmL}
-            onChange={e => setForm(f => ({ ...f, consumoKmL: Number(e.target.value) }))}
-            min={10}
-            max={100}
-            required
-            step="0.5"
+            id="calc-rendimiento"
+            value={rendimiento}
+            placeholder="Ingresa tu medición"
+            onChange={e=>setRendimiento(e.target.value)}
+            min="0.01" step="any" required
           />
         </div>
         <div className="calc-field">
-          <label>Cilindraje (define el SOAT)</label>
-          <select value={form.categoria} onChange={e => setForm(f => ({ ...f, categoria: e.target.value }))}>
+          <label htmlFor="calc-cat">Categoría del SOAT 2026</label>
+          <select id="calc-cat" value={form.categoria} onChange={e => { const categoria=e.target.value; setForm(f => ({ ...f,categoria })); setPresupuesto(String(CATEGORIAS[categoria].mantenimiento)) }}>
             {Object.entries(CATEGORIAS).map(([value, { label }]) => (
               <option key={value} value={value}>
                 {label}
@@ -107,13 +132,17 @@ export default function CalculadoraForm() {
             ))}
           </select>
         </div>
+        <div className="calc-field"><label htmlFor="calc-mantenimiento">Tu presupuesto anual de mantenimiento (COP)</label>
+          <input id="calc-mantenimiento" type="number" min="0" step="1" required value={presupuesto} onChange={e=>setPresupuesto(e.target.value)} />
+        </div>
+        <p>El precio del galón y el mantenimiento son ejemplos editables. Para el SOAT usamos la <a href="https://www.superfinanciera.gov.co/publicaciones/10114908/soat/">tabla de 2026</a>. El total reúne estos tres gastos.</p>
         <button type="submit" className="btn btn-primary">
           Calcular
         </button>
       </form>
 
       {resultados && (
-        <div className="calc-results">
+        <div className="calc-results" aria-live="polite">
           <h3>Resultados Estimados</h3>
           <div className="results-grid">
             <div className="result-card">

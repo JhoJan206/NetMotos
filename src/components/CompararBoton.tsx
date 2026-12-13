@@ -1,45 +1,17 @@
-import { useState, useEffect } from 'react'
-
-interface MotoItem {
-  id: string
-}
+import { useEffect, useState } from 'react'
+import { leerSeleccion, guardarSeleccion } from '../utils/seleccion'
 
 export default function CompararBoton({ motoId }: { motoId: string }) {
-  const [enComparador, setEnComparador] = useState(false)
-  const [count, setCount] = useState(0)
-
-  useEffect(() => {
-    const saved = sessionStorage.getItem('comparador')
-    const list: MotoItem[] = saved ? JSON.parse(saved) : []
-    setEnComparador(list.some((m: MotoItem) => m.id === motoId))
-    setCount(list.length)
-  }, [motoId])
-
-  const toggle = () => {
-    const saved = sessionStorage.getItem('comparador')
-    let list: MotoItem[] = saved ? JSON.parse(saved) : []
-    const exists = list.findIndex((m: MotoItem) => m.id === motoId)
-    if (exists >= 0) {
-      list = list.filter((m: MotoItem) => m.id !== motoId)
-    } else {
-      if (list.length >= 3) list = list.slice(1)
-      list.push({ id: motoId })
-    }
-    sessionStorage.setItem('comparador', JSON.stringify(list))
-    setEnComparador(!exists)
-    setCount(list.length)
+  const [ids,setIds] = useState<string[]>([])
+  useEffect(() => { setIds(leerSeleccion()) }, [motoId])
+  const dentro = ids.includes(motoId)
+  function toggle() {
+    const next = dentro ? ids.filter(id => id !== motoId) : [...ids.slice(-2), motoId]
+    guardarSeleccion(next)
+    setIds(next)
   }
-
-  return (
-    <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: 'wrap' }}>
-      <button className={`btn ${enComparador ? 'btn-outline' : 'btn-primary'}`} onClick={toggle}>
-        {enComparador ? 'Quitar del comparador' : 'Agregar al comparador'}
-      </button>
-      {count > 0 && (
-        <a href="/comparador" className="btn btn-secondary">
-          Ver comparador ({count})
-        </a>
-      )}
-    </div>
-  )
+  return <div className="hero-actions">
+    <button type="button" aria-pressed={dentro} className="btn btn-primary" onClick={toggle}>{dentro ? 'Quitar del comparador' : 'Agregar al comparador'}</button>
+    {ids.length > 0 && <a className="btn btn-secondary" href={'/comparador?motos=' + ids.join(',')}>Ver comparador ({ids.length})</a>}
+  </div>
 }

@@ -1,86 +1,48 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro'
-import MotoCard from '../../components/MotoCard.astro'
-import AdSlot from '../../components/AdSlot.astro'
+import BaseLayout from '@layouts/BaseLayout.astro'
+import MotoCard from '@components/MotoCard.astro'
+import AdSlot from '@components/AdSlot.astro'
 import { getCollection } from 'astro:content'
-import { slugify } from '../../utils/slugify'
+import { slugify } from '@utils/slugify'
+import { formatCOP } from '@utils/formatCurrency'
 
 export async function getStaticPaths() {
-  const motos = await getCollection('motos')
-  const marcas = [...new Set(motos.map(m => m.data.marca))]
-  return marcas.map(marca => ({
+  const motos = (await getCollection('motos')).map(entry => entry.data)
+  return [...new Set(motos.map(m => m.marca))].map(marca => ({
     params: { marca: slugify(marca) },
-    props: {
-      marcaNombre: marca,
-      motos: motos.filter(m => m.data.marca === marca).map(m => m.data),
-    },
+    props: { marca, motos: motos.filter(m => m.marca === marca).sort((a,b)=>a.cilindraje-b.cilindraje || a.modelo.localeCompare(b.modelo,'es')) }
   }))
 }
-
-const { marcaNombre, motos } = Astro.props
-const marcaSlug = slugify(marcaNombre)
-
-const MARCAS_INFO: Record<string, string> = {
-  AKT: 'AKT Motos es la marca colombiana más importante del sector, con una red de concesionarios que cubre prácticamente todos los municipios del país. Su portafolio está pensado para el mercado local: motos económicas, resistentes y con repuestos disponibles en cualquier taller. La NKD 125, la TTR 125 doble propósito y la Flex Evolution semiautomática son algunos de sus modelos más vendidos. AKT compite directamente con Bajaj y Hero en el segmento de entrada, pero su ventaja diferencial es la capilaridad: encuentras servicio técnico y repuestos originales hasta en pueblos donde otras marcas no llegan. También han incursionado en cilindradas mayores con modelos adventure y naked, aunque su fortaleza sigue estando en las motos de 125 a 200 cc. Para el comprador colombiano que prioriza el costo de mantenimiento y la disponibilidad de repuestos sobre las prestaciones, AKT es casi siempre la opción más práctica.',
-  Suzuki: 'Suzuki tiene una presencia sólida en Colombia gracias a modelos que han marcado generaciones de motociclistas. La GN 125 es un ícono de confiabilidad que se ha mantenido vigente por décadas, y la Gixxer SF 250 representa la entrada al segmento deportivo con carenado completo. En el portafolio local también destacan la GSX-S150 ABS, una 150 cc con refrigeración líquida y DOHC que no tiene competencia directa en prestaciones. La red de servicio Suzuki en Colombia es amplia, con concesionarios en las principales ciudades y cobertura en ciudades intermedias. El respaldo de la marca japonesa y la calidad de ensamble hacen que las Suzuki mantengan un buen valor de reventa. Para el motero que busca algo distinto a las marcas masivas sin sacrificar confiabilidad japonesa, Suzuki ofrece un balance atractivo entre calidad y precio.',
-  TVS: 'TVS Motor Company es un fabricante indio con una presencia creciente en Colombia gracias a modelos que destacan por su relación precio-equipamiento. La Apache RTR 200 4V es una de las naked más completas del segmento, con tres modos de manejo seleccionables, ABS de doble canal y refrigeración por aceite. La Apache RTR 160 compite directamente con la Yamaha FZ 3.0 y la Hero Xtreme 160R, ofreciendo doble freno de disco y un motor que responde bien en ciudad. En el segmento de 125 cc, la Raider se destaca por tener inyección electrónica y doble freno de disco cuando la mayoría de sus rivales todavía usan carburador y tambor trasero. El principal desafío de TVS en Colombia sigue siendo la red de servicio, que aunque ha mejorado en los últimos años, todavía no tiene la cobertura de Honda o AKT en pueblos pequeños. Para el comprador urbano que valora la tecnología y el rendimiento por encima de la tradición de marca, TVS es una opción cada vez más difícil de ignorar.',
-  Bajaj: 'Bajaj Auto es el fabricante indio más grande del mundo y en Colombia compite directamente con AKT en el segmento de motos económicas. La Pulsar NS125 y la CT125 son sus modelos de entrada, ofreciendo diseño deportivo a precios agresivos. En el segmento de las 200 cc, la Pulsar NS200 FI ABS SC es una de las naked más vendidas del país, con 24 HP y un precio competitivo de $13.199.000 que la coloca como la opción sensata frente a la KTM 200 Duke. Bajaj ha mejorado significativamente su red de servicio en los últimos años, con concesionarios en la mayoría de las capitales departamentales y repuestos disponibles en el mercado de posventa. La tecnología DTS-i de triple bujía y el monoamortiguador Nitrox son sellos distintivos de la marca. Para el motero joven que busca una naked con estilo deportivo sin gastar lo que cuesta una KTM o una Honda, Bajaj sigue siendo la referencia en relación costo-beneficio.',
-  Yamaha: 'Yamaha Motor es sinónimo de tecnología y rendimiento en el mercado colombiano. Su portafolio abarca desde la YBR 125, una de las motos de trabajo más confiables del país, hasta la MT-15 con motor VVA de distribución variable que entrega 18.6 HP, la cifra más alta del segmento de 155 cc. La NMAX 155 es el scooter más vendido de Colombia, con ABS de doble canal y un motor Blue Core eficiente. La FZ Versión 3.0 FI representa la naked equilibrada por excelencia, con 13 HP y el tanque más grande de su categoría (13 litros). La red de concesionarios Yamaha es una de las más extensas del país, con presencia en la mayoría de los municipios colombianos y un servicio postventa que respalda la inversión. El valor de reventa de las Yamaha se mantiene alto porque la percepción de calidad y durabilidad está muy arraigada entre los compradores colombianos. Para quien busca una moto que dure años con mantenimiento básico, Yamaha es casi siempre la respuesta correcta.',
-  Honda: 'Honda es el fabricante de motos más grande del mundo y en Colombia su presencia es igual de dominante. La CB125F con inyección PGM-FI es la entrada al universo Honda, ofreciendo un motor que arranca siempre sin importar el clima. La CB190R 2.0 ocupa un nicho único de 184 cc con suspensión invertida y ABS delantero. En el segmento doble propósito, la XR150L 2.0 ABS es la evolución de un modelo con más de 20 años en el mercado colombiano, con ABS delantero y suspensión invertida. La red de servicio Honda, operada por Fanalca, es la más grande del país: encuentras concesionarios y talleres autorizados en cada ciudad y en la mayoría de los municipios. Los repuestos originales se consiguen en cualquier almacén de repuestos, no solo en concesionarios. Esa capilaridad es la razón principal por la que Honda mantiene su posición de liderazgo, a pesar de que en algunos segmentos sus modelos tienen especificaciones más conservadoras que la competencia. Para el comprador que prioriza la tranquilidad de tener servicio técnico cerca y repuestos disponibles, Honda no tiene rival.',
-  Hero: 'Hero MotoCorp es el fabricante más grande de India y desde su llegada a Colombia ha buscado posicionarse con modelos que ofrecen una buena relación precio-equipamiento. La Hunk 125R y la Xtreme 160R son sus representantes en el mercado local. La Xtreme 160R compite directamente con la Yamaha FZ 3.0 y la TVS Apache RTR 160, ofreciendo 15.2 HP con inyección electrónica a un precio de $5.490.000 que la hace muy competitiva. El principal desafío de Hero sigue siendo la red de servicio: aunque la marca ofrece garantía de 2 años, la cobertura de concesionarios es limitada en comparación con Honda, Yamaha o AKT, concentrándose principalmente en las grandes ciudades. Para el comprador que vive en Bogotá, Medellín, Cali o Barranquilla y quiere un modelo con buen equipamiento por menos de $6 millones, Hero es una opción a considerar seriamente. Para quienes están en zonas rurales o ciudades intermedias, conviene verificar primero si hay un taller autorizado cerca antes de decidir la compra.',
-  KTM: 'KTM es el fabricante austriaco especializado en motos de alto rendimiento, conocido por su característico color naranja y su filosofía de peso ligero y chasis deportivo. En Colombia, la KTM 200 Duke es la puerta de entrada a la marca, ofreciendo 24.7 HP, horquilla invertida WP APEX de 45 mm y ABS ByBre de doble canal, componentes que no se encuentran en ninguna rival al mismo precio. Desde 2026, KTM extendió la garantía a 4 años sin límite de kilometraje, un movimiento que busca tranquilizar al comprador colombiano frente al costo de mantenimiento de una marca importada. La red de concesionarios KTM está presente en las principales ciudades del país, aunque la cobertura no es tan amplia como la de marcas japonesas. Los repuestos originales tienen un costo mayor que los de una Bajaj o una AKT, y no siempre están disponibles de inmediato. Para el motero que valora la experiencia de manejo por encima del costo de mantenimiento, y que busca componentes de suspensión y frenado de nivel superior, KTM ofrece una propuesta única en el segmento de las 200 cc.',
-  'Royal Enfield': 'Royal Enfield es una marca británica con más de 120 años de historia, y desde 2023 cuenta con una planta de ensamble en Antioquia que refuerza su presencia en Colombia. La Classic 350 es su modelo insignia: un motor de 349 cc con 27 Nm de torque, inyección electrónica, ABS de doble canal y un diseño clásico con llantas de rayos y faro redondo. El ensamble local permite que la Classic 350 tenga componentes nacionales en pintura y detalles, conectándola con el mercado colombiano de una forma que ninguna otra moto importada logra. El precio de $19.900.000 la coloca en un segmento aspiracional, compitiendo más con motos de mayor cilindraje que con las naked y deportivas de su mismo rango de precio. La red de servicio Royal Enfield ha crecido significativamente desde el inicio del ensamble local, con concesionarios en las principales ciudades. Para el motero que busca una experiencia de manejo pausada y con carácter, donde el estilo y la presencia pesan tanto como las prestaciones, la Royal Enfield Classic 350 es una decisión que va más allá de lo racional y se acerca más a una declaración de principios.',
-  BMW: 'BMW Motorrad es la división de motos del fabricante alemán y en Colombia representa el escalón premium del mercado. Su modelo de acceso es la G 310 R, una naked de 313 cc con 34 HP y un motor de cilindro invertido que baja el centro de gravedad y permite un chasis más compacto y ágil. Es una moto que se compra por lo que no aparece en la ficha: calidad de acabados, tornillería, pintura y un comportamiento de chasis que se siente sólido en curva y en frenadas fuertes. El precio de $27.990.000 la ubica por encima de las naked japonesas de 300 cc, así que la decisión rara vez es racional. La red de concesionarios BMW Motorrad en Colombia está concentrada en las principales ciudades, con cobertura limitada en ciudades intermedias y prácticamente nula en zonas rurales. Los repuestos son importados y su costo es superior al de cualquier marca generalista, aunque los intervalos de servicio son largos y la moto está construida para durar. Para el comprador que valora la experiencia de marca, el refinamiento mecánico y la calidad de construcción por encima del precio por caballo, BMW ofrece algo que ninguna marca de volumen puede replicar. Para quien prioriza costo de mantenimiento y cobertura de servicio, conviene mirar primero las opciones japonesas o indias.',
-  Kawasaki: 'Kawasaki es uno de los cuatro grandes fabricantes japoneses y en Colombia se ha especializado en el segmento de media cilindraje con una propuesta claramente deportiva. Su modelo más representativo es la Ninja 400, una deportiva carenada con motor bicilíndrico de 399 cc y 48 HP que domina la categoría por prestaciones, refinamiento y valor de reventa. La Z400 comparte la misma base mecánica con una posición erguida que la hace mucho más usable en el día a día, y la Versys-X 300 lleva ese motor bicilíndrico al terreno de las adventure livianas, con un tanque de 17 litros y parabrisas ajustable. El bicilíndrico de 399 cc es el gran argumento de la marca: suavidad, ausencia de vibraciones y una entrega de potencia lineal que ninguna monocilíndrica de la competencia iguala. La red de concesionarios Kawasaki en Colombia está presente en las principales ciudades, con cobertura menor que Honda o Yamaha y repuestos importados de costo alto. El mantenimiento de una Kawasaki de 400 cc es más caro que el de una naked india equivalente, pero el valor de reventa compensa buena parte de esa diferencia. Para el motero que quiere dar el salto a una moto de gama media con respaldo japonés y prestaciones reales, Kawasaki es una de las opciones más sólidas del mercado.',
-}
-
-const marcaInfo = MARCAS_INFO[marcaNombre] || `${marcaNombre} es una marca de motos disponible en Colombia con modelos para todos los segmentos y necesidades.`
-const precios = motos.map(m => m.precio_cop)
-const minPrecio = Math.min(...precios)
-const maxPrecio = Math.max(...precios)
-
-const schema = {
-  '@context': 'https://schema.org',
-  '@type': 'CollectionPage',
-  name: `Motos ${marcaNombre} en Colombia`,
-  description: `Catálogo de motos ${marcaNombre} disponibles en Colombia. Precios desde $${minPrecio.toLocaleString('es-CO')} hasta $${maxPrecio.toLocaleString('es-CO')}.`,
-}
+const {marca,motos} = Astro.props
+const path = '/marcas/'+slugify(marca)
+const tipos = [...new Set(motos.map(m=>m.tipo))]
+const precios = motos.flatMap(m=>m.precio_cop ? [m.precio_cop] : [])
+const schema = { '@context':'https://schema.org','@type':'CollectionPage',name:'Motos '+marca+' en Colombia',
+  mainEntity:{'@type':'ItemList',itemListElement:motos.map((m,i)=>({'@type':'ListItem',position:i+1,name:m.nombre_completo,url:new URL('/fichas-tecnicas/'+m.slug,Astro.site).href}))}}
 ---
-
-<BaseLayout
-  title={`Motos ${marcaNombre} en Colombia - Fichas Técnicas y Precios`}
-  description={`Encuentra todas las motos ${marcaNombre} disponibles en Colombia. ${motos.length} modelos con fichas técnicas, precios actualizados, especificaciones y comparativas.`}
-  canonical={`/marcas/${marcaSlug}`}
-  schema={schema}
-  breadcrumbs={[
-    { name: 'Inicio', path: '/' },
-    { name: 'Fichas Técnicas', path: '/fichas-tecnicas' },
-    { name: marcaNombre, path: `/marcas/${marcaSlug}` },
-  ]}
->
-  <div class="page-wrapper">
-    <div class="container">
-      <nav class="breadcrumbs">
-        <a href="/">Inicio</a>
-        <span>/</span>
-        <a href="/fichas-tecnicas">Fichas Técnicas</a>
-        <span>/</span>
-        <span>{marcaNombre}</span>
-      </nav>
-      <div class="marca-header">
-        <h1>Motos {marcaNombre}</h1>
-        <p class="marca-desc">{marcaInfo}</p>
-        <div class="marca-stats">
-          <span>{motos.length} modelos</span>
-          <span>Desde {new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', minimumFractionDigits: 0 }).format(minPrecio)}</span>
-        </div>
-      </div>
-      <div class="grid-3">
-        {motos.map(moto => <MotoCard moto={moto} />)}
-      </div>
-      <div style="margin-top: 24px; text-align: center">
-        <AdSlot id="marca-bottom" />
-      </div>
-    </div>
-  </div>
+<BaseLayout title={'Motos '+marca+' en Colombia · catálogo por tipo'} description={'Explora '+motos.length+' referencias de '+marca+' por tipo, versión y cilindrada. Consulta fichas, precios de referencia y diferencias entre modelos.'} canonical={path} schema={schema}
+  breadcrumbs={[{name:'Inicio',path:'/'},{name:'Fichas técnicas',path:'/fichas-tecnicas'},{name:marca,path}]}>
+  <div class="page-wrapper"><div class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href="/fichas-tecnicas">Fichas técnicas</a> / {marca}</nav>
+    <header class="marca-portada"><h1>Motos {marca} en Colombia</h1>
+      <p>{motos.length} {motos.length===1?'referencia':'referencias'} en la guía{precios.length ? ', con precios registrados desde '+formatCOP(Math.min(...precios)) : ''}. Consulta el año y la fecha de cada ficha antes de cotizar.</p>
+      {marca==='CFMOTO' && <><p>Las NK llevan el motor a la vista, las SR incorporan carenado y las MT se orientan al viaje. La línea CFLITE reúne tres propuestas de 249 cc. En la gama 450 también cambia el motor según la familia.</p><a href="/blog/cfmoto-colombia-250-450-nk-sr-mt">Ver las diferencias entre CFLITE, NK, SR y MT →</a></>}
+      {marca==='Victory' && <p>La MRX tiene caja manual, tanque de 11 litros y sillín alto. La X1 utiliza una caja semiautomática y reduce la altura del sillín a 770 mm. Empieza por la postura y el tipo de trayecto que haces cada semana.</p>}
+      {['Bajaj','Yamaha','Suzuki','CFMOTO'].includes(marca) && <p><a href="/blog/deportivas-carenadas-16-millones-colombia">Comparativa de cuatro deportivas cerca de $16 millones, con el SOAT incluido →</a></p>}
+      <nav aria-label="Saltar a un tipo de moto">{tipos.map(tipo=><a href={'#'+slugify(tipo)}>{tipo} ({motos.filter(m=>m.tipo===tipo).length})</a>)}</nav>
+    </header>
+    {tipos.map(tipo=><section class="grupo" id={slugify(tipo)}><h2>{tipo}</h2>
+      <div class="grid-3">{motos.filter(m=>m.tipo===tipo).map(m=><MotoCard moto={m} />)}</div>
+    </section>)}
+    <AdSlot id="marca-bottom" />
+  </div></div>
 </BaseLayout>
+<style>
+  .marca-portada {padding:clamp(1.3rem,4vw,2.6rem);background:#142d40;color:#edf5fa;border-radius:12px}
+  .marca-portada h1 {color:white;font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em}
+  .marca-portada p {max-width:78ch;margin:.75rem 0}
+  .marca-portada a {color:white;text-decoration:underline;text-underline-offset:3px}
+  .marca-portada nav {display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}
+  .marca-portada nav a {padding:.3rem .75rem;border:1px solid #8ca0ac;border-radius:5px;text-decoration:none}
+  .grupo {scroll-margin-top:95px;margin:2.4rem 0}.grupo h2 {margin-bottom:1rem}
+</style>

@@ -4,22 +4,60 @@
     {
       "source": "/_astro/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ],
   "redirects": [
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/marcas/royal%20enfield", "destination": "/marcas/royal-enfield", "permanent": true },
-    { "source": "/marcas/royal enfield", "destination": "/marcas/royal-enfield", "permanent": true },
-    { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "permanent": true }
+    {
+      "source": "/fichas-tecnicas/hero-xtreme-160r",
+      "destination": "/fichas-tecnicas/hero-hunk-160r",
+      "permanent": true
+    },
+    {
+      "source": "/fichas-tecnicas/bajaj-boxer-ct-125",
+      "destination": "/fichas-tecnicas/bajaj-ct-125",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/marcas/royal%20enfield",
+      "destination": "/marcas/royal-enfield",
+      "permanent": true
+    },
+    {
+      "source": "/marcas/royal enfield",
+      "destination": "/marcas/royal-enfield",
+      "permanent": true
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "permanent": true
+    }
   ]
 }

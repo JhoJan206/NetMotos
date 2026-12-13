@@ -1,130 +1,26 @@
-id: hero-hunk-125r
-slug: hero-hunk-125r
-marca: Hero
-modelo: Hunk 125R
-nombre_completo: Hero Hunk 125R
-anio: 2024
-tipo: Deportiva
+id: "hero-hunk-125r"
+slug: "hero-hunk-125r"
+marca: "Hero"
+modelo: "Hunk 125R"
+nombre_completo: "Hero Hunk 125R"
+tipo: "Deportiva"
+imagen: "/images/motos/hero-hunk-125r.webp"
 cilindraje: 124.7
-potencia_hp: 11
-potencia_rpm: 7500
-torque_nm: 10.6
-torque_rpm: 6000
-alimentacion: Carburador
-encendido: Electrónico CDI
-arranque: Eléctrico y pedal
-transmision: Manual 5 velocidades
-combustible: Gasolina corriente
-capacidad_tanque_l: 10.5
-consumo_km_l: 48
-peso_kg: 124
-altura_asiento_mm: 790
-distancia_suelo_mm: 158
-suspension_delantera: Horquilla telescópica 33mm
-suspension_trasera: Monoamortiguador Nitrox
-freno_delantero: Disco 276mm
-freno_trasero: Disco 220mm
-llanta_delantero: 80/100-17
-llanta_trasero: 110/90-17
-precio_cop: 4590000
-imagen: /images/motos/hero-hunk-125r.webp
-pros:
-  - "Frenos de disco en ambas ruedas"
-  - "Monoamortiguador Nitrox"
-  - "Garantía Hero 2 años"
-contras:
-  - "Red de concesionarios limitada"
-  - "Consumo medio"
-  - "Disponibilidad de repuestos"
-rating: 4.1
-actualizado: "2026-10-26"
-descripcion: >-
-  La Hero Hunk 125R es una 125 deportiva con frenos de disco en las dos ruedas, motor de
-  11 HP y monoamortiguador trasero, por 4.590.000 pesos. Es una propuesta poco habitual:
-  doble disco en una 125 de precio de entrada, algo que en el mercado colombiano solo
-  ofrecen contadas excepciones. Es para ti si quieres seguridad de frenada y no quieres
-  pasar de cinco millones. No es para ti si te importa la red de servicio: Hero tiene
-  menos concesionarios en Colombia que Honda, Yamaha o AKT, y eso es una limitación real.
-uso_diario: >-
-  El motor de 124,7 cc con carburador entrega 11 HP a 7.500 rpm, una cifra correcta para
-  el segmento. En ciudad se mueve con soltura gracias a sus 124 kilos y a una caja de
-  cinco marchas bien escalonada. El doble disco es el argumento más fuerte: 276 mm
-  adelante y 220 mm atrás, dimensiones que en una 125 son generosas y que dan una frenada
-  consistente incluso con pasajero. El monoamortiguador trasero es un plus frente a los
-  dobles amortiguadores convencionales, con mejor control en curva. La posición es
-  ligeramente deportiva, con el torso inclinado, cómoda para trayectos de 40 minutos. En
-  carretera mantiene 85 km/h y llega a 95 en plano. El consumo de 48 km/l con 10,5 litros
-  de tanque da unos 500 km de autonomía. La debilidad es el carburador: en frío y en
-  altura pide starter y calentamiento. El monoamortiguador trasero, además, mantiene la moto
-  más plantada con parrillero que las de doble amortiguador, aunque su recorrido es corto y
-  en vías rotas se siente seco.
-costos:
-  - concepto: "Aceite de motor 20W-50"
-    intervalo: "Cada 3.000 km"
-    costo_cop: 48000
-  - concepto: "Filtro de aire"
-    intervalo: "Cada 6.000 km"
-    costo_cop: 25000
-  - concepto: "Bujía"
-    intervalo: "Cada 8.000 km"
-    costo_cop: 18000
-  - concepto: "Kit de arrastre (cadena, piñón y catalina)"
-    intervalo: "Cada 15.000 km"
-    costo_cop: 130000
-  - concepto: "Llanta trasera"
-    intervalo: "Cada 12.000 km"
-    costo_cop: 190000
-  - concepto: "Llanta delantera"
-    intervalo: "Cada 18.000 km"
-    costo_cop: 170000
-  - concepto: "Pastillas de freno (juego delantero y trasero)"
-    intervalo: "Cada 11.000 km"
-    costo_cop: 90000
-  - concepto: "SOAT categoría 100-200 cc"
-    intervalo: "Anual"
-    costo_cop: 343300
-  - concepto: "Revisión técnico-mecánica"
-    intervalo: "Anual"
-    costo_cop: 180000
-costo_anual_cop: 750000
-costos_nota: >-
-  Estimación para 2026 con 12.000 km al año y mano de obra incluida. El SOAT y la
-  técnico-mecánica van aparte. El mantenimiento es económico en repuestos, pero la
-  disponibilidad es el factor limitante: fuera de las ciudades principales, conseguir
-  piezas específicas de Hero puede tomar días. Ese tiempo también es un costo.
-comparativa: >-
-  Frente a la TVS Raider 125, la Hero cuesta 300.000 pesos menos y ofrece doble disco
-  igual, aunque pierde inyección y red de servicio. Contra la AKT CR4 125, la Hero gana en
-  precio y en tamaño de disco delantero, y pierde en respaldo de marca y en disponibilidad
-  de repuestos. Y si el presupuesto llega a 5,5 millones, la Honda CB125F ofrece inyección
-  y una red de servicio incomparablemente mayor.
-faq:
-  - pregunta: "¿Cuánto consume realmente la Hunk 125R?"
-    respuesta: >-
-      El homologado es 48 km/l. En ciudad con tráfico el registro está entre 42 y 45; en
-      carretera a 70 km/h sube a 50. Con 10,5 litros de tanque la autonomía práctica es de 450
-      a 530 km.
-  - pregunta: "¿Aguanta carretera?"
-    respuesta: >-
-      Tramos de 80 a 100 km a 80 km/h, sí. Con 11 HP tiene algo más de reserva que una 125
-      básica, aunque el carburador y el asiento limitan los trayectos largos. No es una moto
-      de viaje.
-  - pregunta: "¿Sirve para domicilios y trabajo?"
-    respuesta: >-
-      Sirve por precio y por frenos, pero la red de servicio es el problema: si trabajas en
-      una ciudad intermedia sin concesionario Hero, un repuesto específico puede dejarte
-      parado varios días. Para reparto de alto volumen eso es un riesgo real.
-  - pregunta: "¿Cuánto cuesta el SOAT de la Hunk 125R?"
-    respuesta: >-
-      Con 124,7 cc paga la categoría de 100 a 200 cc: alrededor de 343.000 pesos al año, más
-      la técnico-mecánica. Sobre una moto de 4,59 millones, el SOAT representa el 7,5 % del
-      valor: una proporción alta que conviene presupuestar.
-  - pregunta: "¿Es buena para principiantes?"
-    respuesta: >-
-      Sí, sobre todo por la frenada: el doble disco perdona errores que en una moto con tambor
-      trasero terminan en caída. El carburador exige aprender a usar el starter, y la posición
-      deportiva puede incomodar los primeros días.
-veredicto: >-
-  La Hunk 125R ofrece doble disco por menos de cinco millones, algo que muy pocas 125
-  pueden igualar. Su techo no es la moto: es la red de posventa de Hero en Colombia, que
-  conviene verificar antes de comprar.
+potencia_hp: 10.72
+potencia_rpm: 8250
+torque_nm: 10.4
+torque_rpm: 6500
+freno_delantero: "Disco de 276 mm (ABS) o 240 mm (IBS)"
+freno_trasero: "Tambor"
+capacidad_tanque_l: 10
+precio_cop: 7790000
+anio: 2027
+actualizado: "2026-12-09"
+descripcion: "El manual distingue dos variantes de la Hunk 125R. El disco delantero es de 276 mm en la ABS y de 240 mm en la IBS. Antes de comprar repuestos pide al taller que identifique la variante."
+pros: []
+contras: []
+fuentes:
+  - nombre: "Hero Colombia · documentación técnica"
+    url: "https://heromotos.com.co/wp-content/uploads/2025/03/Manual_Hunk125R_CO.pdf#page=12"
+  - nombre: "Precio publicado en Colombia"
+    url: "https://heromotos.com.co/urbanas/hunk-125r/"

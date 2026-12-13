@@ -1,0 +1,34 @@
+id: "cfmoto-675sr-r"
+slug: "cfmoto-675sr-r"
+marca: "CFMOTO"
+modelo: "675SR-R"
+nombre_completo: "CFMOTO 675SR-R"
+anio: 2027
+tipo: "Deportiva"
+motor: "3 cilindros en línea, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 674
+potencia_hp: 90
+potencia_rpm: 11000
+torque_nm: 68
+torque_rpm: 8250
+peso_kg: 189
+base_peso: "en vacío"
+altura_asiento_mm: 810
+suspension_delantera: "Horquilla invertida de 41 mm ajustable en precarga, compresión y rebote KYB"
+suspension_trasera: "Monoamortiguador ajustable en precarga y rebote KYB"
+freno_delantero: "Doble disco de 300 mm, cuatro pistones J.JUAN"
+freno_trasero: "Disco de 240 mm de un pistón J.JUAN"
+llanta_delantero: "120/70 R17"
+llanta_trasero: "180/55 R17"
+abs: "Doble canal"
+precio_cop: 54990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "El salto desde una 450SR incluye un tercer cilindro, doble disco delantero y 20 kg adicionales declarados en vacío. La diferencia de precio también compra suspensiones ajustables. Si tu prioridad es viajar con frecuencia, revisa el espacio disponible para equipaje en la unidad que te entregarán."
+pros:
+  - "Ajustes hidráulicos en la horquilla y doble disco delantero."
+contras:
+  - "La altura de asiento y el peso aumentan frente a la 450SR."
+fuentes:
+  - nombre: "CFMOTO Colombia · 675SR-R"
+    url: "https://cfmotocolombia.com/motos-cfmotos/675-sr-r/"

@@ -52,10 +52,12 @@ export default defineConfig({
   integrations: [
     react(),
     sitemap({
+      filter: page => !/^\/404\/?$/.test(new URL(page).pathname),
       serialize(item) {
         const pathname = new URL(item.url).pathname.replace(/\/$/, '') || '/'
         const lastmod = lastmodDates.get(pathname)
-        return lastmod ? { url: item.url, lastmod } : { url: item.url }
+        const url = new URL(pathname, item.url).href
+        return lastmod ? { url, lastmod } : { url }
       },
     }),
   ],

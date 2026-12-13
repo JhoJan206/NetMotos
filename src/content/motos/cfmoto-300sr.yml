@@ -1,0 +1,36 @@
+id: "cfmoto-300sr"
+slug: "cfmoto-300sr"
+marca: "CFMOTO"
+modelo: "300SR"
+nombre_completo: "CFMOTO 300SR"
+anio: 2027
+tipo: "Deportiva"
+motor: "Monocilíndrico, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 298
+potencia_hp: 29.9
+potencia_rpm: 10000
+torque_nm: 26.4
+torque_rpm: 6000
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 12
+peso_kg: 155
+base_peso: "en vacío"
+altura_asiento_mm: 780
+suspension_delantera: "Horquilla invertida de 37 mm"
+suspension_trasera: "Monoamortiguador central hidráulico de resorte"
+freno_delantero: "Disco único de 300 mm cuatro pistones"
+freno_trasero: "Disco de 220 mm de un pistón"
+llanta_delantero: "110/70 R17"
+llanta_trasero: "140/60 R17"
+abs: "Doble canal"
+precio_cop: 23990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "La 300SR es una alternativa carenada a la 250SR. Tiene 298 cc y asiento de 780 mm, 15 mm más alto que en la CFLITE. Ambas anuncian tanque de 12 litros. Para decidir entre ellas, compara el costo de las piezas del carenado además del precio de compra."
+pros:
+  - "155 kg en vacío, menos que la 250SR de esta selección."
+contras:
+  - "La capacidad de 12 litros por sí sola no permite estimar el alcance entre estaciones."
+fuentes:
+  - nombre: "CFMOTO Colombia · 300SR"
+    url: "https://cfmotocolombia.com/motos-cfmotos/300-sr/"

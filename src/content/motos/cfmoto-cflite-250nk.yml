@@ -1,0 +1,35 @@
+id: "cfmoto-cflite-250nk"
+slug: "cfmoto-cflite-250nk"
+marca: "CFMOTO"
+modelo: "CFLITE 250NK"
+nombre_completo: "CFMOTO CFLITE 250NK"
+anio: 2027
+tipo: "Naked"
+motor: "Monocilíndrico, refrigeración líquida, DOHC"
+cilindraje: 249
+potencia_hp: 27.5
+potencia_rpm: 9750
+torque_nm: 22
+torque_rpm: 7250
+capacidad_tanque_l: 12.5
+peso_kg: 158
+base_peso: "en vacío"
+altura_asiento_mm: 795
+suspension_delantera: "Horquilla telescópica con recorrido de 120 mm"
+suspension_trasera: "Monoamortiguador central hidráulico de resorte"
+freno_delantero: "Disco único de 292 mm cuatro pistones"
+freno_trasero: "Disco de 220 mm de un pistón"
+llanta_delantero: "110/70 R17"
+llanta_trasero: "140/60 R17"
+abs: "Doble canal"
+precio_cop: 15490000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "La 250NK pesa 158 kg en vacío y usa la misma medida delantera de rueda que la 250SR. Para quien está comparando ambas por presupuesto, la NK permite dedicar la diferencia de precio a casco y mantenimiento sin perder potencia declarada. Comprueba el alcance al suelo con el calzado que usas cada día."
+pros:
+  - "Conserva la potencia de la 250SR y reduce el peso en 7 kg."
+contras:
+  - "El asiento queda 30 mm por encima del de la carenada."
+fuentes:
+  - nombre: "CFMOTO Colombia · CFLITE 250NK"
+    url: "https://cfmotocolombia.com/motos-cfmotos/250nk-cflite/"

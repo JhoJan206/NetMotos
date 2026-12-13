@@ -3,6 +3,7 @@ title: "Seguridad Vial en Moto: Equipo Esencial para Motociclistas Colombianos (
 slug: seguridad-vial-motos-equipo-esencial-colombia-2026
 category: "Seguridad Vial"
 date: "2026-06-18"
+actualizado: "2026-12-08"
 excerpt: "Guía de seguridad vial para motociclistas en Colombia en 2026. Equipo de protección obligatorio y recomendado, la nueva normativa de frenos ABS/CBS y consejos para conducir seguro."
 cover_image: "/images/blog/seguridad-vial.webp"
 author: "Jhojan Jacome"
@@ -21,9 +22,9 @@ La multa por no usar casco certificado sigue en 15 SMDLV (aproximadamente **$650
 
 > Lee nuestro artículo sobre la [normativa de cascos en Colombia 2026](/blog/normativa-cascos-colombia-2026-multas) para más detalles.
 
-## Novedad 2026: ABS y Llantas Certificadas Obligatorias
+## Cómo identificar el equipo de la moto
 
-Desde octubre de 2026, las motos **nuevas** que se vendan o ensamblen en Colombia deberán incorporar sistemas de frenado ABS o CBS (según cilindraje) y llantas certificadas bajo normas técnicas reconocidas. No es retroactivo para motos usadas, pero marca un antes y un después en el estándar de seguridad del parque motociclista del país. Es una de las medidas más importantes de seguridad vial de los últimos años en Colombia.
+Consulta el sistema de frenado por versión en la ficha del fabricante. El Ministerio de Transporte actualizó los plazos. [Calendario de ABS y CBS para motocicletas](/blog/abs-cbs-obligatorio-motos-colombia-octubre-2026)
 
 ## Equipo Recomendado
 

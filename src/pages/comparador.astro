@@ -4,17 +4,15 @@ import ComparadorApp from '../components/ComparadorApp'
 import { getCollection } from 'astro:content'
 
 const CAMPOS = [
-  'id', 'slug', 'marca', 'modelo', 'nombre_completo', 'tipo', 'imagen',
+  'id', 'slug', 'nombre_completo', 'base_peso', 'asiento_alternativo_mm',
   'cilindraje', 'potencia_hp', 'torque_nm', 'alimentacion', 'transmision', 'combustible',
   'capacidad_tanque_l', 'consumo_km_l', 'peso_kg', 'altura_asiento_mm', 'distancia_suelo_mm',
   'suspension_delantera', 'suspension_trasera', 'freno_delantero', 'freno_trasero', 'precio_cop',
-]
+] as const
 
-const motos = (await getCollection('motos')).map(moto => {
-  const slim = {}
-  for (const campo of CAMPOS) slim[campo] = moto.data[campo]
-  return slim
-})
+const motos = (await getCollection('motos')).map(({ data }) =>
+  Object.fromEntries(CAMPOS.map(campo => [campo, data[campo]])) as Pick<typeof data, typeof CAMPOS[number]>
+).sort((a,b) => a.nombre_completo.localeCompare(b.nombre_completo, 'es'))
 
 const schema = {
   '@context': 'https://schema.org',
@@ -44,7 +42,8 @@ const schema = {
       <div class="section-title">
         <h1>Comparador de Motos</h1>
       </div>
-      <ComparadorApp client:load motos={JSON.stringify(motos)} />
+      <p>Para empezar, abre una comparativa de <a href="/comparador?motos=cfmoto-300sr,cfmoto-450sr">deportivas CFMOTO</a> o de <a href="/comparador?motos=victory-mrx-125-trakku,akt-nkd-125">dos motos de 125 cc</a>.</p>
+      <ComparadorApp client:load motos={motos} />
     </div>
   </div>
 </BaseLayout>

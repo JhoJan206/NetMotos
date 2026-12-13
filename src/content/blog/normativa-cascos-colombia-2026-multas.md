@@ -1,69 +1,26 @@
 ---
-title: "Normativa de Cascos en Colombia 2026: Certificaciones, Multas y ECE 22.06"
+title: "Cascos de moto en Colombia: qué revisar al comprar y al usarlos"
 slug: normativa-cascos-colombia-2026-multas
 category: "Normativa"
 date: "2026-02-10"
-actualizado: "2026-10-26"
-excerpt: "Todo sobre la normativa de cascos para motociclistas en Colombia en 2026: certificaciones vigentes (incluida la nueva ECE 22.06), multas actualizadas y cómo identificar un casco legal."
+actualizado: "2026-12-08"
+excerpt: "Qué documentación pedir en la tienda, cómo distinguir la visera de la mentonera y qué condiciones de uso establece el Ministerio de Transporte."
 cover_image: "/images/blog/normativa-cascos.webp"
-author: "Jhojan Jacome"
+author: "Redacción NetMotos"
 ---
-La Resolución 23385 de 2020 del Ministerio de Transporte sigue siendo la base legal que regula el uso del casco para motociclistas en Colombia, complementada por la Resolución 20223040010485 de 2022 sobre requisitos técnicos. Aquí te contamos qué sigue igual y qué cambió de cara a 2026.
 
-## Certificaciones Válidas en Colombia
+Al comprar un casco hay dos preguntas distintas. La primera es cómo comprobar qué norma cumple ese modelo. La segunda es cómo debe llevarlo quien conduce o viaja como acompañante. Para la compra, el Ministerio de Transporte identifica el reglamento técnico de la Resolución 1080 de 2019 y su modificación de 2023. Para el uso, remite a la Resolución 20203040023385 de 2020. [Normas sobre cascos del Ministerio de Transporte](https://mintransporte.gov.co/preguntas-frecuentes/60/transito-cascos/)
 
-Un casco es legal en Colombia si tiene al menos una de estas certificaciones, visibles en una etiqueta cosida o adherida de forma permanente:
+## Qué pedir en la tienda
 
-1. **NTC 4533** (norma técnica colombiana, ICONTEC)
-2. **DOT / FMVSS 218** (Estados Unidos)
-3. **ECE 22.05** (Europa, sigue siendo válida)
-4. **ECE 22.06** (la actualización más exigente, que Colombia viene adoptando progresivamente desde 2025)
+Anota marca, referencia y talla de la unidad que probaste. Pide al vendedor el documento de conformidad que corresponde a esa referencia y comprueba que coincida con el casco ofrecido. Dos cascos del mismo color y marca pueden pertenecer a líneas diferentes. Si vas a comprar por internet, pide una foto legible de la identificación y confirma las condiciones de cambio de talla antes de pagar.
 
-La diferencia práctica: la ECE 22.06 exige pruebas de impacto adicionales (incluye impacto rotacional, que simula golpes oblicuos causantes de lesiones cerebrales graves) y evalúa también accesorios como intercomunicadores o cámaras instaladas en el casco. Si vas a comprar casco nuevo, prioriza uno con esta certificación: es el estándar hacia el que se está moviendo todo el mercado.
+La actualización de 2023 incorporó la posibilidad de comercializar cascos evaluados con la serie 06 del Reglamento 22 de Naciones Unidas. Puedes encontrar esa referencia como ECE 22.06. La explicación del Ministerio permite verificar de dónde sale el número que ves en un anuncio. [Actualización del reglamento técnico](https://mintransporte.gov.co/publicaciones/11298/los-motociclistas-en-colombia-podran-acceder-a-cascos-con-mejores-estandares-de-proteccion/)
 
-## Requisitos Adicionales del Casco
+## Qué pieza se debe cerrar en un casco abatible
 
-- Sujeción adecuada (correa y broche de seguridad)
-- Sin daños estructurales visibles
-- Visor en buen estado, sin rayones que afecten la visibilidad
-- Uso correcto: la visera o el visor deben ir completamente cerrados mientras la moto está en movimiento (no cerrarlo es infracción C.24 del Código Nacional de Tránsito)
+La visera transparente protege los ojos. La mentonera es la pieza que cubre la parte inferior del rostro. En un casco abatible puede levantarse el conjunto de la mentonera. La condición de uso que cita el Ministerio exige llevar cerrada y asegurada la cubierta facial inferior móvil durante el tránsito. También exige que la cabeza quede dentro del casco y que el sistema de retención quede asegurado bajo la mandíbula. Estas condiciones alcanzan a quien conduce y al acompañante. [Concepto del Ministerio de Transporte, página 3 (PDF)](https://mintransporte.gov.co/info/mintransporte/media/anexos/VmnJupMD.pdf)
 
-Sobre los visores oscuros o polarizados: son legales durante el día, ya que ayudan a reducir el deslumbramiento, pero su uso en condiciones de baja visibilidad puede generar sanción.
+**Corrección del 8 de diciembre de 2026.** Una versión anterior atribuía una multa específica a circular con la visera abierta. El texto citado se refiere a la cubierta facial inferior móvil. Retiramos la tabla que confundía ambas piezas.
 
-## Multas por Infracciones
-
-| Infracción | Valor 2026 (aprox.) |
-|------------|----------------------|
-| No usar casco | ~$650.000 (15 SMDLV) |
-| Casco sin certificación | ~$650.000 (15 SMDLV) |
-| Casco en mal estado | ~$650.000 (15 SMDLV) |
-| Conductor con casco, acompañante sin él | ~$650.000 (15 SMDLV) |
-| Visera/visor abierto en movimiento | ~$650.000 (15 SMDLV) |
-
-*Valores de referencia según 15 SMDLV; consulta el Código Nacional de Tránsito y las tablas de sanciones vigentes para el valor exacto en 2026.* Además de la multa, el vehículo será inmovilizado.
-
-## Cómo Identificar un Casco Certificado
-
-Busca estas marcas en la parte trasera o interior del casco:
-- **DOT**: sello del Departamento de Transporte de EE. UU.
-- **ECE 22.05 / 22.06**: círculo con "E" seguido de un número, más el código de homologación
-- **NTC 4533**: sello del ICONTEC
-
-### Recomendación de Compra
-
-Invertir en un casco de calidad no es un gasto, es tu vida. Recomendamos cascos integrales con certificación ECE 22.06 o DOT como mínimo, evitando los cascos abiertos tipo "bacinica" que no protegen mandíbula ni rostro.
-
-> ¿Buscas moto económica para complementar tu presupuesto de seguridad? Revisa nuestra guía de las [motos más baratas para estrenar en 2026](/blog/como-elegir-primera-moto-colombia).
-
-## Conclusión
-
-La normativa colombiana de cascos avanza hacia estándares cada vez más exigentes. Usa siempre casco certificado, en buen estado y correctamente cerrado: ninguna multa se compara con el costo de un accidente sin protección.
-
-## Fuentes
-
-- [Ministerio de Transporte](https://www.mintransporte.gov.co/) — Código Nacional de Tránsito y resoluciones sobre equipamiento de protección.
-- [Agencia Nacional de Seguridad Vial](https://ansv.gov.co/) — campañas y lineamientos sobre uso del casco.
-- [ICONTEC](https://www.icontec.org/) — NTC 4533, norma técnica de cascos protectores para motociclistas.
-- [RUNT](https://www.runt.com.co/) — consulta de multas y estado del vehículo.
-
-*Los valores de las multas se actualizan cada año. Verifica la tarifa vigente en el organismo de tránsito de tu municipio.*
+Si estás preparando tu primera compra, considera también el equipo del acompañante al hacer cuentas. Puedes usar el desglose de gastos de nuestra [guía para elegir la primera moto](/blog/como-elegir-primera-moto-colombia-2026).

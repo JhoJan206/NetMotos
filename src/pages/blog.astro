@@ -1,12 +1,11 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
 import { getCollection } from 'astro:content'
-import BlogFilter from '../components/BlogFilter'
-import { formatDate } from '../utils/formatDate'
+import BlogCard from '../components/BlogCard.astro'
 
 const posts = (await getCollection('blog'))
   .sort((a, b) => b.data.date.localeCompare(a.data.date))
-  .map(p => ({ ...p.data, slug: p.slug, fecha: formatDate(p.data.date) }))
+  .map(p => ({ ...p.data, slug: p.slug }))
 
 const schema = {
   '@context': 'https://schema.org',
@@ -37,9 +36,34 @@ const schema = {
         <h1>Noticias de Motos</h1>
       </div>
       <p class="listing-intro">
-        Mantente al día con las últimas noticias del mundo de las motos en Colombia. Aquí encontrarás información sobre lanzamientos de nuevos modelos, cambios en la normativa de tránsito y SOAT, guías de compra para ayudarte a elegir tu próxima moto, consejos de seguridad vial y comparativas detalladas entre los modelos más populares del mercado colombiano. Puedes filtrar los artículos por categoría para encontrar el tema que te interesa.
+        Compara versiones vendidas en Colombia, consulta las fuentes de cada guía y calcula cuánto te costaría usar una moto en tus recorridos.
       </p>
-      <BlogFilter client:load posts={JSON.stringify(posts)} />
+      <nav class="blog-categories" aria-label="Filtrar artículos" id="temas" hidden>
+        {['Todas', ...new Set(posts.map(p => p.category))].map((tema, i) => <button class:list={['cat-btn', { active: i === 0 }]} aria-pressed={i === 0 ? 'true' : 'false'} data-tema={tema}>{tema}</button>)}
+      </nav>
+      <p id="articulos-count" class="result-count" aria-live="polite">{posts.length} artículos</p>
+      <div class="grid-3" id="archivo-blog">
+        {posts.map(post => <div data-categoria={post.category}><BlogCard post={post} /></div>)}
+      </div>
     </div>
   </div>
 </BaseLayout>
+<script>
+  const temas = document.querySelector<HTMLElement>('#temas')!
+  const articulos = document.querySelectorAll<HTMLElement>('#archivo-blog [data-categoria]')
+  temas.hidden = false
+  temas.addEventListener('click', event => {
+    const boton = (event.target as HTMLElement).closest<HTMLButtonElement>('button[data-tema]')
+    if (!boton) return
+    let cantidad = 0
+    articulos.forEach(articulo => {
+      articulo.hidden = boton.dataset.tema !== 'Todas' && articulo.dataset.categoria !== boton.dataset.tema
+      if (!articulo.hidden) cantidad++
+    })
+    temas.querySelectorAll('button').forEach(opcion => {
+      opcion.classList.toggle('active', opcion === boton)
+      opcion.setAttribute('aria-pressed', String(opcion === boton))
+    })
+    document.getElementById('articulos-count')!.textContent = cantidad === 1 ? '1 artículo' : cantidad + ' artículos'
+  })
+</script>

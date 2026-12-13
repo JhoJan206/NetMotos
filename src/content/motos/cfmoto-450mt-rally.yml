@@ -1,0 +1,36 @@
+id: "cfmoto-450mt-rally"
+slug: "cfmoto-450mt-rally"
+marca: "CFMOTO"
+modelo: "450MT Rally"
+nombre_completo: "CFMOTO 450MT Rally"
+anio: 2027
+tipo: "Doble Propósito"
+motor: "2 cilindros en línea, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 449
+potencia_hp: 42.1
+potencia_rpm: 8500
+torque_nm: 42
+torque_rpm: 6500
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 17.5
+peso_kg: 175
+base_peso: "en vacío"
+altura_asiento_mm: 820
+suspension_delantera: "Horquilla invertida de 41 mm, ajustables compresión y rebote KYB"
+suspension_trasera: "Monoamortiguador precarga, compresión y rebote ajustable KYB"
+freno_delantero: "Disco único de 320 mm cuatro pistones J.JUAN"
+freno_trasero: "Disco de 240 mm de un pistón J.JUAN"
+llanta_delantero: "90/90 R21"
+llanta_trasero: "140/70 R18"
+abs: "Doble canal, BOSCH"
+precio_cop: 38990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "La Rally comparte con la Sport las ruedas de 21 y 18 pulgadas, los 820 mm de asiento y el tanque de 17,5 litros. Pídele al concesionario que identifique por escrito el equipamiento de la versión Rally. Las cifras de motor y la palabra Rally no bastan para distinguir las dos cotizaciones."
+pros:
+  - "Suspensiones regulables y depósito de 17,5 litros."
+contras:
+  - "La ficha de la Sport declara la misma potencia y el mismo peso. El sobreprecio de un accesorio necesita su propio desglose."
+fuentes:
+  - nombre: "CFMOTO Colombia · 450MT Rally"
+    url: "https://cfmotocolombia.com/motos-cfmotos/450mt-rally/"

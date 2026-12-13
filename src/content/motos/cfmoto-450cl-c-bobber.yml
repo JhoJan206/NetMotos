@@ -1,0 +1,36 @@
+id: "cfmoto-450cl-c-bobber"
+slug: "cfmoto-450cl-c-bobber"
+marca: "CFMOTO"
+modelo: "450CL-C Bobber"
+nombre_completo: "CFMOTO 450CL-C Bobber"
+tipo: "Clásica"
+anio: 2026
+cilindraje: 449
+potencia_hp: 43.5
+potencia_rpm: 9000
+torque_nm: 42.2
+torque_rpm: 6250
+peso_kg: 177
+base_peso: "en vacío"
+altura_asiento_mm: 715
+capacidad_tanque_l: 12
+transmision: "Manual de 6 velocidades"
+alimentacion: "Inyección Bosch"
+combustible: "Gasolina extra"
+llanta_delantero: "130/90 R16"
+llanta_trasero: "150/80 R16"
+freno_delantero: "Disco de 320 mm"
+freno_trasero: "Disco de 220 mm"
+abs: "Doble canal"
+suspension_delantera: "Horquilla invertida KYB, 37 mm"
+suspension_trasera: "Monoamortiguador KYB con ajuste de precarga"
+precio_nota: "Referencia documental del modelo 2026. Consulta con la red de la marca la disponibilidad de unidades y el precio."
+actualizado: "2026-12-08"
+descripcion: "En la familia 450, la Bobber cambia la relación entre peso y altura. Declara 177 kg en vacío, pero sitúa el asiento 80 mm por debajo del de la 450SR. Comprueba la posición de los mandos y el espacio que necesitas para aparcar una moto de 2,21 metros de largo."
+pros:
+  - "Asiento de 715 mm y caja de seis marchas."
+contras:
+  - "El tanque de 12 litros es más pequeño que el de la 450NK."
+fuentes:
+  - nombre: "Ficha colombiana de la 450CL-C Bobber (PDF)"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2025/05/FICHA-TECNICA-CFMOTO-450CLC-BOBBER.pdf"

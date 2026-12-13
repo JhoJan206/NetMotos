@@ -1,0 +1,36 @@
+id: "cfmoto-700mt"
+slug: "cfmoto-700mt"
+marca: "CFMOTO"
+modelo: "700MT"
+nombre_completo: "CFMOTO 700MT"
+anio: 2027
+tipo: "Doble Propósito"
+motor: "2 cilindros en línea, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 693
+potencia_hp: 68
+potencia_rpm: 9500
+torque_nm: 60
+torque_rpm: 6000
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 20
+peso_kg: 240
+base_peso: "en vacío"
+altura_asiento_mm: 800
+suspension_delantera: "Horquilla invertida YU’AN 43mm. Recorrido de 150 mm"
+suspension_trasera: "Monoamortiguador YU’AN. Recorrido de 148mm"
+freno_delantero: "Doble disco"
+freno_trasero: "Disco único de un pistón"
+llanta_delantero: "110/80 R19"
+llanta_trasero: "160/60 R17"
+abs: "Doble canal"
+precio_cop: 44990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "El asiento de la 700MT queda a 800 mm, por debajo de los 820 de la 450MT. Sin embargo, la hoja local declara 240 kg en vacío. Para quien guarda la moto en un espacio estrecho, esa combinación hace que la maniobra de estacionamiento sea una comprobación más reveladora que la altura por sí sola."
+pros:
+  - "Depósito de 20 litros y asiento más bajo que el de la 450MT."
+contras:
+  - "El peso en vacío supera en 65 kg al de la 450MT."
+fuentes:
+  - nombre: "CFMOTO Colombia · 700MT"
+    url: "https://cfmotocolombia.com/motos-cfmotos/700mt/"

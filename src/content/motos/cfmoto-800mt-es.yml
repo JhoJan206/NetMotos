@@ -1,0 +1,38 @@
+id: "cfmoto-800mt-es"
+slug: "cfmoto-800mt-es"
+marca: "CFMOTO"
+modelo: "800MT-ES"
+nombre_completo: "CFMOTO 800MT-ES"
+anio: 2027
+tipo: "Doble Propósito"
+motor: "2 cilindros en línea, 4 tiempos, refrigeración líquida, DOHC"
+cilindraje: 799
+potencia_hp: 91
+potencia_rpm: 9250
+torque_nm: 75
+torque_rpm: 8000
+alimentacion: "Inyección electrónica BOSCH"
+transmision: "6 velocidades"
+combustible: "Gasolina Extra"
+capacidad_tanque_l: 19
+peso_kg: 231
+base_peso: "en vacío"
+altura_asiento_mm: 825
+suspension_delantera: "Horquilla invertida con 160 mm de recorrido, Ajustable electrónicamente"
+suspension_trasera: "Monoamortiguador ajustable electrónicamente"
+freno_delantero: "Doble disco, pinza de fijación radial. 320 mm J.JUAN"
+freno_trasero: "Disco 260 mm doble pistón J.JUAN"
+llanta_delantero: "110/80 R19"
+llanta_trasero: "150/70 R17"
+abs: "Doble canal - En curva"
+precio_cop: 54990000
+precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
+actualizado: "2026-12-08"
+descripcion: "La sigla ES distingue la suspensión ajustable electrónicamente. Al comparar con la 800MT-X, anota cómo viajas normalmente, solo, con parrillero o con equipaje. Pide una demostración de los ajustes y verifica en el manual qué funciones cambian al elegir cada configuración."
+pros:
+  - "Permite ajustar electrónicamente la suspensión."
+contras:
+  - "La marca especifica gasolina extra. Incluye ese precio en el presupuesto de viaje."
+fuentes:
+  - nombre: "CFMOTO Colombia · 800MT-ES"
+    url: "https://cfmotocolombia.com/motos-cfmotos/800mt-es/"
