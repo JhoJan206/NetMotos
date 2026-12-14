@@ -16,7 +16,15 @@ capacidad_tanque_l: 13
 altura_asiento_mm: 800
 transmision: "6 marchas"
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico DOHC, cuatro válvulas"
+distancia_suelo_mm: 157
+arranque: "Eléctrico"
+combustible: "Gasolina extra sin plomo, según manual"
+abs: "En ambas ruedas"
+suspension_delantera: "Horquilla invertida hidráulica"
+suspension_trasera: "Monoamortiguador Nitrox"
+nota_version: "La ficha conserva los datos del manual colombiano que declara 184 kg. Grupo UMA publica manuales de otras configuraciones con pesos diferentes. Verifica el año y el equipamiento de la unidad."
+actualizado: "2026-12-13"
 descripcion: "Esta es la Dominar 400 del manual colombiano que especifica 35 Nm a 7.000 rpm. En una usada, revisa que coincidan la edición del manual y el equipamiento de la unidad antes de cotizar piezas de una versión Touring."
 pros: []
 contras: []

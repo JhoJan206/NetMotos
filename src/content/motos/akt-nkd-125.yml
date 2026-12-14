@@ -22,7 +22,11 @@ suspension_trasera: "Doble amortiguador regulable"
 precio_cop: 5490000
 precio_nota: "Referencia de lista para la nueva NKD 125. Comprueba el precio final y la vigencia de cualquier promoción en la cotización."
 imagen: "/images/motos/akt-nkd-125.webp"
-actualizado: "2026-12-08"
+motor: "Cuatro tiempos, OHV"
+transmision: "Manual de 5 velocidades"
+arranque: "Eléctrico y de pedal"
+nota_version: "Ficha de la Nueva NKD 125 del catálogo colombiano. La NKD FP y la Classic tienen páginas comerciales separadas. El año y la variante deben coincidir con la unidad que cotizas."
+actualizado: "2026-12-13"
 descripcion: "La denominación NKD 125 aparece en unidades de varios años. Esta ficha corresponde a la nueva NKD del catálogo colombiano. AKT indica 2,6 galones de tanque, aproximadamente 9,84 litros. Si compras una usada de otra generación, verifica el manual de esa unidad antes de calcular su autonomía."
 pros:
   - "Las medidas de llanta de 18 pulgadas están identificadas en la ficha local. Puedes pedir una cotización por referencia."
@@ -31,3 +35,5 @@ contras:
 fuentes:
   - nombre: "AKT Colombia · especificaciones de la versión"
     url: "https://aktmotos.com/motos-akt/calle/nueva-nkd-125/"
+  - nombre: "AKT · ficha técnica Nueva NKD"
+    url: "https://www.aktmotos.com/wp-content/uploads/2026/10/ficha-tecnica-nkd-125-1.pdf#page=1"

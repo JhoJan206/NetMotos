@@ -13,7 +13,13 @@ transmision: "5 marchas"
 capacidad_tanque_l: 10
 freno_delantero: "Disco de 240 mm"
 freno_trasero: "Tambor de 130 mm"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos refrigerado por aire"
+combustible: "Gasolina corriente, según Auteco"
+llanta_delantero: "80/100 R17"
+llanta_trasero: "100/90 R17"
+suspension_trasera: "Monoamortiguador ajustable en precarga"
+nota_version: "Datos del catálogo colombiano de la Raider 125 carburada. El documento de la Raider FI es distinto y no debe usarse para confirmar la potencia de esta versión."
+actualizado: "2026-12-13"
 descripcion: "Esta Raider utiliza carburador. Auteco también documenta una Raider FI con distinta potencia. Comprueba la versión al comparar ofertas. En la carburada, la ficha indica cinco marchas y 10 litros de tanque."
 pros: []
 contras: []

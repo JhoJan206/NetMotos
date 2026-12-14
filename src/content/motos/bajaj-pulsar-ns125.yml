@@ -17,7 +17,13 @@ freno_trasero: "Tambor de 130 mm con CBS"
 capacidad_tanque_l: 12
 transmision: "5 marchas"
 alimentacion: "Carburador"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos"
+arranque: "Eléctrico y de pedal"
+combustible: "Gasolina corriente sin plomo, según manual"
+distancia_suelo_mm: 178
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Monoamortiguador Nitrox"
+actualizado: "2026-12-13"
 descripcion: "La NS125 usa carburador, cinco marchas y un tanque de 12 litros. Si una publicación la describe como N125 FI, verifica la referencia antes de comparar. El manual de esta unidad señala arranque eléctrico y de pedal."
 pros: []
 contras: []

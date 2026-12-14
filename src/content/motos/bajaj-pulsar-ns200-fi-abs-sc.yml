@@ -16,7 +16,11 @@ capacidad_tanque_l: 12
 transmision: "6 marchas"
 alimentacion: "Inyección electrónica"
 precio_cop: 13199000
-actualizado: "2026-12-09"
+arranque: "Eléctrico"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Monoamortiguador"
+uso_diario: "Si estás entre esta NS200 y la RS200, compara la postura y el costo de las piezas del carenado antes de dar por equivalentes las dos versiones."
+actualizado: "2026-12-13"
 descripcion: "La sigla SC identifica el embrague antirrebote en esta versión de la NS200. Grupo UMA especifica seis marchas, inyección y 12 litros de tanque. Aunque el nombre diga 200, la cifra de la ficha es 199,4 cc."
 pros: []
 contras: []

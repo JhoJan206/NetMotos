@@ -14,7 +14,17 @@ freno_delantero: "Disco con ABS"
 capacidad_tanque_l: 13.8
 precio_cop: 33890000
 anio: 2026
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC refrigerado por aire y aceite"
+transmision: "Manual de 6 velocidades"
+arranque: "Eléctrico"
+peso_kg: 159
+suspension_delantera: "Horquilla telescópica, 245 mm de recorrido"
+suspension_trasera: "Pro-Link, 225 mm de recorrido"
+llanta_delantero: "90/90-21"
+llanta_trasero: "120/80-18"
+nota_version: "La ficha de Honda Colombia repite el encabezado del freno delantero en la segunda línea de frenos. Confirma el equipo trasero con la documentación de la Sahara STD que te ofrecen."
+uso_diario: "La Sahara STD y la XTZ250 ABS del catálogo comparten las medidas nominales de llanta. Para comparar cotizaciones, averigua qué referencia te entregan, cuánto cuesta el primer mantenimiento y qué carga admite la unidad con equipaje."
+actualizado: "2026-12-13"
 descripcion: "Honda Colombia presenta los 300 cc como cilindrada comercial en la ficha Sahara STD. Para un trámite usa la cilindrada de la licencia. El tanque declarado de 13,8 litros incluye la reserva."
 pros: []
 contras: []

@@ -8,15 +8,36 @@ imagen: "/images/motos/yamaha-xtz250.webp"
 cilindraje: 249
 potencia_hp: 20.4
 torque_nm: 20.5
-peso_kg: 152
-anio: 2024
-base_peso: "en orden de marcha"
+peso_kg: 151
+anio: 2027
+base_peso: "con aceite y tanque lleno"
 potencia_rpm: 8000
 torque_rpm: 6500
-actualizado: "2026-12-09"
-descripcion: "Esta XTZ250 corresponde al documento colombiano de 2024. Sus 249 cc la sitúan por encima del límite de 200 cc del SOAT. Para una usada, coteja el año y el equipamiento antes de dar por válido el precio de una versión nueva."
+precio_cop: 25900000
+precio_nota: "Precio de referencia de Incolmotos para el modelo 2027, con IVA y sin SOAT ni matrícula. Confirma existencias y cotización final."
+motor: "Monocilíndrico SOHC refrigerado por aire y aceite"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica"
+encendido: "TCI"
+transmision: "Manual de 5 velocidades"
+altura_asiento_mm: 875
+distancia_suelo_mm: 270
+capacidad_tanque_l: 14
+abs: "Monocanal, en la rueda delantera"
+freno_delantero: "Disco de 245 mm con ABS"
+freno_trasero: "Disco de 203 mm"
+suspension_delantera: "Horquilla telescópica, 220 mm de recorrido"
+suspension_trasera: "Monoamortiguador con bieletas, 205 mm de recorrido"
+llanta_delantero: "80/90-21"
+llanta_trasero: "120/80-18"
+nota_version: "La capacidad de 14 L es la cifra publicada en la página colombiana del modelo 2027. Si cotizas otro año, usa su manual para comprobar el dato."
+uso_diario: "Frente a la XTZ150 2024, esta 250 tiene el asiento 40 mm más alto y rueda delantera de 21 pulgadas. Comprueba esos cambios al estacionarla y añade el SOAT de la franja superior a 200 cc al presupuesto."
+actualizado: "2026-12-13"
+descripcion: "Esta ficha corresponde a la XTZ250 ABS modelo 2027 del catálogo colombiano. Incolmotos informa 151 kg con aceite y gasolina. La ficha de 2024 que consultamos antes indicaba 152 kg, por lo que el año modelo importa al comparar una usada."
 pros: []
 contras: []
 fuentes:
   - nombre: "Incolmotos Yamaha · XTZ250 2024"
     url: "https://www.incolmotos-yamaha.com.co/wp-content/uploads/2018/03/XTZ_250_2024.pdf"
+  - nombre: "Incolmotos Yamaha · catálogo colombiano XTZ250 modelo 2027"
+    url: "https://www.incolmotos-yamaha.com.co/vehiculo/xtz250a/2266/"

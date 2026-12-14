@@ -33,6 +33,7 @@ const groups = [
     ['Torque', rated(moto.torque_nm, 'Nm', moto.torque_rpm)], ['Alimentación', moto.alimentacion], ['Transmisión', moto.transmision],
     ['Encendido', moto.encendido], ['Arranque', moto.arranque], ['Combustible', moto.combustible], ['Tanque', unit(moto.capacidad_tanque_l, 'L')],
     ['Rendimiento de referencia', unit(moto.consumo_km_l, 'km/L') || 'Sin cifra documentada'],
+    ['Origen del rendimiento', moto.consumo_nota],
   ] },
   { title: 'Medidas y parte ciclo', rows: [
     ['Peso' + (moto.base_peso ? ' ' + moto.base_peso : ' de referencia'), unit(moto.peso_kg, 'kg')],
@@ -57,19 +58,29 @@ const schema = {
   <div class="page-wrapper"><article class="container ficha-detalle">
     <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href={marcaPath}>{moto.marca}</a> / {moto.modelo}</nav>
     <header class:list={['ficha-header', { 'sin-foto': !moto.imagen }]}>
-      {moto.imagen && <a class="ficha-image" href={moto.imagen} aria-label={'Abrir imagen de referencia de ' + moto.nombre_completo}><img class="ficha-img" src={moto.imagen} alt={moto.nombre_completo} fetchpriority="high" /></a>}
+      {moto.imagen && (moto.imagen_credito ? <figure class="ficha-foto">
+        <a class="ficha-image" href={moto.imagen_credito.origen}><img class="ficha-img" src={moto.imagen} alt={moto.nombre_completo} fetchpriority="high" /></a>
+        <figcaption>
+          <a href={moto.imagen_credito.origen}>{moto.imagen_credito.autor} · Wikimedia Commons</a> ·
+          <a href={'https://creativecommons.org/licenses/' + (moto.imagen_credito.licencia === 'CC BY-SA 4.0' ? 'by-sa' : 'by') + '/4.0/'}>{moto.imagen_credito.licencia}</a>
+          {moto.imagen_credito.alcance && <> · {moto.imagen_credito.alcance}</>}
+        </figcaption>
+      </figure> : <a class="ficha-image" href={moto.imagen} aria-label={'Abrir imagen de referencia de ' + moto.nombre_completo}><img class="ficha-img" src={moto.imagen} alt={moto.nombre_completo} fetchpriority="high" /></a>)}
       <div class="ficha-header-info">
-        <p class="ficha-anio"><a href={marcaPath}>{moto.marca}</a> · {moto.tipo}{moto.anio && <> · Modelo {moto.anio}</>}</p>
+        <p class="ficha-anio"><a href={marcaPath}>{moto.marca}</a> · {moto.tipo} · {moto.anio ? 'Modelo ' + moto.anio : 'Año modelo sin confirmar'}</p>
         <h1>{moto.nombre_completo}</h1>
-        <p class="ficha-anio">{moto.actualizado && <>Ficha del <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></>}</p>
+        {moto.actualizado && <p class="ficha-anio">Ficha revisada el <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></p>}
         <div class="ficha-highlights">
           {[[unit(moto.cilindraje,'cc'),'Cilindraje'],[unit(moto.potencia_hp,'HP'),'Potencia'],[formatCOP(moto.precio_cop),'Precio de referencia']].filter(([value]) => value).map(([value,label]) => <div class="highlight"><strong class="highlight-value">{value}</strong><span class="highlight-label">{label}</span></div>)}
         </div>
         <CompararBoton client:load motoId={moto.id} />
+        {!moto.imagen && moto.fuentes?.[0] && <a class="ficha-referencia" href={moto.fuentes[0].url}>Consultar la referencia del fabricante o distribuidor</a>}
       </div>
     </header>
     {documentada && moto.descripcion && <p class="intro">{moto.descripcion}</p>}
+    {documentada && moto.nota_version && <p class="ficha-nota">{moto.nota_version}</p>}
     <div class="ficha-content"><div class="ficha-main">
+      {groups.filter(group => group.rows.some(([,value]) => value)).map(group => <section class="ficha-section"><h2>{group.title}</h2><table class="specs-table"><tbody>{group.rows.filter(([,v])=>v).map(([label,value])=><tr><th scope="row" class="spec-label">{label}</th><td class="spec-value">{value}</td></tr>)}</tbody></table></section>)}
       <section class="ficha-section">
         <h2>Modelos de cilindrada cercana para comparar</h2>
         {alternatives.length ? <>
@@ -84,9 +95,12 @@ const schema = {
         <div class="pros-card"><h3>A favor</h3><ul>{moto.pros.map(p => <li>{p}</li>)}</ul></div>
         <div class="contras-card"><h3>Ten en cuenta</h3><ul>{moto.contras.map(p => <li>{p}</li>)}</ul></div>
       </div></section>}
-      {groups.filter(group => group.rows.some(([,value]) => value)).map(group => <section class="ficha-section"><h2>{group.title}</h2><table class="specs-table"><tbody>{group.rows.filter(([,v])=>v).map(([label,value])=><tr><th scope="row" class="spec-label">{label}</th><td class="spec-value">{value}</td></tr>)}</tbody></table></section>)}
+      {documentada && moto.uso_diario && <section class="ficha-section">
+        <h2>Qué revisar antes de elegirla</h2>
+        <p>{moto.uso_diario}</p>
+      </section>}
       <section class="ficha-section"><h2>Fuentes y alcance de la ficha</h2>
-        {documentada ? <><p>La documentación de esta versión se puede consultar aquí.</p>
+        {documentada ? <><p>Confirma el año y la versión de la unidad que te ofrecen.</p>
           <ul>{moto.fuentes?.map(s=><li><a href={s.url}>{s.nombre}</a></li>)}</ul></> :
           <p>Esta referencia procede del archivo de NetMotos. Su precio y rendimiento son orientativos. La ficha documental de esta versión está pendiente de cotejo con el fabricante.</p>}
         <p>{moto.precio_nota || 'Solicita una cotización que separe el vehículo, la matrícula, el SOAT y los accesorios.'}</p>
@@ -104,7 +118,12 @@ const schema = {
   .ficha-header {background:white;border:1px solid var(--color-border);border-radius:16px;padding:clamp(1rem,3vw,2rem);align-items:center}
   .sin-foto {grid-template-columns:1fr;border-top:5px solid var(--color-secondary)}
   .ficha-img {object-fit:contain}
+  .ficha-foto {margin:0;min-width:0}
+  .ficha-foto figcaption {margin-top:.5rem;font-size:.85rem;color:var(--color-text-muted)}
+  .ficha-foto figcaption a {text-decoration:underline}
+  .ficha-referencia {display:inline-block;margin-top:.75rem;text-decoration:underline}
   .intro {font-size:1.13rem;max-width:80ch;margin:0 0 2rem;line-height:1.75}
+  .ficha-nota {max-width:80ch;margin:0 0 2rem;padding:.75rem 1rem;background:#fff;border:1px solid var(--color-border);border-radius:8px}
   .ficha-section p,.ficha-section ul {margin:.8rem 0}
   .ficha-section ul,.sidebar-card ul {padding-inline-start:1.25rem}
   .specs-table th {text-align:left;padding:.65rem;vertical-align:top}

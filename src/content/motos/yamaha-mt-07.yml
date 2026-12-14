@@ -13,7 +13,23 @@ anio: 2026
 precio_cop: 57000000
 potencia_rpm: 8750
 torque_rpm: 6500
-actualizado: "2026-12-09"
+motor: "Bicilíndrico en línea DOHC refrigerado por líquido"
+base_peso: "con aceite y tanque lleno"
+transmision: "Manual de 6 velocidades, transmisión final por cadena"
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 14
+altura_asiento_mm: 805
+distancia_suelo_mm: 150
+arranque: "Eléctrico"
+encendido: "TCI"
+freno_delantero: "Dos discos con ABS"
+freno_trasero: "Disco con ABS"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "180/55 ZR17"
+uso_diario: "En la versión manual de 2026, el asiento queda 20 mm por debajo del de la MT-09 manual y ambas llevan las mismas medidas nominales de llanta. Si vas a comparar cotizaciones, identifica la transmisión en cada una y comprueba el alcance a las maniguetas."
+consumo_km_l: 24.39
+consumo_nota: "Yamaha Europa declara 4,1 L/100 km para la MT-07 de la misma generación. Referencia europea, sin medición colombiana."
+actualizado: "2026-12-13"
 descripcion: "La MT-07 comparte la cifra de 689 cc con la Ténéré 700. Yamaha declara 183 kg para la MT-07 colombiana de 2026. Si dudas entre ambas, prueba el alcance al manillar y la maniobra de estacionamiento además de comparar potencia."
 pros: []
 contras: []
@@ -22,3 +38,5 @@ fuentes:
     url: "https://www.incolmotos-yamaha.com.co/vehiculo/mt07a/8225/"
   - nombre: "Mundillantas Yamaha · especificaciones"
     url: "https://mundillantasyamaha.com.co/motos/deportivas/mt07/"
+  - nombre: "Yamaha Europa · MT-07 manual, consumo declarado"
+    url: "https://www.yamaha-motor.eu/gb/en/motorcycles/hyper-naked/pdp/mt-07-2025/"

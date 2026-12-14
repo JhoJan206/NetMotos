@@ -15,7 +15,13 @@ freno_trasero: "Disco de 230 mm"
 capacidad_tanque_l: 13.5
 altura_asiento_mm: 815
 anio: 2026
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos refrigerado por líquido"
+transmision: "Manual de 6 velocidades, transmisión final por cadena"
+distancia_suelo_mm: 174
+suspension_delantera: "Horquilla invertida WP APEX de 37 mm, 138 mm de recorrido"
+suspension_trasera: "Monoamortiguador, 161 mm de recorrido"
+uso_diario: "El tanque de unos 13,5 litros permite comparar capacidad con otras 200, pero KTM no publica en la ficha citada el rendimiento de tu trayecto. Si el alcance define tu compra, usa una medición propia. Para estacionarla, recuerda que los 140 kg publicados excluyen el combustible."
+actualizado: "2026-12-13"
 descripcion: "KTM publica los 140 kg de la 200 Duke 2026 sin combustible. La moto tiene 815 mm de asiento y un tanque de unos 13,5 litros. Para compararla con una moto pesada lista para rodar, identifica primero esa diferencia de medición."
 pros: []
 contras: []

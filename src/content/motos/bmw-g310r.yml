@@ -8,7 +8,27 @@ imagen: "/images/motos/bmw-g310r.webp"
 cilindraje: 313
 potencia_hp: 33.53
 torque_nm: 28
-actualizado: "2026-12-09"
+motor: "Monocilíndrico, cuatro válvulas y refrigeración líquida"
+potencia_rpm: 9250
+torque_rpm: 7500
+alimentacion: "Inyección electrónica"
+transmision: "Manual de 6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 11
+peso_kg: 164
+base_peso: "en orden de marcha, con al menos 90 % de combustible"
+altura_asiento_mm: 785
+suspension_delantera: "Horquilla invertida de 41 mm"
+suspension_trasera: "Monoamortiguador con ajuste de precarga"
+freno_delantero: "Disco de 300 mm, pinza de cuatro pistones"
+freno_trasero: "Disco de 240 mm"
+llanta_delantero: "110/70 R17"
+llanta_trasero: "150/60 R17"
+abs: "BMW Motorrad ABS"
+nota_version: "Los datos corresponden a la G 310 R EU5 documentada por BMW Motorrad Panamá. La disponibilidad, el precio y el equipamiento de una unidad en Colombia deben verificarse por año y número de bastidor."
+uso_diario: "La ficha regional distingue el asiento estándar de 785 mm de dos accesorios, uno de 770 y otro de 800 mm. Si compras usada, comprueba cuál está instalado antes de decidir por la altura que figura en el anuncio."
+consumo_km_l: 28.57
+consumo_nota: "BMW Motorrad Panamá declara 3,5 L/100 km en ciclo WMTC para su G 310 R EU5. Referencia regional de laboratorio."
+actualizado: "2026-12-13"
 descripcion: "BMW publica 25 kW para la G 310 R de la documentación regional consultada. La cilindrada real es de 313 cc. Para una unidad usada en Colombia, confirma el año y el equipamiento con su manual o número de bastidor. La potencia equivalente se calculó a partir de los 25 kW declarados."
 pros: []
 contras: []

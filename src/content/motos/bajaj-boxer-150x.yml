@@ -16,7 +16,11 @@ freno_trasero: "Tambor de 130 mm"
 capacidad_tanque_l: 11
 transmision: "5 marchas"
 alimentacion: "Carburador"
-actualizado: "2026-12-09"
+arranque: "Eléctrico y de pedal"
+suspension_delantera: "Horquilla telescópica hidráulica, 125 mm de recorrido"
+suspension_trasera: "Brazo oscilante con suspensión SNS, 100 mm de recorrido"
+uso_diario: "La 150X lleva una marcha más que la CT100 ES. Si la vas a usar para reparto, pide el costo del kit de arrastre y compara el peso de las dos con la misma base de medición."
+actualizado: "2026-12-13"
 descripcion: "La Boxer 150X utiliza carburador y caja de cinco marchas. Su tanque de 11 litros admite medio litro más que el de la CT100 ES. El dato por sí solo no permite afirmar cuál llega más lejos."
 pros: []
 contras: []

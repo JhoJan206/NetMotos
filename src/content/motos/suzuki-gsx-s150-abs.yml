@@ -14,10 +14,18 @@ torque_rpm: 9000
 alimentacion: "Inyección electrónica"
 freno_delantero: "Disco con ABS"
 freno_trasero: "Disco con ABS"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico DOHC refrigerado por líquido"
+altura_asiento_mm: 786
+peso_kg: 130
+base_peso: "en orden de marcha"
+capacidad_tanque_l: 11
+abs: "Doble canal"
+actualizado: "2026-12-13"
 descripcion: "La S identifica la versión naked. Si una publicación la mezcla con la GSX-R carenada, verifica qué moto incluye la cotización. Suzuki especifica 147 cc, seis marchas y ABS en ambas ruedas para la GSX-S de este catálogo."
 pros: []
 contras: []
 fuentes:
   - nombre: "Suzuki Colombia · GSX-S150 ABS"
     url: "https://www.suzuki.com.co/sites/default/files/2026-09/CATALOGO%20GSX-S%20%20150%20ABS%20DUAL%20CHANNEL%20-%20VIG%201%20SEP%20-%2030%20NOV%202026.pdf#page=3"
+  - nombre: "Suzuki Colombia · GSX-S150 ABS"
+    url: "https://www.suzuki.com.co/motocicletas/sport/gsx-s150-abs"

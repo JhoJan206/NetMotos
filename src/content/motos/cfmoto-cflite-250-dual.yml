@@ -24,7 +24,9 @@ llanta_trasero: "120/80 R18"
 abs: "Doble canal"
 precio_cop: 15990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades, embrague antirrebote"
+combustible: "Gasolina extra, según ficha del importador"
+actualizado: "2026-12-13"
 descripcion: "El paso de la 250NK a la DUAL se entiende por la suspensión y la altura. La horquilla ofrece 160 mm de recorrido y el asiento sube a 840 mm. Si sales de una vereda y luego haces tráfico en ciudad, vale la pena probar el apoyo de los pies con la moto detenida antes de elegirla."
 pros:
   - "Horquilla con 40 mm más de recorrido que en la 250NK."
@@ -33,3 +35,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · CFLITE 250 DUAL"
     url: "https://cfmotocolombia.com/motos-cfmotos/250-dual/"
+  - nombre: "CFMOTO Colombia · ficha técnica CFLITE 250 DUAL"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/10/FICHA-TECNICA-250-DUAL-LITE.pdf#page=2"

@@ -16,7 +16,16 @@ freno_trasero: "Disco de 230 mm con ABS"
 altura_asiento_mm: 800
 transmision: "6 marchas"
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico DOHC, cuatro válvulas"
+capacidad_tanque_l: 13
+distancia_suelo_mm: 157
+arranque: "Eléctrico"
+combustible: "Gasolina extra sin plomo, según manual"
+abs: "En ambas ruedas"
+suspension_delantera: "Horquilla invertida hidráulica"
+suspension_trasera: "Monoamortiguador Nitrox"
+nota_version: "Especificaciones del manual colombiano Dominar 250 enlazado. Confirma año, cotización y disponibilidad con el distribuidor."
+actualizado: "2026-12-13"
 descripcion: "El manual colombiano especifica gasolina extra sin plomo para esta Dominar 250. Ese requisito cambia el presupuesto mensual frente a una moto que admite corriente. Usa el precio del combustible correspondiente en la calculadora."
 pros: []
 contras: []

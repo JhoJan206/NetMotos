@@ -23,7 +23,10 @@ llanta_trasero: "180/55 R17"
 abs: "Doble canal"
 precio_cop: 49990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+capacidad_tanque_l: 15
+transmision: "Manual de 6 velocidades, embrague antirrebote"
+combustible: "Gasolina extra, según ficha del importador"
+actualizado: "2026-12-13"
 descripcion: "La 675NK y la 675SR-R comparten el dato que suele encabezar la comparación, 90 HP. También coinciden en los 810 mm de asiento. Si la usarás para desplazamientos diarios, pide las cotizaciones de la llanta trasera 180/55 y del primer servicio junto con la del vehículo."
 pros:
   - "Horquilla KYB con ajustes de precarga, compresión y rebote."
@@ -32,3 +35,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 675NK"
     url: "https://cfmotocolombia.com/motos-cfmotos/675nk/"
+  - nombre: "CFMOTO Colombia · ficha técnica 675NK"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/Ficha-tecnica-675NK.pdf#page=2"

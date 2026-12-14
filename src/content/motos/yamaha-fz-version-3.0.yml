@@ -9,10 +9,34 @@ cilindraje: 149
 peso_kg: 136
 anio: 2027
 precio_cop: 11800000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC refrigerado por aire"
+potencia_hp: 12.2
+potencia_rpm: 7250
+torque_nm: 13.3
+torque_rpm: 5500
+alimentacion: "Inyección electrónica"
+encendido: "TCI"
+arranque: "Eléctrico"
+transmision: "Manual de 5 velocidades"
+capacidad_tanque_l: 13
+altura_asiento_mm: 790
+freno_delantero: "Disco con ABS"
+freno_trasero: "Disco"
+abs: "En la rueda delantera según la ficha consultada"
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Basculante"
+llanta_delantero: "100/80 R17"
+llanta_trasero: "140/60 R17"
+nota_version: "La potencia, el torque y el peso corresponden a la FZ 3.0 del catálogo colombiano modelo 2027. Incolmotos indica que las especificaciones pueden variar según la versión comercializada."
+uso_diario: "Si estás comparando la FZ con la MT-15 para ir al trabajo, la FZ tiene el asiento 20 mm más bajo según las referencias consultadas. Pide también el precio de la llanta trasera en la medida de cada una. Comparten diámetro de rin y ancho nominal, pero cambian el perfil."
+base_peso: "con aceite y tanque lleno"
+distancia_suelo_mm: 165
+actualizado: "2026-12-13"
 descripcion: "La FZ Versión 3.0 de 149 cc y la FZ25 de 249 cc quedan en categorías diferentes del SOAT. Si haces el mismo recorrido con ambas, compara por separado ese gasto fijo y la gasolina que realmente consuma cada una."
 pros: []
 contras: []
 fuentes:
   - nombre: "Incolmotos Yamaha · ficha y precio en Colombia"
     url: "https://www.incolmotos-yamaha.com.co/vehiculo/fz15v3/25294/"
+  - nombre: "Servimotos Yamaha · componentes y medidas"
+    url: "https://servimotosyamaha.com/motocicletas/fz-version-3-0/"

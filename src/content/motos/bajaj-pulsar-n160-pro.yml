@@ -16,7 +16,15 @@ transmision: "5 marchas"
 alimentacion: "Inyección electrónica"
 precio_cop: 10999000
 anio: 2026
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC de cuatro tiempos"
+capacidad_tanque_l: 14
+peso_kg: 152
+distancia_suelo_mm: 165
+suspension_delantera: "Horquilla invertida hidráulica"
+suspension_trasera: "Monoamortiguador"
+abs: "Doble canal"
+uso_diario: "Si estás comparando N160 y N160 Pro, pide que la cotización indique qué horquilla y qué frenos incluye. La página colombiana de la Pro especifica horquilla invertida y ABS en ambos discos."
+actualizado: "2026-12-13"
 descripcion: "La N160 Pro equipa discos con ABS adelante y atrás, además de horquilla invertida. Tiene 164,82 cc, una cilindrada diferente de la NS160. Usa el nombre completo de la versión al consultar pastillas y retenes."
 pros: []
 contras: []

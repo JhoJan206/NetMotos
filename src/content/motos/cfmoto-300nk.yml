@@ -25,7 +25,9 @@ llanta_trasero: "140/60 R17"
 abs: "Doble canal"
 precio_cop: 21990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades"
+nota_version: "La potencia, el par y la cilindrada de esta ficha siguen el catálogo colombiano 2027. La caja se cotejó con el documento de la 300NK. El importador también publica fichas de años anteriores."
+actualizado: "2026-12-13"
 descripcion: "Los 300 del nombre corresponden a 292 cc en la ficha colombiana. Frente a la CFLITE 250NK, el asiento queda a la misma altura y el tanque tiene la misma capacidad. El argumento para pagar la diferencia conviene buscarlo en el peso y en el equipamiento de la unidad cotizada."
 pros:
   - "151 kg en vacío con asiento a 795 mm."
@@ -34,3 +36,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 300NK"
     url: "https://cfmotocolombia.com/motos-cfmotos/300nk/"
+  - nombre: "CFMOTO Colombia · ficha técnica 300NK"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/Ficha-tecnica-300NK.pdf#page=2"

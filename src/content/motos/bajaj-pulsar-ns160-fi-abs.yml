@@ -16,7 +16,13 @@ capacidad_tanque_l: 12
 altura_asiento_mm: 807
 transmision: "5 marchas"
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC de cuatro válvulas"
+distancia_suelo_mm: 176
+combustible: "Gasolina corriente sin plomo, según manual"
+suspension_delantera: "Horquilla telescópica hidráulica, 130 mm de recorrido"
+suspension_trasera: "Monoamortiguador Nitrox, 120 mm de recorrido"
+nota_version: "Datos del manual colombiano NS160 FI enlazado. La oferta más reciente de Grupo UMA muestra otra configuración con horquilla invertida. Confirma año, peso y componentes si la cotizas nueva."
+actualizado: "2026-12-13"
 descripcion: "Esta ficha utiliza el manual de la NS160 FI que especifica 160,3 cc y asiento de 807 mm. La N160 Pro figura con otros valores. Si buscas repuestos, lleva el año y la referencia de tu unidad además del nombre Pulsar."
 pros: []
 contras: []

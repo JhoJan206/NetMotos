@@ -27,7 +27,10 @@ llanta_trasero: "150/70 R18, Pirelli STR"
 abs: "ABS BOSCH y ABS en curva"
 precio_cop: 64990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+uso_diario: "La ficha permite elegir entre 830 y 870 mm de asiento. Pide probar la configuración que vendrá con tu unidad y verifica la carga admitida si viajarás con acompañante o maletas."
+imagen: "/images/motos/cfmoto-1000mt-x-referencia.jpg"
+imagen_credito: {"autor":"Tairong300","origen":"https://commons.wikimedia.org/wiki/File:CFMoto_1000MT-X.jpg","licencia":"CC BY-SA 4.0","alcance":"Unidad de exhibición"}
+actualizado: "2026-12-13"
 descripcion: "El 1000 de su nombre corresponde a 946,2 cc. La ficha colombiana expresa la potencia en kW y el peso en orden de marcha. Aquí convertimos los 83 kW a aproximadamente 111,3 HP mecánicos. Al compararla con la 800MT-X, ten presente que el peso de esta última se anuncia en vacío."
 pros:
   - "Depósito de 22,5 litros y dos alturas de asiento publicadas."

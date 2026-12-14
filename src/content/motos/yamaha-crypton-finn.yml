@@ -16,10 +16,17 @@ freno_delantero: "Disco"
 freno_trasero: "Tambor"
 torque_rpm: 5500
 potencia_rpm: 7000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos, refrigerado por aire"
+transmision: "Semiautomática de 4 velocidades, transmisión final por cadena"
+altura_asiento_mm: 775
+capacidad_tanque_l: 4
+nota_version: "Referencia de archivo Crypton FI 2024 de 96 kg. Un manual posterior indica 100 kg y 3,9 L. Para una Crypton de otro año, usa su manual."
+actualizado: "2026-12-13"
 descripcion: "Esta ficha corresponde a la Crypton FI de 2024. Para una usada, comprueba el año del documento y la alimentación de la unidad. Los 96 kg que publica Yamaha incluyen la moto en orden de marcha."
 pros: []
 contras: []
 fuentes:
   - nombre: "Incolmotos Yamaha · ficha 2024"
     url: "https://www.incolmotos-yamaha.com.co/wp-content/uploads/2018/03/CRYPTON_FI_2024.pdf"
+  - nombre: "Incolmotos Yamaha · manual Crypton FI de 96 kg"
+    url: "https://www.incolmotos-yamaha.com.co/wp-content/uploads/2018/03/Crypton-FI.pdf#page=78"

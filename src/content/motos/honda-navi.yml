@@ -14,10 +14,18 @@ peso_kg: 101
 freno_delantero: "Tambor de 130 mm"
 freno_trasero: "Tambor de 130 mm"
 transmision: "Automática"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico OHC de dos válvulas refrigerado por aire"
+capacidad_tanque_l: 3.5
+distancia_suelo_mm: 156
+nota_version: "El tanque y el despeje corresponden al manual colombiano. La página de la Navi y el manual publican pesos ligeramente distintos. Las versiones Mix y Adventure se deben comprobar por separado."
+actualizado: "2026-12-13"
 descripcion: "En la Navi, Honda declara tambores del mismo diámetro en las dos ruedas. El motor automático tiene 109,19 cc. Para presupuestar seguro y combustible, toma esa cifra de la ficha y anota aparte el consumo de tus propios recorridos."
 pros: []
 contras: []
 fuentes:
   - nombre: "Honda Colombia · documentación técnica"
     url: "https://www.motos.honda.com.co/motos-honda/NAVI/NAVI"
+  - nombre: "Honda Colombia · ficha Navi"
+    url: "https://motos.honda.com.co/moto-navi"
+  - nombre: "Honda Colombia · manual Navi"
+    url: "https://motos.honda.com.co/manuales/manual-navi.pdf#page=89"

@@ -17,7 +17,16 @@ freno_trasero: "Disco lobulado"
 transmision: "5 marchas"
 anio: 2027
 precio_cop: 7690000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, OHV"
+alimentacion: "Carburador"
+arranque: "Eléctrico"
+encendido: "CDI"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Monoamortiguador"
+llanta_delantero: "80/90-17"
+llanta_trasero: "120/70-17"
+nota_version: "El manual y la ficha comercial citan tamaños de tanque distintos. Comprueba el dato de la unidad antes de estimar su autonomía."
+actualizado: "2026-12-13"
 descripcion: "La CR4 150 tiene disco trasero donde la CR4 125 usa tambor. Cuando presupuestes el próximo servicio, pide el valor de las pastillas para la 150 y el de las bandas para la 125."
 pros: []
 contras: []
@@ -26,3 +35,5 @@ fuentes:
     url: "https://aktmotos.com/wp-content/uploads/fichastecnicas/ficha-tecnica-cr4-150.pdf#page=1"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT · manual de la CR4 150"
+    url: "https://aktmotos.com/sites/default/files/2025-09/Manual%20Usuario%20CR4%20150_compressed.pdf#page=50"

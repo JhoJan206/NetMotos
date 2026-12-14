@@ -16,7 +16,7 @@ altura_asiento_mm: 840
 capacidad_tanque_l: 11
 alimentacion: "Carburador"
 encendido: "CDI"
-arranque: "Eléctrico y pedal"
+arranque: "Eléctrico y de pedal"
 transmision: "Manual de 5 velocidades"
 combustible: "Gasolina corriente"
 freno_delantero: "Disco de 267 mm, CBS"
@@ -26,7 +26,9 @@ llanta_trasero: "110/90 R17"
 suspension_delantera: "Horquilla telescópica hidráulica"
 suspension_trasera: "Monoamortiguador"
 precio_cop: 8290000
-actualizado: "2026-12-08"
+motor: "Monocilíndrico de cuatro tiempos refrigerado por aire"
+nota_version: "Ficha de la MRX 125 Trakku descrita por Auteco con disco trasero y CBS. Hay otras MRX 125 en el catálogo con freno trasero de tambor."
+actualizado: "2026-12-13"
 descripcion: "Los 124,7 cc sitúan a la MRX junto a otras 125, pero su asiento de 840 mm y su rueda delantera de 19 pulgadas la distinguen de una urbana. Frente a la X1, son 70 mm más de altura y siete litros más de tanque. Ese cambio cuenta cuando alternas un trayecto rural con muchas paradas en ciudad."
 pros:
   - "Tanque de 11 litros y arranque alternativo por pedal."

@@ -13,7 +13,18 @@ anio: 2026
 precio_cop: 34700000
 potencia_rpm: 7250
 torque_rpm: 5750
-actualizado: "2026-12-09"
+motor: "Monocilíndrico refrigerado por líquido"
+base_peso: "con aceite y tanque lleno"
+transmision: "Automática CVT por correa"
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 13
+altura_asiento_mm: 795
+distancia_suelo_mm: 135
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Unidad basculante"
+abs: "En ambas ruedas según la ficha consultada"
+uso_diario: "El asiento queda 25 mm por encima del de la NMAX Connected y, con ambos tanques llenos, hay 50 kg de diferencia. Comprueba primero si puedes mover la XMAX cómodamente por tu parqueadero. Para el costo de uso, cotiza por separado el servicio de correa y rodillos."
+actualizado: "2026-12-13"
 descripcion: "La XMAX 300 desplaza 292 cc. Frente a una NMAX 155 cambia la categoría del SOAT incluso cuando recorres los mismos kilómetros. Conviene incluir esa diferencia antes de comparar por separado combustible, llantas y taller."
 pros: []
 contras: []
@@ -22,3 +33,5 @@ fuentes:
     url: "https://www.incolmotos-yamaha.com.co/vehiculo/xmax300/9603/"
   - nombre: "Yamaha Sports Colombia · especificaciones"
     url: "https://www.yamahasports.com.co/xmax-300/"
+  - nombre: "Yamaha Sports · especificaciones del XMAX 300"
+    url: "https://conexcol.yamahasports.com.co/xmax-300/"

@@ -3,6 +3,7 @@ title: "CFMOTO en Colombia: qué cambia entre una NK, una SR y una MT"
 slug: cfmoto-colombia-250-450-nk-sr-mt
 category: "Guías"
 date: "2026-12-08"
+actualizado: "2026-12-13"
 excerpt: "Dos motos de la misma familia 450 pueden tener distinto motor, tanque y altura. Comparamos cuatro compras concretas con las fichas colombianas en la mano."
 author: "Redacción NetMotos"
 ---
@@ -34,6 +35,8 @@ Para elegir entre Rally y Sport, pregunta qué guardabarros, espejos y accesorio
 Si estás mirando carenadas de otras marcas, nuestra [comparación de cuatro deportivas carenadas](/blog/deportivas-carenadas-16-millones-colombia) incluye la 250SR, la R15, la Gixxer SF 250 y la RS200.
 
 ## Cómo construimos la comparación
+
+Para la CFLITE 250SR usamos la ficha web colombiana del modelo 2027. Un [PDF del distribuidor](https://cfmotocolombia.com/wp-content/uploads/2026/05/FICHA-TECNICA-CFLITE-250SR-Roja.pdf#page=2) muestra medidas distintas de asiento y peso. Por eso conviene confirmar ambas cifras en vitrina antes de tomar la diferencia de 30 mm como criterio de compra.
 
 Tomamos la tabla técnica de cada versión colombiana y conservamos la base de peso indicada por la marca. Los precios corresponden a la consulta del 8 de diciembre de 2026. La potencia, el peso y el tanque proceden de documentación, y los cálculos de diferencias son de NetMotos. El consumo en tu ruta requiere una medición. Para consultar el resto de referencias, abre el [catálogo CFMOTO](/marcas/cfmoto).
 

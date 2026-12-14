@@ -17,7 +17,12 @@ llanta_delantero: "90/90-21"
 llanta_trasero: "120/80-18"
 precio_cop: 12390000
 anio: 2027
-actualizado: "2026-12-09"
+transmision: "Manual de 5 velocidades"
+altura_asiento_mm: 825
+peso_kg: 159
+base_peso: "sin carga, según manual de Hero"
+uso_diario: "Si la comparas con una doble propósito de 150 cc, cotiza llantas por medida. La Xpulse lleva rin delantero de 21 pulgadas y trasero de 18. Esas medidas y el acceso al suelo con tu calzado habitual ayudan más que la cilindrada a decidir si te sirve para ciudad y destapado."
+actualizado: "2026-12-13"
 descripcion: "Hero expresa la potencia de la Xpulse 4V en 14,1 kW. Su rueda delantera es de 21 pulgadas y la trasera de 18. Son medidas para tener a mano si quieres averiguar el costo de un juego para recorridos mixtos."
 pros: []
 contras: []

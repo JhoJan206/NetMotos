@@ -24,7 +24,8 @@ llanta_trasero: "140/60 R17"
 abs: "Doble canal"
 precio_cop: 16490000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+actualizado: "2026-12-13"
+nota_version: "Para el modelo 2027 usamos la página colombiana de la 250SR, que lista 765 mm de asiento y 165 kg en vacío. Un PDF del mismo distribuidor indica 795 mm y 158 kg. Confirma las medidas de la unidad que te ofrecen."
 descripcion: "La 250SR y la 250NK comparten los 27,5 HP. La diferencia que se nota antes de encenderlas está en el asiento. En la carenada queda 30 mm más bajo, aunque la moto suma 7 kg en vacío. Si estacionas en una pendiente, prueba cómo apoyas ambos pies y cómo la mueves desde el manillar."
 pros:
   - "Asiento de 765 mm, el más bajo de las tres CFLITE 250 de esta selección."
@@ -33,3 +34,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · CFLITE 250SR"
     url: "https://cfmotocolombia.com/motos-cfmotos/250sr-cflite/"
+  - nombre: "CFMOTO Colombia · PDF 250SR con medidas diferentes"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/05/FICHA-TECNICA-CFLITE-250SR-Roja.pdf#page=2"

@@ -17,15 +17,16 @@ transmision: "6 velocidades"
 capacidad_tanque_l: 13
 peso_kg: 164
 distancia_suelo_mm: 157
-suspension_delantera: "Telescópica con 120 mm de recorrido"
-suspension_trasera: "Monoamortiguador Nitrox con 110 mm de recorrido"
+suspension_delantera: "Horquilla telescópica hidráulica, 120 mm de recorrido"
+suspension_trasera: "Monoamortiguador Nitrox, 110 mm de recorrido"
 freno_delantero: "Disco de 320 mm con ABS"
 freno_trasero: "Disco de 230 mm con ABS"
 llanta_delantero: "100/80-17"
 llanta_trasero: "130/70-17"
 precio_cop: 15999000
 imagen: "/images/motos/bajaj-pulsar-rs200-fi-abs.webp"
-actualizado: "2026-12-08"
+uso_diario: "Si comparas la RS200 con una carenada de 250 cc, calcula el costo con la cilindrada de la licencia. En vitrina, pide separado el precio de los carenados y de las llantas."
+actualizado: "2026-12-13"
 descripcion: "La cilindrada declarada es 199,5 cc. Queda dentro de la franja del SOAT de 100 a 200 cc, aun cuando su precio de vitrina es casi idéntico al de una Gixxer SF 250. El tanque admite 13 litros, un litro más que la Suzuki."
 pros:
   - "UMA identifica ABS de doble canal y publica el diámetro de ambos discos."

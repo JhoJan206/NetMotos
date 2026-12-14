@@ -17,7 +17,11 @@ freno_trasero: "Disco de 230 mm con ABS"
 capacidad_tanque_l: 12
 transmision: "6 marchas"
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-09"
+arranque: "Eléctrico"
+suspension_delantera: "Horquilla invertida hidráulica"
+suspension_trasera: "Monoamortiguador Nitrox"
+uso_diario: "La NS400Z y la Dominar 400 comparten cilindrada declarada en las versiones de esta guía. Antes de compararlas por peso, comprueba la condición de medición y qué accesorios trae la unidad cotizada."
+actualizado: "2026-12-13"
 descripcion: "Grupo UMA expresa la potencia de esta NS400Z en 43 PS. La tabla la convierte a HP para compararla con las demás. El peso de 174 kg corresponde al orden de marcha."
 pros: []
 contras: []

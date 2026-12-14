@@ -1,40 +1,28 @@
 ---
-title: "QJMOTOR Llega a Colombia: 50 Modelos y Nueva Competencia en el Mercado de Motos"
+title: "QJ Motor en Colombia: qué presentó en la Feria 2 Ruedas y quién importa la marca"
 slug: qjmotor-llega-colombia-50-modelos
 category: "Lanzamientos"
 date: "2026-06-15"
-excerpt: "La marca china QJMOTOR desembarcó oficialmente en Colombia durante la Feria 2 Ruedas 2026 con el stand más grande de una sola marca en la historia del evento. Conoce los segmentos que cubrirá y cómo impactará el mercado."
+actualizado: "2026-12-13"
+excerpt: "QJ Motor presentó su llegada al país en la Feria 2 Ruedas de Medellín. Carrera Motos es el importador local y publica un catálogo separado de lo exhibido en feria."
 cover_image: "/images/blog/qjmotor.webp"
 author: "Jhojan Jacome"
 ---
-El mercado colombiano de motos sigue atrayendo a nuevos actores globales. La última en sumarse es **QJMOTOR**, la marca china que anunció su desembarco formal durante la Feria 2 Ruedas 2026, celebrada en Plaza Mayor, Medellín.
 
-## El Stand Más Grande de la Feria
+QJ Motor anunció su entrada oficial a Colombia durante la Feria 2 Ruedas de Medellín, celebrada del 21 al 24 de mayo de 2026 en Plaza Mayor. El importador Carrera Motos publicó su agenda de lanzamiento y la lista de familias de motos que llevó al evento.
 
-La presentación de QJMOTOR no pasó desapercibida. La marca exhibió cerca de **50 modelos** en lo que fue el stand más grande de una sola marca en la historia del evento. La compañía reveló también el distribuidor nacional que manejará su operación comercial en el país, aunque los detalles específicos sobre precios y puntos de venta aún no se han divulgado por completo.
+## Qué referencias mencionó el importador
 
-## Segmentos que Cubrirá
+En su cobertura de la feria, Carrera Motos identifica las familias SRK, SRT, SRV, ATR y COV, además de la 450 RR. El organizador destacó en su cobertura el anuncio de la ATR 200. Para saber qué se ofrece hoy, consulta el catálogo colombiano y verifica si la referencia tiene precio publicado o está disponible por encargo.
 
-QJMOTOR llega con una propuesta amplia que busca competir en múltiples categorías:
+Aunque QJ Motor y Benelli pertenecen al mismo grupo, Carrera Motos identifica redes de importación distintas en Colombia. Confirma con quién se tramita la garantía y qué taller atiende la referencia que te interesa en tu ciudad.
 
-- **Urbanas**: modelos ágiles y económicos para el día a día en la ciudad.
-- **Sport**: motos deportivas con diseños agresivos y motorizaciones que compiten directamente con las japonesas de media cilindrada.
-- **Adventure**: para los amantes del turismo y las rutas mixtas.
-- **Touring**: opciones de alta cilindrada pensadas para viajes largos.
-- **Scooters**: probablemente también incursionen en este segmento, que viene creciendo fuertemente en Colombia.
+## Qué pedir en una cotización
 
-## Adaptación a Latinoamérica
+Pide la versión exacta por escrito, el precio de contado y el plazo de entrega. Si vas a usar la moto todos los días, cotiza también el primer servicio y consulta si el concesionario tiene en inventario consumibles como filtro, pastillas y piezas del kit de arrastre. Antes de dejar una reserva, pregunta cómo se devuelve si cambia el precio o el plazo.
 
-Uno de los puntos que la marca ha destacado es que desarrolló versiones adaptadas específicamente a las condiciones de Latinoamérica. Esto incluye ajustes en suspensiones, calibración de motores y relación de transmisión para adaptarse a la altitud, la calidad de los combustibles y el tipo de terreno de la región.
+**Corrección editorial.** Retiramos las afirmaciones sobre 50 modelos y el tamaño récord del stand. La documentación consultada confirma las familias presentadas y al importador, sin respaldar ese recuento.
 
-## ¿Cómo Impacta en el Mercado?
-
-QJMOTOR se suma a otras marcas asiáticas emergentes (Bera, Ceronte, Victory) que en 2026 han estado ganando participación frente a los jugadores tradicionales como Bajaj, AKT, Suzuki, Honda y Yamaha.
-
-La llegada de un competidor con 50 modelos y respaldo de una casa matriz china de gran escala podría presionar los precios a la baja en los segmentos medios, especialmente en el rango de 150 cc a 400 cc donde la competencia es más intensa.
-
-## Lo que Falta por Conocer
-
-Todavía no se conoce el listado completo de referencias ni precios definitivos. La marca prometió revelar más detalles en las semanas siguientes a la feria. Estaremos atentos para actualizar esta información tan pronto esté disponible.
-
-> Mientras tanto, puedes revisar nuestra [guía de las mejores motos 125cc en Colombia](/blog/top-motos-125cc-colombia-2026) o usar el [comparador interactivo](/comparador) para ver qué ofrece la competencia.
+- [QJ Motor Colombia · presentación en la Feria 2 Ruedas](https://qjmotorcolombia.com/es/feria-2-ruedas-2026)
+- [QJ Motor Colombia · historia y operación local](https://qjmotorcolombia.com/es/marca)
+- [Feria 2 Ruedas · coberturas oficiales](https://www.feria2ruedas.com/prensa/blog/)

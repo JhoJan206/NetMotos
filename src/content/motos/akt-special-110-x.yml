@@ -17,7 +17,16 @@ freno_trasero: "Tambor"
 transmision: "Semiautomática de 4 marchas"
 anio: 2027
 precio_cop: 5590000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, SOHC"
+capacidad_tanque_l: 3.79
+arranque: "Eléctrico y de pedal"
+encendido: "CDI"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Dos amortiguadores ajustables"
+llanta_delantero: "2.50-17, con cámara"
+llanta_trasero: "2.75-17, con cámara"
+nota_version: "AKT anuncia CBS en la página comercial. El manual identifica disco delantero y tambor trasero. Confirma el equipo de la unidad, especialmente si compras usada."
+actualizado: "2026-12-13"
 descripcion: "La Special 110 X combina cuatro cambios semiautomáticos y ruedas de 17 pulgadas con neumático interior. El manual señala un galón de tanque. Lleva capacidad y consumo por separado al planear las paradas."
 pros: []
 contras: []
@@ -26,3 +35,5 @@ fuentes:
     url: "https://www.aktmotos.com/wp-content/uploads/2026/11/Manual-Usuario-Special-110X-Baja.pdf#page=53"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT · Special 110 X del catálogo colombiano"
+    url: "https://aktmotos.com/motos-akt/semi-automaticas/special-110-x/"

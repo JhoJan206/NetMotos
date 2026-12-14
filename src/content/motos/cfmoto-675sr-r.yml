@@ -23,7 +23,12 @@ llanta_trasero: "180/55 R17"
 abs: "Doble canal"
 precio_cop: 54990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+capacidad_tanque_l: 15
+transmision: "Manual de 6 velocidades, embrague antirrebote"
+combustible: "Gasolina extra, según ficha del importador"
+imagen: "/images/motos/cfmoto-675sr-r-referencia.jpg"
+imagen_credito: {"autor":"802xr","origen":"https://commons.wikimedia.org/wiki/File:CFMoto_675SR-R.jpg","licencia":"CC BY 4.0","alcance":"Unidad de exhibición"}
+actualizado: "2026-12-13"
 descripcion: "El salto desde una 450SR incluye un tercer cilindro, doble disco delantero y 20 kg adicionales declarados en vacío. La diferencia de precio también compra suspensiones ajustables. Si tu prioridad es viajar con frecuencia, revisa el espacio disponible para equipaje en la unidad que te entregarán."
 pros:
   - "Ajustes hidráulicos en la horquilla y doble disco delantero."
@@ -32,3 +37,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 675SR-R"
     url: "https://cfmotocolombia.com/motos-cfmotos/675-sr-r/"
+  - nombre: "CFMOTO Colombia · ficha técnica 675SR-R"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/FICHA-TECNICA-675SR-R.pdf#page=2"

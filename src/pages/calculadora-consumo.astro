@@ -5,7 +5,11 @@ import CalculadoraForm from '../components/CalculadoraForm'
 
 import { getCollection } from 'astro:content'
 
-const catalogo = (await getCollection('motos')).map(({data}) => ({slug:data.slug,nombre:data.nombre_completo,cc:data.cilindraje,rendimiento:data.fuentes?.length ? data.consumo_km_l : undefined})).sort((a,b)=>a.nombre.localeCompare(b.nombre,'es'))
+const catalogo = (await getCollection('motos')).map(({data}) => ({
+  slug: data.slug,
+  nombre: data.nombre_completo,
+  cc: data.cilindraje,
+})).sort((a,b)=>a.nombre.localeCompare(b.nombre,'es'))
 
 const schema = {
   '@context': 'https://schema.org',

@@ -13,7 +13,7 @@ torque_nm: 79
 torque_rpm: 8000
 alimentacion: "Inyección electrónica BOSCH"
 transmision: "6 velocidades"
-combustible: "Gasolina Extra"
+combustible: "Gasolina extra, según ficha del importador"
 capacidad_tanque_l: 15
 peso_kg: 189
 base_peso: "en vacío"
@@ -27,7 +27,8 @@ llanta_trasero: "180/55 R17"
 abs: "Doble canal, BOSCH"
 precio_cop: 44990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+uso_diario: "Verifica el equipamiento de la versión High frente a una 800NK de otro acabado. Para estimar el gasto, usa en la calculadora el precio de gasolina extra de tu ciudad."
+actualizado: "2026-12-13"
 descripcion: "Aunque tiene mayor cilindrada que la 675NK, la marca declara 189 kg en vacío para ambas. La 800 entrega su par máximo a 8.000 rpm e incorpora cambio rápido en la versión High. Elige entre las dos después de comparar el precio de lista y lo que incluye cada cotización."
 pros:
   - "79 Nm declarados y tanque de 15 litros."

@@ -25,7 +25,10 @@ freno_trasero: "Tambor"
 llanta_delantero: "2.75-18 42P con neumático"
 llanta_trasero: "3.50-16 52P con neumático"
 precio_cop: 7419000
-actualizado: "2026-12-08"
+base_peso: "en orden de marcha"
+abs: "En la rueda delantera"
+nota_version: "Datos de la GN 125 ABS modelo 2027. Suzuki publica la capacidad como 9,3 L. Se toma esa cifra en litros porque la conversión a galones del catálogo no coincide."
+actualizado: "2026-12-13"
 descripcion: "Esta ficha corresponde a la GN 125 ABS modelo 2027. Con un asiento a 735 mm queda 49 mm por debajo de la Boxer CT125 Sport. La altura facilita una primera selección en el papel. El ancho del asiento y la distancia al manillar se comprueban mejor al sentarse."
 pros:
   - "La marca especifica ABS en la rueda delantera. El precio normal permite pedir cotizaciones sin dar por hecho el bono de crédito."

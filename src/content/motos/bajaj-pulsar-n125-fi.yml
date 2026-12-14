@@ -17,7 +17,14 @@ transmision: "5 marchas"
 alimentacion: "Inyección electrónica"
 precio_cop: 8099000
 anio: 2027
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC de cuatro tiempos"
+capacidad_tanque_l: 9.5
+altura_asiento_mm: 790
+base_peso: "en vacío"
+suspension_delantera: "Horquilla telescópica de 30 mm"
+suspension_trasera: "Monoamortiguador"
+uso_diario: "La N125 FI ofrece un tanque de 9,5 L y un asiento de 790 mm. Si la comparas con la NS125, coteja el equipo de frenado y la alimentación de la versión en la cotización."
+actualizado: "2026-12-13"
 descripcion: "La sigla FI identifica inyección electrónica en esta N125. La NS125 del manual incluido en el catálogo usa carburador. El parecido entre los nombres puede llevarte a solicitar piezas de alimentación equivocadas."
 pros: []
 contras: []

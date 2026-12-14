@@ -13,7 +13,22 @@ torque_rpm: 7250
 freno_delantero: "Disco de 270 mm"
 freno_trasero: "Disco de 240 mm"
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos"
+anio: 2027
+precio_cop: 12999999
+precio_nota: "Auteco publica este precio desde. Excluye matrícula y puede variar por color, ciudad y versión."
+peso_kg: 140
+base_peso: "en seco"
+capacidad_tanque_l: 12
+altura_asiento_mm: 800
+transmision: "Manual de 5 velocidades, transmisión final por cadena"
+suspension_delantera: "Horquilla telescópica ajustable en dureza"
+suspension_trasera: "Monoamortiguador hidráulico ajustable en precarga"
+llanta_delantero: "90/90 R17"
+llanta_trasero: "130/70 R17"
+nota_version: "Corresponde a la XC FI con inyección y ABS del catálogo de Auteco. La Apache 200 carburada tiene ficha comercial separada."
+uso_diario: "La Apache queda 15 mm por debajo de la Duke 200 2026 en altura de asiento. En ambas figura un peso de 140 kg, pero Auteco indica peso en seco y KTM peso sin combustible. Usa la diferencia de asiento para orientar la prueba de apoyo y compara el peso solo con bases equivalentes."
+actualizado: "2026-12-13"
 descripcion: "En la RTR 200 XC FI, Auteco especifica dos émbolos en la pinza delantera y uno en la trasera. Sus 197,75 cc caen en la franja del SOAT que llega hasta 200 cc. Lleva la referencia XC FI completa al pedir una cotización."
 pros: []
 contras: []

@@ -10,10 +10,25 @@ peso_kg: 205
 anio: 2026
 precio_cop: 73000000
 base_peso: "con aceite y tanque lleno"
-actualizado: "2026-12-09"
+motor: "Bicilíndrico en línea, DOHC, refrigerado por líquido"
+potencia_hp: 72.4
+potencia_rpm: 9000
+torque_nm: 67
+torque_rpm: 6500
+alimentacion: "Inyección electrónica"
+encendido: "TCI"
+arranque: "Eléctrico"
+transmision: "Manual de 6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 16
+altura_asiento_mm: 875
+distancia_suelo_mm: 240
+uso_diario: "El asiento queda 70 mm más alto que el de la MT-07 y ambas cifras de peso incluyen el tanque lleno. Si vas a alternar ciudad y destapado, prueba el apoyo de los pies con las botas que usarías y mide el acceso a tu parqueadero con las maletas instaladas."
+actualizado: "2026-12-13"
 descripcion: "Los 205 kg que indica Yamaha incluyen aceite y el tanque lleno. Antes de añadir soportes, maletas y acompañante, consulta la carga máxima en el manual de tu unidad. El peso de la moto y la carga que admite son datos distintos."
 pros: []
 contras: []
 fuentes:
   - nombre: "Incolmotos Yamaha · Ténéré 700"
     url: "https://experiencia.incolmotos-yamaha.com.co/vehiculo/xtz690/20500/"
+  - nombre: "Incolmotos Yamaha · versión colombiana 2026"
+    url: "https://www.incolmotos-yamaha.com.co/vehiculo/xtz690/20500/"

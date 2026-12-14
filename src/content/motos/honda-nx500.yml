@@ -11,17 +11,29 @@ potencia_rpm: 8500
 torque_nm: 43
 torque_rpm: 6500
 peso_kg: 199
-freno_delantero: "Doble disco de 296 mm con ABS"
-freno_trasero: "Disco de 240 mm con ABS"
+freno_delantero: "Dos discos de 296 mm con pinzas de dos pistones"
+freno_trasero: "Disco de 240 mm"
 altura_asiento_mm: 830
 transmision: "6 marchas con Honda E-Clutch"
-alimentacion: "Inyección electrónica"
+alimentacion: "Inyección electrónica PGM-FI"
 llanta_delantero: "110/80-19"
 llanta_trasero: "160/60-17"
-actualizado: "2026-12-09"
+motor: "Bicilíndrico en paralelo DOHC refrigerado por líquido"
+abs: "Doble canal"
+suspension_delantera: "Horquilla invertida de 41 mm, 150 mm de recorrido"
+suspension_trasera: "Monoamortiguador Pro-Link, 135 mm de recorrido"
+precio_cop: 46990000
+precio_nota: "Precio desde publicado en el catálogo colombiano para la E-Clutch. Confirma disponibilidad y gastos incluidos."
+nota_version: "Los datos corresponden a la NX500 E-Clutch del catálogo colombiano. La NX500 STD conserva el embrague convencional y tiene una ficha comercial separada."
+capacidad_tanque_l: 17.5
+consumo_km_l: 27.78
+consumo_nota: "Honda España publica 3,6 L/100 km para la NX500 E-Clutch 2026. Referencia de la versión europea, sin medición en Colombia."
+actualizado: "2026-12-13"
 descripcion: "La versión E-Clutch mantiene seis velocidades y transmisión final por cadena. Al cotizar una NX500, distingue esta versión de una unidad anterior con embrague convencional. La ficha consultada declara un asiento a 830 mm."
 pros: []
 contras: []
 fuentes:
   - nombre: "Catálogo de concesionarios Honda · NX500 E-Clutch · documentación técnica"
     url: "https://catalogo.honda.motoshondaconcesionarios.com/motos-honda/aventura/nx-500-e-clutch"
+  - nombre: "Honda España · NX500 E-Clutch 2026, tanque y consumo"
+    url: "https://www.honda.es/motorcycles/range/adventure/nx500/specifications-and-price.html"

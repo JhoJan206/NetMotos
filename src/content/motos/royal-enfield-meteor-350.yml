@@ -11,7 +11,26 @@ torque_nm: 27
 precio_cop: 17790000
 potencia_rpm: 6100
 torque_rpm: 4000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC refrigerado por aire y aceite"
+alimentacion: "Inyección electrónica"
+arranque: "Eléctrico"
+transmision: "Manual de 5 velocidades, transmisión final por cadena"
+peso_kg: 191
+base_peso: "en orden de marcha"
+altura_asiento_mm: 765
+distancia_suelo_mm: 170
+abs: "Doble canal"
+freno_delantero: "Disco de 300 mm"
+freno_trasero: "Disco de 270 mm"
+suspension_delantera: "Horquilla de 41 mm, 130 mm de recorrido"
+suspension_trasera: "Dos amortiguadores con ajuste de precarga"
+llanta_delantero: "100/90-19"
+llanta_trasero: "140/70-17"
+nota_version: "Las medidas y los frenos se cotejaron con la ficha de Royal Enfield en español. La capacidad del tanque varía entre documentos y queda pendiente de confirmar para el acabado colombiano."
+uso_diario: "El asiento de 765 mm facilita probar el apoyo al detenerse, pero la Meteor mantiene 191 kg en orden de marcha. En vitrina, prueba cómo te queda la posición de los pies en los mandos adelantados y si puedes sacar la moto de un espacio estrecho."
+consumo_km_l: 35.84
+consumo_nota: "El documento español de Royal Enfield indica 2,79 L/100 km. Referencia de ese mercado y configuración."
+actualizado: "2026-12-13"
 descripcion: "La Meteor entrega su par máximo a 4.000 rpm. Para compararla con otra 350, incluye el acabado de la unidad en la cotización: el catálogo colombiano anuncia diferentes precios según el color y el equipamiento."
 pros: []
 contras: []
@@ -20,3 +39,5 @@ fuentes:
     url: "https://www.royalenfield.com/content/dam/royal-enfield/colombia/motorcycles/meteor/specifications/royal-enfield-meteor-350-technical-specifications.pdf"
   - nombre: "Royal Enfield Colombia · precios por acabado"
     url: "https://www.royalenfield.com/co/es/motorcycles/meteor/"
+  - nombre: "Royal Enfield · ficha técnica Meteor 350 en español"
+    url: "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-meteor-350-technical_specifications-spanish.pdf"

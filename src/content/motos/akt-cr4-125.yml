@@ -16,7 +16,14 @@ llanta_delantero: "80/90-17"
 llanta_trasero: "120/70-17"
 anio: 2027
 precio_cop: 7090000
-actualizado: "2026-12-09"
+peso_kg: 118
+base_peso: "en seco"
+encendido: "CDI"
+distancia_suelo_mm: 170
+suspension_delantera: "Telescópica hidráulica"
+suspension_trasera: "Monoamortiguador ajustable"
+uso_diario: "La CR4 usa CBS, disco adelante y tambor atrás. Si tu otra opción es una 125 con ABS, compara el tipo de asistencia de frenado y sus repuestos por separado. Para presupuesto de taller, cotiza también el monoamortiguador y la llanta trasera 120/70-17."
+actualizado: "2026-12-13"
 descripcion: "La CR4 125 calza llantas de 17 pulgadas y lleva monoamortiguador trasero. La CHR 125 usa dos amortiguadores y otras medidas de rueda. Es una diferencia concreta al comprar repuestos para una de las dos."
 pros: []
 contras: []

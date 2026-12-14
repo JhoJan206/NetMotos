@@ -25,7 +25,9 @@ llanta_trasero: "140/70 R18"
 abs: "Doble canal, BOSCH"
 precio_cop: 38990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades"
+combustible: "Gasolina extra, según ficha del importador"
+actualizado: "2026-12-13"
 descripcion: "En la ficha colombiana, Sport conserva las medidas de rueda y el motor de la Rally. La marca distingue el guardabarros de esta versión. Si compras para viajar, verifica la compatibilidad de tus soportes de equipaje y solicita el peso máximo autorizado en el manual de la unidad."
 pros:
   - "Mismo tanque y altura de asiento que la versión Rally."
@@ -34,3 +36,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 450MT Sport"
     url: "https://cfmotocolombia.com/motos-cfmotos/450mt-sport/"
+  - nombre: "CFMOTO Colombia · ficha técnica 450MT Rally y Sport"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/FICHA-TECNICA-450MT.pdf#page=2"

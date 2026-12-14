@@ -26,7 +26,7 @@ const CATEGORIAS: Record<string, { label: string; soat: number; mantenimiento: n
   mas200: { label: 'Más de 200cc', soat: 761400, mantenimiento: 800000 },
 }
 
-type Referencia = { slug: string, nombre: string, cc: number, rendimiento?: number }
+type Referencia = { slug: string, nombre: string, cc: number }
 export default function CalculadoraForm({catalogo}: {catalogo: Referencia[]}) {
   const [modelo,setModelo] = useState('')
   const [presupuesto,setPresupuesto] = useState('450000')
@@ -46,7 +46,7 @@ export default function CalculadoraForm({catalogo}: {catalogo: Referencia[]}) {
     if (!moto) return
     const categoria = moto.slug.includes('karguero') ? 'motocarro' : moto.cc < 100 ? 'menos100' : moto.cc <= 200 ? '100a200' : 'mas200'
     setForm(f => ({...f,categoria}))
-    setRendimiento(moto.rendimiento ? String(moto.rendimiento) : '')
+    setRendimiento('')
     setPresupuesto(String(CATEGORIAS[categoria].mantenimiento))
   }
   useEffect(() => {

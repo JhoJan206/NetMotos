@@ -1,43 +1,27 @@
 ---
-title: "Honda ADV160 2026: la scooter aventura más esperada sigue sin llegar a Colombia"
+title: "Honda ADV160 2026: qué se conoce y qué ofrece Honda en Colombia"
 slug: honda-adv160-2026-scooter-aventura-colombia
 category: "Noticias"
 date: "2026-07-05"
-excerpt: "Honda ya actualizó el ADV160 para 2026 con suspensión de mayor recorrido, control de tracción HSTC y tablero LCD segmentado. El modelo sigue ausente en Colombia mientras la demanda crece en foros y redes sociales. Esto es todo lo que se sabe hasta ahora."
-cover_image: /images/blog/adv160.webp
+actualizado: "2026-12-13"
+excerpt: "Comparamos la ADV160 del catálogo estadounidense con la PCX160 ABS que Honda sí lista en Colombia y explicamos qué datos dependen del mercado."
+cover_image: "/images/blog/adv160.webp"
 author: "Jhojan Jacome"
 ---
 
-En los grupos de motociclistas urbanos de Colombia hay un modelo que lleva años generando la misma pregunta: ¿cuándo llega el Honda ADV160? La respuesta, por ahora, sigue siendo la misma: todavía no hay fecha oficial, aunque Honda ya presentó la actualización 2026 del scooter en mercados asiáticos, y las especificaciones técnicas hacen que la espera se sienta cada vez más injustificada.
+La ADV160 figura en la gama 2026 de Honda Estados Unidos. En diciembre, el [catálogo de scooters de Honda Colombia](https://motos.honda.com.co/motos-honda/scooter-y-semiautomatica) mostraba la PCX160 ABS modelo 2027 y la ADV350 modelo 2026 bajo reserva. La ADV160 no aparecía en ese catálogo y no encontramos allí un precio oficial colombiano para esa referencia.
 
-## Qué trae de nuevo la versión 2026
+## Qué puede compararse con la PCX160
 
-El corazón del ADV160 sigue siendo el motor eSP+ (Enhanced Smart Power) de 4 válvulas y refrigeración líquida, de 156 cc, que entrega 15 HP y un torque de 15 Nm a 6.500 rpm. Es el mismo propulsor que mueve al PCX160, pero en el ADV está calibrado con una entrega de potencia ligeramente distinta, pensada para responder mejor en terrenos irregulares. La transmisión CVT se mantiene, con el sistema de embrague centrífugo que Honda ha refinado durante años: suave al arrancar y sin el tirón brusco que a veces tienen otros scooters automáticos.
+La ficha estadounidense de la ADV160 declara un motor monocilíndrico de 157 cc refrigerado por líquido y transmisión automática por correa. Su horquilla delantera tiene 5,1 pulgadas de recorrido, unos 130 mm. Honda Colombia declara 89 mm adelante para la PCX160 ABS. Son datos de dos versiones concretas. Sirven para entender la diferencia de diseño, aunque el recorrido solo no dice cómo se sentirá cada suspensión en tu ruta.
 
-La verdadera novedad está en el chasis y el equipamiento. La versión 2026 incorpora suspensiones de recorrido extendido —130 mm adelante y 110 mm atrás—, apoyadas en amortiguadores traseros con subtanque de gas, un componente que normalmente ves en motos de mayor cilindraje y que mejora la absorción de impactos en caminos destapados o en los inevitables huecos de las calles colombianas. Los neumáticos son de bloque, con medida 110/80-14 adelante y 130/70-13 atrás, diseñados para ofrecer tracción en superficies sueltas sin sacrificar demasiado agarre en pavimento.
+Para la [PCX160 ABS colombiana](/fichas-tecnicas/honda-pcx160-abs), Honda informa un baúl de 30 litros y disco de 220 mm en cada rueda. El fabricante identifica el ABS en la delantera. Si compras una ADV160 por otro canal, pide la ficha del mercado de origen y comprueba el sistema de frenado de la unidad.
 
-En seguridad, el scooter suma HSTC (Honda Selectable Torque Control), el control de tracción de la marca, además de frenos de disco con ABS en ambas ruedas. El HSTC es particularmente útil en superficies mojadas o de tierra: reduce la entrega de potencia si detecta que la rueda trasera patina, y se puede desactivar desde el manillar si prefieres tener el control total. La altura de asiento se mantiene accesible, en 780 mm, y el peso total es de 137 kg, cifras que buscan que la moto siga siendo manejable en ciudad pese a su vocación aventurera. El tanque de combustible es de 8.1 litros, ligeramente mayor que el del PCX160, lo que se traduce en una autonomía estimada de 300 a 350 km.
+## Qué mirar si necesitas una scooter ahora
 
-## Cómo se compara con el PCX160
+Si tu prioridad es el espacio de carga para ciudad, lleva tu casco a la vitrina y prueba el cierre del asiento de la PCX. Para comparar cotizaciones, revisa también la [guía de PCX160 y NMAX Connected](/blog/nmax-155-vs-pcx-160-comparativa-scooters-colombia-2026), que reúne especificaciones de las versiones locales. Si te interesa la ADV350, confirma las condiciones de reserva y la fecha de entrega con Honda Colombia.
 
-Si ya conoces el Honda PCX160 —que sí se vende en Colombia—, el ADV160 comparte la base mecánica pero se diferencia en varios puntos clave. El ADV tiene mayor recorrido de suspensión (130/110 mm vs 100/95 mm del PCX), lo que se traduce en un mejor filtrado de imperfecciones. La postura de manejo es más erguida y el manillar es más ancho, dando una sensación de control similar a la de una moto doble propósito. El tablero es completamente digital en ambos, pero el ADV añade una pantalla LCD segmentada con indicador de cambio sugerido (innecesario en un CVT, pero presente) y un medidor de consumo instantáneo.
+**Corrección editorial.** En la publicación inicial se mezclaban especificaciones de varios mercados y se proyectaba un precio colombiano a partir de otra moneda. La actualización identifica la fuente estadounidense y el catálogo local.
 
-Donde pierde frente al PCX es en capacidad de almacenamiento bajo el asiento: el ADV160 sacrifica espacio por el diseño del subtanque de la suspensión trasera, dejando apenas espacio para un casco más pequeño o un bolso mediano. El PCX, en cambio, te cabe un casco abierto y más cosas.
-
-## ¿Por qué no llega a Colombia?
-
-Honda Colombia (Fanalca) ya comercializa la versión más reciente del PCX160, el hermano de calle del ADV. Eso hace pensar a varios analistas del sector que la marca prioriza consolidar esa referencia antes de sumar una segunda scooter de cilindrada similar al portafolio nacional. El lanzamiento oficial en mercados asiáticos está previsto para mediados de 2026, y de ahí en adelante suele tomar tiempo la homologación y llegada a Latinoamérica.
-
-Hay otra hipótesis que circula entre los concesionarios: el segmento de scooters aventura es todavía muy pequeño en Colombia en comparación con mercados como Tailandia o Indonesia, donde este tipo de vehículos representa un porcentaje significativo de las ventas. Fanalca podría estar evaluando si el volumen de ventas potencial justifica la inversión en homologación, repuestos y capacitación de la red de servicio. Si la demanda sigue creciendo al ritmo que se ve en redes sociales y foros especializados, es probable que el cálculo cambie antes de lo que algunos esperan.
-
-## Alternativas disponibles hoy en Colombia
-
-Mientras el ADV160 no llega, quienes quieren una scooter con cierta vocación aventurera en Colombia tienen opciones limitadas pero existen. La **Yamaha NMAX 155** es la scooter más vendida del país y aunque no está diseñada para terrenos irregulares, su ABS de doble canal y la confiabilidad de la red Yamaha la convierten en la alternativa más sensata para ciudad con aspiraciones de carretera. Si el presupuesto es más ajustado, la **AKT Flex Evolution 125** ofrece una transmisión semiautomática fácil de manejar, aunque con prestaciones muy inferiores.
-
-Para quienes buscan específicamente una moto con capacidad todoterreno, la **Honda XR150L 2.0 ABS** es una opción más capaz fuera del asfalto, aunque en un formato completamente distinto al de un scooter.
-
-## Cuánto podría costar si llega
-
-Tomando como referencia el precio de lanzamiento en yenes japoneses (539.000 yenes con impuestos, cerca de 3.480 dólares), una conversión aproximada sin aranceles ni costos de nacionalización ubicaría el ADV160 alrededor de los **$13.700.000 COP**. Ese cálculo es solo una referencia: el precio final en Colombia dependerá de aranceles, ensamble o importación, y la estrategia comercial que defina Fanalca. Para ponerlo en contexto, el PCX160 actual se vende en Colombia por unos $11.500.000, así que el ADV160 probablemente costaría entre $2 y $3 millones más, un diferencial consistente con lo que ocurre en otros mercados donde ambos modelos conviven.
-
-Mientras tanto, quienes quieran una scooter con vocación de aventura en Colombia tienen que mirar hacia otras marcas que sí importan modelos similares, o esperar a que Honda confirme oficialmente la llegada. Seguiremos esta noticia de cerca porque, si algo demuestra el interés en redes y foros, es que hay mercado esperando. Si quieres conocer más a fondo las alternativas disponibles hoy, visita nuestra sección de [fichas técnicas](/fichas-tecnicas) y compara especificaciones, precios y rendimiento de cada modelo.
+- [American Honda · ficha técnica ADV160 2026](https://powersports.honda.com/api/custom/downloads/specs?category=Scooter&color=NHC53&segment=Motorcycle&trim=ADV160AT&year=2026)
+- [Honda Colombia · ficha PCX160 ABS](https://motos.honda.com.co/live-store/PCX-160-2026)

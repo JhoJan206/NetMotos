@@ -11,12 +11,16 @@ potencia_rpm: 11500
 torque_nm: 25.7
 torque_rpm: 10000
 peso_kg: 175
-freno_delantero: "Disco de 290 mm"
-freno_trasero: "Disco de 220 mm"
+freno_delantero: "Disco de 290 mm con pinza de dos pistones"
+freno_trasero: "Disco de 220 mm con pinza de dos pistones"
 capacidad_tanque_l: 17
 transmision: "6 marchas"
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-09"
+motor: "Bicilíndrico refrigerado por líquido"
+abs: "Versión ABS del catálogo Auteco"
+base_peso: "neto, según catálogo de Auteco"
+uso_diario: "Antes de comprar una usada para viajar, comprueba cuánto cambia el apoyo con maletas cargadas y revisa en su manual el peso máximo autorizado."
+actualizado: "2026-12-13"
 descripcion: "La Versys-X dispone de 17 litros de tanque incluida la reserva. Para planear una ruta, divide la distancia de la etapa por tu consumo medido antes de decidir dónde repostar. La ficha de Auteco identifica esta versión como ABS."
 pros: []
 contras: []

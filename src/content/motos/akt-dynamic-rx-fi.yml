@@ -20,7 +20,11 @@ llanta_delantero: "120/70-12"
 llanta_trasero: "130/70-12"
 anio: 2027
 precio_cop: 9890000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico refrigerado por aire"
+capacidad_tanque_l: 6.44
+arranque: "Eléctrico"
+suspension_trasera: "Dos amortiguadores"
+actualizado: "2026-12-13"
 descripcion: "La ficha de AKT expresa la potencia en 8,3 kW. La convertimos a HP para el comparador. Frente a la Dynamic Pro, la RX conserva la transmisión CVT y cambia el tambor trasero por disco."
 pros: []
 contras: []

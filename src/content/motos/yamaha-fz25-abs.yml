@@ -16,7 +16,10 @@ base_peso: "con aceite y tanque lleno"
 alimentacion: "Inyección electrónica"
 potencia_rpm: 8000
 torque_rpm: 6000
-actualizado: "2026-12-09"
+capacidad_tanque_l: 14
+abs: "En ambos discos"
+uso_diario: "La FZ25 tiene el asiento solo 5 mm por encima de la FZ 3.0 modelo 2027. Con el peso declarado en las mismas condiciones, hay 13 kg de diferencia. Si las consideras para diario, prueba el parqueo y compara el costo total de cada categoría de SOAT."
+actualizado: "2026-12-13"
 descripcion: "La FZ25 tiene un asiento a 795 mm y Yamaha declara su peso con aceite y tanque lleno. Al compararla con una moto pesada en seco, conserva la condición de medición. Sus 249 cc también cambian el presupuesto del SOAT frente a la FZ de 149 cc."
 pros: []
 contras: []

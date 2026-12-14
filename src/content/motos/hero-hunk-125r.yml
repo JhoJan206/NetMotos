@@ -11,11 +11,23 @@ potencia_rpm: 8250
 torque_nm: 10.4
 torque_rpm: 6500
 freno_delantero: "Disco de 276 mm (ABS) o 240 mm (IBS)"
-freno_trasero: "Tambor"
+freno_trasero: "Disco de 220 mm en catálogo; confirmar variante"
 capacidad_tanque_l: 10
 precio_cop: 7790000
 anio: 2027
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC de cuatro tiempos"
+arranque: "Eléctrico y de pedal"
+transmision: "Manual de 5 velocidades"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Monoamortiguador con ajuste en siete posiciones"
+altura_asiento_mm: 794
+peso_kg: 133
+base_peso: "sin carga, según catálogo colombiano"
+llanta_delantero: "90/90-17"
+llanta_trasero: "120/80-17"
+nota_version: "Hero Colombia muestra un disco trasero de 220 mm en su catálogo, pero el manual enlazado también describe una variante ABS con tambor trasero. Confirma qué frenos trae la unidad por año y variante."
+uso_diario: "Para una usada, verifica el freno trasero antes de cotizar el servicio y confirma si la oferta corresponde a ABS o IBS. Dos motos identificadas como Hunk 125R pueden necesitar repuestos diferentes."
+actualizado: "2026-12-13"
 descripcion: "El manual distingue dos variantes de la Hunk 125R. El disco delantero es de 276 mm en la ABS y de 240 mm en la IBS. Antes de comprar repuestos pide al taller que identifique la variante."
 pros: []
 contras: []

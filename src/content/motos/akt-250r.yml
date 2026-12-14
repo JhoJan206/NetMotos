@@ -18,7 +18,15 @@ transmision: "6 marchas"
 alimentacion: "Inyección electrónica"
 anio: 2027
 precio_cop: 11990000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, SOHC"
+capacidad_tanque_l: 12
+arranque: "Eléctrico"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Monoamortiguador"
+abs: "Monocanal delantero"
+llanta_delantero: "110/70-17"
+llanta_trasero: "140/60-17"
+actualizado: "2026-12-13"
 descripcion: "La 250 R combina refrigeración por aceite, inyección y seis marchas. Sus 148 kg están medidos en seco. Si la comparas con una 250 pesada con el tanque lleno, anota esa diferencia antes de sacar conclusiones."
 pros: []
 contras: []
@@ -27,3 +35,5 @@ fuentes:
     url: "https://www.aktmotos.com/wp-content/uploads/fichastecnicas/ficha-tecnica-250r.pdf#page=1"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT · manual de usuario 250 R"
+    url: "https://www.aktmotos.com/docs/manuales/manual-usuario-garantia-Ak-250R.pdf#page=57"

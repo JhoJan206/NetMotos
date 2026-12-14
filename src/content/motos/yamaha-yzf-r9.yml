@@ -8,7 +8,22 @@ imagen: "/images/motos/yamaha-yzf-r9.webp"
 cilindraje: 890
 peso_kg: 195
 precio_cop: 76000000
-actualizado: "2026-12-09"
+motor: "Tricilíndrico en línea CP3, refrigerado por líquido"
+transmision: "Manual de 6 velocidades"
+alimentacion: "Inyección electrónica"
+base_peso: "en orden de marcha"
+capacidad_tanque_l: 14
+altura_asiento_mm: 830
+distancia_suelo_mm: 140
+freno_delantero: "Dos discos de 320 mm con pinzas Brembo"
+freno_trasero: "Disco de 220 mm"
+suspension_delantera: "Horquilla invertida KYB de 43 mm"
+nota_version: "El manual publicado por Incolmotos confirma las medidas y el tanque. La documentación europea distingue variantes de potencia. Confirma la homologación de la unidad colombiana antes de comparar potencia o torque."
+uso_diario: "Si estás entre la R9 y la MT-09, prueba cuánto peso descansa sobre tus muñecas a baja velocidad y cuánto espacio necesitas para girar en el garaje. Una diferencia de 5 mm entre asientos aporta menos que la posición de los mandos."
+arranque: "Eléctrico"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "180/55 ZR17"
+actualizado: "2026-12-13"
 descripcion: "Incolmotos registra 195 kg para la R9 de 890 cc. El documento técnico europeo distingue versiones con diferentes límites de potencia. Antes de comparar una cifra con la MT-09, comprueba la configuración homologada de la R9 que te cotizan en Colombia."
 pros: []
 contras: []
@@ -17,3 +32,5 @@ fuentes:
     url: "https://www.incolmotos-yamaha.com.co/vehiculo/yzfr9/31694/"
   - nombre: "Yamaha Europa · variantes de potencia 2026"
     url: "https://cdn2.yamaha-motor.eu/prod/product-assets/2026/YZF900R9/Factsheets/2026-YZF900R9_en.pdf#page=4"
+  - nombre: "Incolmotos Yamaha · manual de la R9"
+    url: "https://blucru.incolmotos-yamaha.com.co/wp-content/uploads/2026/05/DU6-28199-R9.pdf"

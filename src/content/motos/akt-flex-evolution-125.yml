@@ -19,7 +19,14 @@ llanta_delantero: "2.50-17"
 llanta_trasero: "2.75-17"
 anio: 2027
 precio_cop: 6290000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, OHC"
+capacidad_tanque_l: 3.79
+arranque: "Eléctrico y de pedal"
+encendido: "CDI"
+distancia_suelo_mm: 130
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Dos amortiguadores"
+actualizado: "2026-12-13"
 descripcion: "En la Flex se elige una de cuatro marchas con el pie. Esta diferencia frente a un scooter CVT importa en un trayecto con muchas paradas. Sus dos ruedas son de 17 pulgadas."
 pros: []
 contras: []
@@ -28,3 +35,5 @@ fuentes:
     url: "https://aktmotos.com/wp-content/uploads/fichastecnicas/ficha-tecnica-flex-125.pdf#page=1"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT · manual Flex 125"
+    url: "https://aktmotos.com/sites/default/files/2022-10/Manual%20de%20usuario%20Flex%20Led.pdf#page=50"

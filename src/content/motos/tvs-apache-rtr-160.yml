@@ -13,7 +13,11 @@ alimentacion: "Carburador"
 freno_delantero: "Disco de 270 mm"
 freno_trasero: "Disco de 200 mm"
 capacidad_tanque_l: 12
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC refrigerado por aire y aceite"
+peso_kg: 145
+base_peso: "neto, según catálogo de Auteco"
+nota_version: "La ficha usa el catálogo de partes de la Apache RTR 160 4V carburada. Para una XC FI u otra edición, consulta la referencia antes de usar estas medidas."
+actualizado: "2026-12-13"
 descripcion: "Auteco identifica esta versión carburada en su catálogo de partes. Al comprar usada, verifica la alimentación y el diámetro del disco delantero antes de pedir piezas para una Apache 160. La denominación 4V por sí sola abarca varias versiones."
 pros: []
 contras: []

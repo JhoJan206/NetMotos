@@ -5,7 +5,7 @@ import { leerSeleccion, guardarSeleccion } from '../utils/seleccion'
 
 export type MotoComparable = Pick<CollectionEntry<'motos'>['data'],
   'id' | 'slug' | 'nombre_completo' | 'cilindraje' | 'potencia_hp' | 'torque_nm' |
-  'alimentacion' | 'transmision' | 'combustible' | 'capacidad_tanque_l' | 'consumo_km_l' |
+  'alimentacion' | 'transmision' | 'combustible' | 'capacidad_tanque_l' | 'consumo_km_l' | 'consumo_nota' |
   'peso_kg' | 'base_peso' | 'altura_asiento_mm' | 'asiento_alternativo_mm' | 'distancia_suelo_mm' |
   'suspension_delantera' | 'suspension_trasera' | 'freno_delantero' | 'freno_trasero' | 'precio_cop'>
 

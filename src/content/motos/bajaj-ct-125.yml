@@ -12,22 +12,23 @@ torque_nm: 10.5
 torque_rpm: 5500
 alimentacion: Carburador
 encendido: CDI DC
-arranque: Eléctrico y pedal
+arranque: "Eléctrico y de pedal"
 transmision: Manual de 5 velocidades
 combustible: Gasolina corriente sin plomo
 capacidad_tanque_l: 10.5
 peso_kg: 117
 altura_asiento_mm: 784
 distancia_suelo_mm: 170
-suspension_delantera: Telescópica hidráulica con 125 mm de recorrido
-suspension_trasera: Brazo oscilante SNS de cinco posiciones
+suspension_delantera: "Horquilla telescópica hidráulica, 125 mm de recorrido"
+suspension_trasera: "Brazo oscilante con suspensión SNS, 100 mm de recorrido"
 freno_delantero: Disco de 200 mm con CBS
 freno_trasero: Tambor de 110 mm
 llanta_delantero: 2.75-17
 llanta_trasero: 3.00-17
 precio_cop: 6899000
 imagen: /images/motos/bajaj-ct-125.webp
-actualizado: "2026-12-08"
+uso_diario: "El tanque de 10,5 L y su reserva describen capacidad. Para comparar el gasto con una NKD, introduce en la calculadora el consumo que midas con carga y tráfico parecidos."
+actualizado: "2026-12-13"
 descripcion: >-
   Esta ficha corresponde a la Boxer CT125 Sport CBS del manual colombiano. Sus ruedas de 17 pulgadas
   requieren referencias distintas a las de la NKD. El manual declara 10,5 litros de tanque y 2,3 litros

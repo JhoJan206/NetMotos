@@ -25,7 +25,9 @@ llanta_trasero: "140/60 R17"
 abs: "Doble canal"
 precio_cop: 23990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades"
+nota_version: "Las cifras de motor corresponden a la 300SR del catálogo 2027. Los PDF anteriores anuncian una potencia distinta. Para comparar una usada, revisa si corresponde a la 300SR o a la 300SR-S."
+actualizado: "2026-12-13"
 descripcion: "La 300SR es una alternativa carenada a la 250SR. Tiene 298 cc y asiento de 780 mm, 15 mm más alto que en la CFLITE. Ambas anuncian tanque de 12 litros. Para decidir entre ellas, compara el costo de las piezas del carenado además del precio de compra."
 pros:
   - "155 kg en vacío, menos que la 250SR de esta selección."
@@ -34,3 +36,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 300SR"
     url: "https://cfmotocolombia.com/motos-cfmotos/300-sr/"
+  - nombre: "CFMOTO Colombia · documentación técnica 300SR"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/FICHA-TECNICA-300SR.pdf#page=2"

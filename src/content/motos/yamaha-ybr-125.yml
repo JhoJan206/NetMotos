@@ -17,7 +17,13 @@ freno_delantero: "Disco"
 freno_trasero: "Tambor"
 abs: "Sin ABS en la versión 2024"
 precio_nota: "Ficha de archivo para consultar una unidad usada. El precio depende de su estado e historial."
-actualizado: "2026-12-08"
+alimentacion: "Carburador"
+transmision: "Manual de 5 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 13
+altura_asiento_mm: 780
+distancia_suelo_mm: 160
+nota_version: "Referencia de archivo YBRZ 125 modelo 2024. El manual de 120 kg y 124 cc respalda estas medidas. Comprueba el código del modelo antes de valorar una YBR de otro año."
+actualizado: "2026-12-13"
 descripcion: "Si un anuncio de segunda habla de una “YBR 125”, pide una foto de la referencia completa. Esta ficha corresponde a la YBRZ 125 modelo 2024 documentada por Incolmotos Yamaha. Anota kilometraje e historial antes de comparar precios con otra YBR de un año diferente."
 pros:
   - "El manual del propietario colombiano permite contrastar referencias y el plan de servicio."
@@ -28,3 +34,5 @@ fuentes:
     url: "https://www.incolmotos-yamaha.com.co/wp-content/uploads/2021/03/YBRZ_125_2024.pdf"
   - nombre: "Yamaha · manual del propietario (PDF)"
     url: "https://www.incolmotos-yamaha.com.co/wp-content/uploads/2021/03/YBRZ125.pdf"
+  - nombre: "Incolmotos Yamaha · manual YBRZ125 B7H2, especificaciones"
+    url: "https://www.incolmotos-yamaha.com.co/wp-content/uploads/2021/03/YBRZ125-B7H2.pdf#page=83"

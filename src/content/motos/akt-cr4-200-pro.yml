@@ -19,7 +19,12 @@ llanta_delantero: "80/90-17"
 llanta_trasero: "120/70-17"
 anio: 2027
 precio_cop: 8990000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, SOHC"
+capacidad_tanque_l: 15
+distancia_suelo_mm: 170
+abs: "En la rueda delantera"
+uso_diario: "La CR4 200 Pro y la TT200 ABS comparten cilindrada, pero la CR4 tiene menos altura libre al suelo según AKT. Si el acceso a tu garaje tiene cambios de pendiente, compara esa medida antes de decidir."
+actualizado: "2026-12-13"
 descripcion: "Las seis marchas y el disco delantero con ABS distinguen la 200 Pro de las CR4 de menor cilindrada. Sus 197 cc siguen dentro de la misma franja del SOAT que una moto de 125 cc."
 pros: []
 contras: []

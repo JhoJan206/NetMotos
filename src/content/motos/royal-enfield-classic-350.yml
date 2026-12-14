@@ -11,7 +11,25 @@ torque_nm: 27
 transmision: "5 marchas"
 potencia_rpm: 6100
 torque_rpm: 4000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos refrigerado por aire y aceite"
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 13
+peso_kg: 195
+base_peso: "en orden de marcha, con aceite y 90 % de combustible"
+altura_asiento_mm: 805
+distancia_suelo_mm: 170
+freno_delantero: "Disco de 300 mm"
+freno_trasero: "Disco de 270 mm"
+abs: "Doble canal"
+suspension_delantera: "Horquilla telescópica de 41 mm, 130 mm de recorrido"
+suspension_trasera: "Dos amortiguadores con ajuste de precarga"
+llanta_delantero: "100/90-19, con cámara en rin de radios"
+llanta_trasero: "120/80-18, con cámara en rin de radios"
+nota_version: "Las medidas corresponden a las versiones de 349 cc identificadas en la ficha de Royal Enfield en español. Algunas Classic 350 de otros años o acabados usan equipo diferente."
+uso_diario: "El asiento queda 40 mm por encima del de la Meteor 350 en las fichas consultadas. Si recorres vías donde conseguir un repuesto puede tomar tiempo, confirma también si el rin de la unidad requiere cámara y cotiza las dos medidas por separado."
+consumo_km_l: 35.71
+consumo_nota: "Royal Enfield publica 2,8 L/100 km en la ficha en español de la versión documentada. La cifra corresponde a esa configuración."
+actualizado: "2026-12-13"
 descripcion: "El dato que separa dos generaciones de Classic 350 es la cilindrada: esta ficha corresponde a 349 cc. Si estás mirando una usada de 346 cc, verifica su manual antes de comprar filtros o piezas del motor."
 pros: []
 contras: []

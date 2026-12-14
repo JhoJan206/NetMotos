@@ -13,7 +13,7 @@ torque_nm: 75
 torque_rpm: 8000
 alimentacion: "Inyección electrónica BOSCH"
 transmision: "6 velocidades"
-combustible: "Gasolina Extra"
+combustible: "Gasolina extra, según ficha del importador"
 capacidad_tanque_l: 19
 peso_kg: 231
 base_peso: "en vacío"
@@ -27,7 +27,8 @@ llanta_trasero: "150/70 R17"
 abs: "Doble canal - En curva"
 precio_cop: 54990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+uso_diario: "Los 19 L de tanque sirven para planear dónde repostar si ya mediste el consumo con tu equipaje. Para comparar precios con la 800MT-X, confirma qué maletas, soportes y ajustes de suspensión incluye la versión ES."
+actualizado: "2026-12-13"
 descripcion: "La sigla ES distingue la suspensión ajustable electrónicamente. Al comparar con la 800MT-X, anota cómo viajas normalmente, solo, con parrillero o con equipaje. Pide una demostración de los ajustes y verifica en el manual qué funciones cambian al elegir cada configuración."
 pros:
   - "Permite ajustar electrónicamente la suspensión."

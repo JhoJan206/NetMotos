@@ -13,7 +13,7 @@ torque_nm: 39.3
 torque_rpm: 7750
 alimentacion: "Inyección electrónica"
 transmision: "6 velocidades"
-combustible: "Gasolina Extra"
+combustible: "Gasolina extra, según ficha del importador"
 capacidad_tanque_l: 14
 peso_kg: 173
 base_peso: "en vacío"
@@ -27,7 +27,8 @@ llanta_trasero: "150/60 R17"
 abs: "Doble canal"
 precio_cop: 29990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+uso_diario: "El peso en vacío publicado supera al de la 450SR en 4 kg. Prueba el ángulo de giro para parqueo y pide el precio de contado con y sin bono antes de decidir."
+actualizado: "2026-12-13"
 descripcion: "La 450NK declara los mismos 46,9 HP que la 450SR, con asiento a 795 mm y tanque de 14 litros en ambas. La elección pasa por el manillar, el carenado y el precio. Pide sentarte en las dos con una mochila para comprobar qué posición te deja relajar las muñecas."
 pros:
   - "Bicilíndrico con ABS de doble canal y control de tracción."

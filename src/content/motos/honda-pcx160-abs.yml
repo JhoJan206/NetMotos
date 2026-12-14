@@ -20,7 +20,11 @@ llanta_delantero: 110/70-14
 llanta_trasero: 130/70-13
 suspension_delantera: Horquilla telescópica de 31 mm, recorrido de 89 mm
 suspension_trasera: Doble amortiguador, recorrido de 95 mm
-actualizado: "2026-12-08"
+abs: "En la rueda delantera"
+uso_diario: "El compartimento de 30 litros es útil para comparar con otras scooters, pero conviene probarlo con tu casco y los objetos que llevas a diario. Si el presupuesto del primer año es decisivo, pide también el costo del servicio de la correa y los rodillos por separado."
+imagen: "/images/motos/honda-pcx160-roadsync-referencia.jpg"
+imagen_credito: {"autor":"Chanokchon","origen":"https://commons.wikimedia.org/wiki/File:2025_Honda_PCX_160_Roadsync_Type.jpg","licencia":"CC BY-SA 4.0","alcance":"PCX160 RoadSync 2025 de otro mercado. El equipamiento puede variar."}
+actualizado: "2026-12-13"
 descripcion: >-
   La PCX160 ABS combina una rueda delantera de 14 pulgadas con una trasera de 13. En la NMAX Connected
   ambas son de 13 pulgadas. El baúl de 30 litros es otro dato que se puede comprobar en vitrina.

@@ -6,7 +6,7 @@ nombre_completo: "AKT CHR 125"
 tipo: "Naked"
 imagen: "/images/motos/akt-chr-125.webp"
 cilindraje: 124.9
-potencia_hp: 10.3
+potencia_hp: 10.34
 potencia_rpm: 8000
 torque_nm: 9.3
 torque_rpm: 7000
@@ -16,7 +16,18 @@ llanta_delantero: "2.75-18"
 llanta_trasero: "110/90-16"
 anio: 2027
 precio_cop: 5990000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico OHV de cuatro tiempos"
+alimentacion: "Carburador"
+encendido: "CDI"
+arranque: "Eléctrico y a pedal"
+transmision: "Manual de 5 velocidades"
+capacidad_tanque_l: 9.5
+peso_kg: 122
+base_peso: "en seco"
+suspension_delantera: "Telescópica hidráulica"
+suspension_trasera: "Dos amortiguadores con ajuste"
+uso_diario: "Si la vas a usar para turnos largos o diligencias, revisa cómo te queda el pedal de arranque y cotiza la llanta trasera de 16 pulgadas. Es una medida diferente de la CR4 125, aun cuando ambas se venden como motos de calle de cilindrada similar."
+actualizado: "2026-12-13"
 descripcion: "La CHR usa una rueda delantera de 18 pulgadas y una trasera de 16. Cotiza las dos por medida: el juego de llantas de otra 125 de calle puede no servirle."
 pros: []
 contras: []
@@ -25,3 +36,5 @@ fuentes:
     url: "https://aktmotos.com/motos-akt/calle/chr-125"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT Motos · manual de la CHR 125 CBS, ficha técnica"
+    url: "https://aktmotos.com/sites/default/files/2025-10/Manual%20Usuario%20CHR%20125.pdf#page=49"

@@ -19,15 +19,16 @@ peso_kg: 140
 base_peso: "con aceite y tanque lleno"
 altura_asiento_mm: 815
 distancia_suelo_mm: 170
-suspension_delantera: "Telescópica"
-suspension_trasera: "Basculante por bieletas"
+suspension_delantera: "Horquilla telescópica, según catálogo colombiano"
+suspension_trasera: "Basculante con bieletas"
 freno_delantero: "Disco con ABS"
 freno_trasero: "Disco con ABS"
 llanta_delantero: "100/80 R17"
 llanta_trasero: "140/70 R17"
 precio_cop: 16100000
 imagen: "/images/motos/yamaha-r15.webp"
-actualizado: "2026-12-08"
+uso_diario: "Además de comparar posición de conducción, comprueba cuánto cuesta recuperar una manigueta, un espejo y un panel lateral de esta versión si compras una usada con daños de parqueo."
+actualizado: "2026-12-13"
 descripcion: "Con 155 cc, la R15 entra en la misma franja de SOAT que la RS200. Su asiento está a 815 mm, 50 mm por encima de la CFLITE 250SR. Si alternas entre estas dos por precio, conviene probar qué apoyo te ofrece cada asiento al sacar la moto del garaje."
 pros:
   - "Los 140 kg incluyen aceite y tanque lleno. La cifra tiene una condición de medición explícita para comparar."

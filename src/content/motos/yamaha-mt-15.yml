@@ -10,7 +10,27 @@ peso_kg: 134
 anio: 2027
 precio_cop: 15500000
 abs: "Monocanal"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico SOHC refrigerado por líquido"
+potencia_hp: 19
+potencia_rpm: 10000
+torque_nm: 14.7
+torque_rpm: 8500
+alimentacion: "Inyección electrónica"
+encendido: "TCI"
+arranque: "Eléctrico"
+transmision: "Manual de 6 velocidades"
+capacidad_tanque_l: 10
+altura_asiento_mm: 810
+distancia_suelo_mm: 170
+freno_delantero: "Disco con ABS"
+freno_trasero: "Disco"
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Basculante con bieletas"
+llanta_delantero: "100/80-17"
+llanta_trasero: "140/70 R17"
+uso_diario: "La MT-15 tiene tres litros menos de tanque que la FZ 3.0. Para saber si eso te obliga a tanquear más seguido, registra el rendimiento en tu ruta habitual. El tamaño del tanque por sí solo no permite estimar el gasto mensual."
+base_peso: "con aceite y tanque lleno"
+actualizado: "2026-12-13"
 descripcion: "La MT-15 colombiana modelo 2027 equipa ABS monocanal. Si la comparas con la R15 V4, ambas anuncian 155 cc. Pregunta por las piezas específicas que costaría reemplazar tras una caída en parado, especialmente tapas, maniguetas y espejos."
 pros: []
 contras: []

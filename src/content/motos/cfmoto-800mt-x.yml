@@ -25,7 +25,9 @@ llanta_trasero: "150/70 R18"
 abs: "Doble canal – En curva"
 precio_cop: 51990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades"
+nota_version: "El catálogo web informa 220 kg en vacío. Existen PDF de la 800MT-X con diferentes bases de peso y cifras de tanque. La capacidad queda pendiente de confirmar para la configuración de esta ficha."
+actualizado: "2026-12-13"
 descripcion: "El catálogo indica dos alturas de referencia entre 830 y 870 mm. Al solicitar la unidad, confirma qué configuración te entregan. Entre las 800MT, la X destaca por 240 mm de distancia libre al suelo y rueda delantera de 21 pulgadas, dos datos útiles si alternas asfalto y vías sin pavimentar."
 pros:
   - "Horquilla de 230 mm de recorrido y rueda delantera de 21 pulgadas."
@@ -34,3 +36,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 800MT-X"
     url: "https://cfmotocolombia.com/motos-cfmotos/800-mt-x/"
+  - nombre: "CFMOTO Colombia · documentación técnica 800MT-X"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/FICHA-TECNICA-800MT-X.pdf#page=2"

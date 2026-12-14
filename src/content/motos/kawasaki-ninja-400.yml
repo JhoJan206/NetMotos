@@ -12,10 +12,20 @@ torque_nm: 38
 torque_rpm: 8000
 peso_kg: 168
 base_peso: "en seco"
-freno_delantero: "Disco de 310 mm"
-freno_trasero: "Disco de 220 mm"
+freno_delantero: "Disco de 310 mm con pinza de dos pistones"
+freno_trasero: "Disco de 220 mm con pinza de dos pistones"
 capacidad_tanque_l: 14
-actualizado: "2026-12-09"
+motor: "Bicilíndrico en paralelo DOHC refrigerado por líquido"
+transmision: "Manual de 6 velocidades"
+alimentacion: "Inyección electrónica"
+arranque: "Eléctrico"
+distancia_suelo_mm: 140
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Uni-Trak regulable en precarga"
+llanta_delantero: "110/70-17"
+llanta_trasero: "150/60-17"
+nota_version: "Referencia de archivo documentada por Auteco. El catálogo de partes muestra las medidas de disco. Comprueba la presencia de ABS en la unidad usada por año y versión."
+actualizado: "2026-12-13"
 descripcion: "La fuente es el catálogo de partes que Auteco publicó para la Ninja 400. Sus medidas son útiles para identificar la generación al comprar usada. La documentación histórica no establece disponibilidad de unidades nuevas."
 pros: []
 contras: []

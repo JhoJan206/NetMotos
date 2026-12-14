@@ -10,12 +10,22 @@ torque_nm: 38
 torque_rpm: 8000
 freno_delantero: "Disco de 310 mm con ABS"
 freno_trasero: "Disco de 220 mm con ABS"
-transmision: "6 marchas"
+transmision: "Manual de 6 velocidades, transmisión final por cadena"
 alimentacion: "Inyección electrónica"
 llanta_delantero: "110/70-17"
 llanta_trasero: "150/60-17"
 anio: 2023
-actualizado: "2026-12-09"
+motor: "Bicilíndrico DOHC refrigerado por líquido"
+capacidad_tanque_l: 14
+altura_asiento_mm: 785
+distancia_suelo_mm: 145
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Basculante Uni-Trak"
+nota_version: "Referencia de archivo del modelo 2023 con ABS según Kawasaki para Latinoamérica. Confirma el año y el equipo de una unidad usada en Colombia."
+uso_diario: "Si buscas una Z400 usada, comprueba el año y la versión en la documentación de la moto. Para comparar el costo con otra naked de ese segmento, pide el precio del juego de llantas y revisa si ya necesita el cambio."
+peso_kg: 165
+base_peso: "en orden de marcha, con más de 90 % de combustible"
+actualizado: "2026-12-13"
 descripcion: "Esta ficha describe la Z400 ABS 2023 del catálogo latinoamericano de Kawasaki. La Z500 tiene otra cilindrada. Si un anuncio mezcla ambos nombres, verifica el modelo antes de usarlo como referencia de compra."
 pros: []
 contras: []

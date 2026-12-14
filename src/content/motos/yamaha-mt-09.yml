@@ -12,7 +12,23 @@ peso_kg: 193
 precio_cop: 63000000
 potencia_rpm: 10000
 torque_rpm: 7000
-actualizado: "2026-12-09"
+motor: "Tricilíndrico en línea DOHC refrigerado por líquido"
+base_peso: "con aceite y tanque lleno"
+transmision: "Manual de 6 velocidades, transmisión final por cadena"
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 14
+altura_asiento_mm: 825
+distancia_suelo_mm: 140
+arranque: "Eléctrico"
+encendido: "TCI"
+freno_delantero: "Dos discos con ABS"
+freno_trasero: "Disco con ABS"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "180/55 ZR17"
+anio: 2026
+nota_version: "Corresponde a la MT-09 2026 de caja manual estándar. Las versiones SP y Y-AMT se cotizan por separado."
+uso_diario: "Con el tanque lleno, esta MT-09 pesa 10 kg más que la MT-07 manual del mismo año. Si vas a llevar pasajero o equipaje, verifica la carga admitida y suma los accesorios al presupuesto. Los 193 kg indican cuánto pesa la moto, no cuánto puede cargar."
+actualizado: "2026-12-13"
 descripcion: "La ficha colombiana declara 193 kg para la MT-09. El manual publica por separado un límite de carga que reúne conductor, pasajero, accesorios y equipaje. Esa distinción importa al sumar maletas para un viaje."
 pros: []
 contras: []

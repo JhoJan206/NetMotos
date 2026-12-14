@@ -18,7 +18,11 @@ capacidad_tanque_l: 10
 altura_asiento_mm: 780
 precio_cop: 6999000
 anio: 2027
-actualizado: "2026-12-09"
+transmision: "Manual de 5 velocidades"
+arranque: "Eléctrico y de pedal"
+suspension_trasera: "Monoamortiguador Nitrox, 110 mm de recorrido"
+uso_diario: "Si priorizas maniobrar con la moto apagada, prueba el asiento de 780 mm y compara con una Boxer CT125 Sport. El número de pulgadas de la rueda y la medida completa de llanta importan al cotizar repuestos."
+actualizado: "2026-12-13"
 descripcion: "Grupo UMA declara 10 litros de tanque y 3,4 litros de reserva. La reserva forma parte de la capacidad total. Sumarlas como si fueran dos depósitos inflaría la autonomía estimada."
 pros: []
 contras: []

@@ -21,13 +21,13 @@ const schema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   name: 'Fichas Técnicas de Motos en Colombia',
-  description: 'Catálogo completo de fichas técnicas de motos disponibles en Colombia. Filtra por marca, cilindraje, tipo y precio.',
+  description: 'Guía de fichas técnicas de motos para Colombia. Filtra por marca, cilindraje, tipo y precio de referencia.',
 }
 ---
 
 <BaseLayout
   title="Fichas Técnicas de Motos en Colombia"
-  description="Catálogo completo de fichas técnicas de motos en Colombia. Compara especificaciones, precios y rendimiento de todas las marcas."
+  description="Compara especificaciones y precios de referencia de motos en Colombia. Consulta el año modelo y la documentación de cada ficha."
   canonical="/fichas-tecnicas"
   schema={schema}
   breadcrumbs={[
@@ -46,7 +46,7 @@ const schema = {
         <h1>Fichas Técnicas</h1>
       </div>
       <p class="listing-intro">
-        Busca por modelo o combina marca, uso y presupuesto. Los precios en pesos corresponden a la versión y fecha indicadas en cada ficha.
+        Busca por modelo o combina marca, uso y presupuesto. El catálogo incluye referencias de años anteriores. Confirma existencias y el precio de la versión al cotizar.
       </p>
 
       <nav aria-label="Catálogos por marca" class="brand-links">{marcas.map(m => <a href={`/marcas/${slugify(m)}`}>{m}</a>)}</nav>

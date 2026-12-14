@@ -20,7 +20,14 @@ llanta_delantero: "100/90-14"
 llanta_trasero: "120/80-14"
 anio: 2027
 precio_cop: 12990000
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos, SOHC"
+capacidad_tanque_l: 12
+arranque: "Eléctrico"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Dos amortiguadores"
+abs: "Doble canal"
+nota_version: "El manual del Jet Evo 150 y la ficha comercial difieren en potencia máxima y régimen. La tabla conserva los datos de la ficha comercial y usa el manual para el tanque y las medidas de llanta."
+actualizado: "2026-12-13"
 descripcion: "La Jet Evo y la Dynamic RX comparten 149,6 cc, pero la Jet usa ruedas de 14 pulgadas y especifica ABS de doble canal. Además declara 24 kg más en seco. Es una diferencia que conviene probar al estacionar."
 pros: []
 contras: []
@@ -29,3 +36,5 @@ fuentes:
     url: "https://www.aktmotos.com/wp-content/uploads/fichastecnicas/ficha-tecnica-jet-evo.pdf#page=1"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT · manual Jet Evo 150"
+    url: "https://aktmotos.com/wp-content/uploads/2026/09/manual-usuario-jet-evo-dic-2025.pdf#page=54"

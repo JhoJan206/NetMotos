@@ -25,7 +25,10 @@ llanta_trasero: "160/60 R17"
 abs: "Doble canal"
 precio_cop: 44990000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades, embrague antirrebote"
+combustible: "Gasolina extra, según ficha del importador"
+nota_version: "Estos datos corresponden a la referencia local de 20 L. Los documentos de otras 700MT también indican tanques de 18 L. Comprueba el año y el depósito antes de estimar autonomía."
+actualizado: "2026-12-13"
 descripcion: "El asiento de la 700MT queda a 800 mm, por debajo de los 820 de la 450MT. Sin embargo, la hoja local declara 240 kg en vacío. Para quien guarda la moto en un espacio estrecho, esa combinación hace que la maniobra de estacionamiento sea una comprobación más reveladora que la altura por sí sola."
 pros:
   - "Depósito de 20 litros y asiento más bajo que el de la 450MT."
@@ -34,3 +37,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · 700MT"
     url: "https://cfmotocolombia.com/motos-cfmotos/700mt/"
+  - nombre: "CFMOTO Colombia · ficha técnica 700MT de 20 L"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/02/FICHA-TECNICA-700MT.pdf#page=2"

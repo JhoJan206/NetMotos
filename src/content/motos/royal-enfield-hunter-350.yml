@@ -15,7 +15,15 @@ altura_asiento_mm: 800
 capacidad_tanque_l: 13
 freno_delantero: "Disco de 300 mm con ABS"
 freno_trasero: "Disco de 270 mm con ABS"
-actualizado: "2026-12-09"
+motor: "Monocilíndrico refrigerado por aire y aceite"
+alimentacion: "Inyección electrónica"
+transmision: "Manual de 5 velocidades, transmisión final por cadena"
+abs: "En ambas ruedas en la ficha colombiana consultada"
+distancia_suelo_mm: 150
+nota_version: "El asiento de 800 mm y la distancia al suelo de 150 mm corresponden a la ficha colombiana enlazada. Royal Enfield publica otras medidas para versiones de otros mercados y años."
+consumo_km_l: 38.02
+consumo_nota: "Royal Enfield publica 2,63 L/100 km en la ficha europea de la HNTR 350. Referencia regional, sin medición colombiana."
+actualizado: "2026-12-13"
 descripcion: "Con el asiento a 800 mm y 181 kg en orden de marcha, la HNTR ofrece dos medidas para probar en el concesionario. Enderézala con tu calzado de diario y comprueba cuánto tienes que inclinarte para alcanzar el manillar."
 pros: []
 contras: []
@@ -24,3 +32,7 @@ fuentes:
     url: "https://www.royalenfield.com/content/dam/royal-enfield/colombia/motorcycles/hntr-350/royal-enfield-hntr-350-technical-specifications_colombia.pdf"
   - nombre: "Royal Enfield Colombia · precio desde"
     url: "https://www.royalenfield.com/co/es/motorcycles/hntr-350/campaign/"
+  - nombre: "Royal Enfield · ficha técnica colombiana HNTR 350"
+    url: "https://www.royalenfield.com/content/dam/royal-enfield/united-kingdom/motorcycles/technical-specifications/royal-enfield-hntr-350-technical-specifications-colombia.pdf#page=5"
+  - nombre: "Royal Enfield · HNTR 350 europea, consumo declarado"
+    url: "https://www.royalenfield.com/content/dam/royal-enfield/hunter-350/eu-specifications/hunter-spanish.pdf#page=2"

@@ -24,7 +24,9 @@ llanta_trasero: "140/60 R17"
 abs: "Doble canal"
 precio_cop: 15490000
 precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el valor de lista cuando se anuncia un bono por separado. Confirma su vigencia y los gastos incluidos en la cotización."
-actualizado: "2026-12-08"
+transmision: "Manual de 6 velocidades, embrague antirrebote"
+combustible: "Gasolina extra, según ficha del importador"
+actualizado: "2026-12-13"
 descripcion: "La 250NK pesa 158 kg en vacío y usa la misma medida delantera de rueda que la 250SR. Para quien está comparando ambas por presupuesto, la NK permite dedicar la diferencia de precio a casco y mantenimiento sin perder potencia declarada. Comprueba el alcance al suelo con el calzado que usas cada día."
 pros:
   - "Conserva la potencia de la 250SR y reduce el peso en 7 kg."
@@ -33,3 +35,5 @@ contras:
 fuentes:
   - nombre: "CFMOTO Colombia · CFLITE 250NK"
     url: "https://cfmotocolombia.com/motos-cfmotos/250nk-cflite/"
+  - nombre: "CFMOTO Colombia · ficha técnica CFLITE 250NK"
+    url: "https://cfmotocolombia.com/wp-content/uploads/2026/06/Ficha-tecnica-250NK-LITE-1.pdf#page=2"

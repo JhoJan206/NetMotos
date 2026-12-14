@@ -13,7 +13,17 @@ anio: 2026
 precio_cop: 31900000
 potencia_rpm: 10750
 torque_rpm: 9000
-actualizado: "2026-12-09"
+motor: "Bicilíndrico en línea refrigerado por líquido"
+base_peso: "con aceite y tanque lleno"
+transmision: "Manual de 6 velocidades"
+alimentacion: "Inyección electrónica"
+capacidad_tanque_l: 14
+altura_asiento_mm: 780
+distancia_suelo_mm: 160
+freno_delantero: "Disco hidráulico"
+freno_trasero: "Disco hidráulico"
+uso_diario: "El asiento de 780 mm queda 30 mm por debajo del de la MT-15. La MT-03 pesa más, así que vale la pena hacer ambas comprobaciones en vitrina: cuánta planta del pie apoyas y cómo te resulta moverla hacia atrás con el motor apagado."
+actualizado: "2026-12-13"
 descripcion: "La MT-03 tiene 321 cc y Yamaha declara 168 kg para la oferta 2026. Si vienes de la MT-15, el presupuesto cambia también por el salto de categoría del SOAT. Calcula el costo anual con los kilómetros que haces hoy."
 pros: []
 contras: []
@@ -22,3 +32,5 @@ fuentes:
     url: "https://www.incolmotos-yamaha.com.co/vehiculo/mt03a/2349/"
   - nombre: "Yamaha Sports Colombia · especificaciones"
     url: "https://www.yamahasports.com.co/mt-03/"
+  - nombre: "Servimotos Yamaha · especificaciones MT-03"
+    url: "https://servimotosyamaha.com/motocicletas/mt03/"

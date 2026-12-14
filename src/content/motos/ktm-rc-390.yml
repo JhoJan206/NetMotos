@@ -9,12 +9,18 @@ cilindraje: 373
 torque_nm: 37
 peso_kg: 158
 base_peso: "sin combustible"
-freno_delantero: "Disco de 320 mm"
+freno_delantero: "Disco de 320 mm con pinza radial de cuatro pistones"
 freno_trasero: "Disco de 230 mm"
 capacidad_tanque_l: 13.7
 altura_asiento_mm: 824
 anio: 2024
-actualizado: "2026-12-09"
+motor: "Monocilíndrico de cuatro tiempos refrigerado por líquido"
+transmision: "Manual de 6 velocidades"
+distancia_suelo_mm: 158
+suspension_delantera: "Horquilla WP APEX, 120 mm de recorrido"
+suspension_trasera: "Monoamortiguador WP APEX, 150 mm de recorrido"
+nota_version: "Referencia de archivo de la RC 390 2024 según KTM Colombia. El peso publicado excluye combustible y no se compara directamente con una ficha que pese la moto con tanque lleno."
+actualizado: "2026-12-13"
 descripcion: "La RC 390 de esta ficha es la versión 2024. KTM distingue su asiento de 824 mm de la distancia libre al suelo de 158 mm. La primera medida sirve para evaluar el apoyo de los pies al estacionar."
 pros: []
 contras: []

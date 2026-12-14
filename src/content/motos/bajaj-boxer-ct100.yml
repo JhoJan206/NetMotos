@@ -18,10 +18,17 @@ transmision: "4 marchas"
 alimentacion: "Carburador"
 precio_cop: 6199000
 anio: 2027
-actualizado: "2026-12-09"
+arranque: "Eléctrico y de pedal"
+suspension_delantera: "Horquilla telescópica hidráulica, 125 mm de recorrido"
+suspension_trasera: "Brazo oscilante con suspensión SNS de cinco posiciones"
+nota_version: "Esta ficha corresponde a la CT100 ES con arranque eléctrico. El nombre comercial conserva «100», pero Grupo UMA indica 102 cc para esta versión."
+consumo_nota: "Grupo UMA reporta hasta 370 km por galón para la CT100 ES en un ensayo patrocinado a 40 km/h constantes. Se conserva el dato del ensayo de 2023 separado de la comparación de consumos y no se toma como promedio de la versión 2027."
+actualizado: "2026-12-13"
 descripcion: "Pese al nombre CT100, la ficha colombiana de la versión ES indica 102 cc. Para presupuestar el SOAT de 2026 corresponde la franja de 100 a 200 cc. Comprueba el cilindraje en la licencia si cotizas una usada de otra versión."
 pros: []
 contras: []
 fuentes:
   - nombre: "Grupo UMA Colombia · documentación técnica"
     url: "https://grupouma.com/colombia/motos/boxer/boxer-ct100-ES/"
+  - nombre: "Grupo UMA · ficha CT100 ES con condiciones del ensayo"
+    url: "https://grupouma.com/docs/fichastecnicas/2023/Septiembre/ficha-tecnica-boxer-ct-100-es.pdf#page=1"

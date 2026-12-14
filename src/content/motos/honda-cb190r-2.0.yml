@@ -11,11 +11,20 @@ potencia_rpm: 8500
 torque_nm: 15.5
 torque_rpm: 6000
 peso_kg: 141
-freno_delantero: "Disco con ABS"
-freno_trasero: "Disco con ABS"
+freno_delantero: "Disco de 276 mm con ABS"
+freno_trasero: "Disco de 220 mm con ABS"
 precio_cop: 12790000
 anio: 2027
-actualizado: "2026-12-09"
+motor: "Monocilíndrico OHC de cuatro tiempos refrigerado por aire"
+transmision: "Manual de 5 velocidades"
+arranque: "Eléctrico"
+abs: "En ambas ruedas"
+suspension_delantera: "Horquilla invertida"
+suspension_trasera: "Monoamortiguador"
+llanta_delantero: "110/70 R17"
+llanta_trasero: "140/70 R17"
+uso_diario: "Si la comparas con la Yamaha MT-15, ambas usan la misma medida nominal de llanta trasera. Honda identifica ABS en ambos discos de la CB190R 2.0 y Yamaha anuncia ABS monocanal en la MT-15 colombiana. Comprueba la versión exacta al pedir una cotización."
+actualizado: "2026-12-13"
 descripcion: "La CB190R 2.0 modelo 2027 tiene 184,4 cc y ABS en las dos ruedas. Sigue en la misma franja de SOAT que una 125. Para comparar costos entre ambas, separa seguro, llantas y consumo medido."
 pros: []
 contras: []

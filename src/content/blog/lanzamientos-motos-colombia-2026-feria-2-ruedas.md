@@ -1,60 +1,32 @@
 ---
-title: "Lanzamientos de Motos 2026 en Colombia: PCX160 ABS, DR160X, VOGE y Más"
+title: "Feria 2 Ruedas 2026: novedades y qué se puede cotizar en Colombia"
 slug: lanzamientos-motos-colombia-2026-feria-2-ruedas
 category: "Lanzamientos"
 date: "2026-06-15"
-excerpt: "La Feria 2 Ruedas y la Expo2Ruedas 2026 dejaron varios lanzamientos importantes: Honda PCX160 ABS, Suzuki DR160X, AKT VOGE DSX525, TVS iQube eléctrico y más. Repasamos los precios y novedades."
+actualizado: "2026-12-13"
+excerpt: "Repasamos el anuncio de QJ Motor en Medellín y consultamos los catálogos locales de Honda, VOGE y TVS para identificar versiones y condiciones de compra."
 cover_image: "/images/blog/lanzamientos-2026.webp"
 author: "Jhojan Jacome"
 ---
-La Feria 2 Ruedas y la Expo2Ruedas 2026 fueron el escenario perfecto para que varias marcas renovaran su portafolio de cara al segundo semestre. Estos son los lanzamientos más destacados que ya están disponibles o próximos a llegar.
 
-## Honda PCX160 ABS: El Scooter Premium se Renueva
+La Feria 2 Ruedas de Medellín se celebró del 21 al 24 de mayo de 2026 en Plaza Mayor. El organizador destacó el anuncio colombiano de la QJ Motor ATR 200. Para actualizar este recorrido por el mercado, también consultamos los catálogos locales de Honda, VOGE y TVS. La disponibilidad de cada referencia se confirma con el distribuidor.
 
-Honda relanzó su scooter más emblemático con una versión muy superior en equipamiento. El **PCX160 ABS** llega con:
+| Referencia | Qué documenta la fuente | Qué conviene confirmar |
+| --- | --- | --- |
+| QJ Motor ATR 200 | La organización registró el anuncio en la feria. | Inventario, servicio y entrega en tu ciudad. |
+| Honda PCX160 ABS | Honda publica una versión 2027 con tablero TFT y disco en ambas ruedas. Identifica el ABS en el freno delantero. | Precio final y versión que entrega el concesionario. |
+| VOGE DS 525 X | Figura en el catálogo colombiano de AKT VOGE. | Año modelo, accesorios incluidos y condiciones del precio. |
+| TVS iQube | Auteco publica la ficha de la scooter eléctrica. | Versión de batería, autonomía declarada y condiciones de garantía. |
 
-- Freno de disco en ambas ruedas con ABS
-- Control de tracción desconectable
-- Tablero TFT con conectividad
-- Motor de 160 cc con mayor rendimiento
+## Del catálogo a la cotización
 
-El precio de lanzamiento es de **$14.800.000 COP**, muy por encima del PCX que conocías. Esto lo posiciona como un scooter premium, dejando un espacio en el segmento económico que otras marcas están aprovechando.
+Si vas a comparar dos motos, pide el precio de contado con matrícula, SOAT y accesorios desglosados. Para una eléctrica, consulta dónde cargarla y qué servicio local atiende la batería. Estas preguntas ayudan a convertir una novedad de catálogo en una comparación de costos que puedas usar.
 
-Si buscas una alternativa con buena relación precio-equipamiento, la **Yamaha NMAX 155** sigue siendo la opción recomendada, con ABS en ambas ruedas y un precio más competitivo.
+Puedes leer la [cobertura de la llegada de QJ Motor](/blog/qjmotor-llega-colombia-50-modelos) o revisar la [ficha de la Honda PCX160 ABS](/fichas-tecnicas/honda-pcx160-abs).
 
-## Suzuki DR160X: Doble Propósito con ABS
+**Corrección editorial.** Actualizamos la descripción del ABS de la PCX160 y retiramos precios y especificaciones sin respaldo suficiente. La tabla indica qué verificamos en los catálogos y qué registró el organizador.
 
-Suzuki presentó la **DR160X**, una moto de doble propósito que combina lo mejor del segmento urbano y aventurero:
-
-- Iluminación full LED
-- Freno de disco trasero con ABS
-- Pantalla digital completa
-- Motor 160 cc confiable
-
-Es una opción ideal para quienes buscan una moto versátil que rinda tanto en ciudad como en carretera destapada, sin renunciar a la seguridad que ofrece el ABS de serie.
-
-## TVS Apache RTX: Nueva Incorporación a la Familia
-
-TVS amplió su exitosa familia Apache con el modelo **RTX**, que trae líneas renovadas y colores más llamativos. Aunque la marca no ha revelado todos los detalles técnicos, se espera que mantenga el espíritu deportivo que caracteriza a la línea Apache con un precio competitivo.
-
-## AKT VOGE: Doble Cilindrada para el Segmento Medio
-
-AKT sigue fortaleciendo su alianza con VOGE y trajo dos modelos que prometen movilizar el segmento adventure de media y alta cilindrada:
-
-- **VOGE DSX525**: bicilíndrica de segmento medio, muy esperada por los aventureros colombianos. Precio: **$31.990.000 COP**.
-- **VOGE 900DSX**: la hermana mayor llega con **95 HP y 95 Nm** de par motor, ideal para viajes largos y terrenos exigentes. Precio: **$51.990.000 COP**.
-
-Ambas representan una alternativa interesante frente a las europeas y japonesas del segmento, con un precio más accesible.
-
-## Movilidad Eléctrica: TVS iQube y Suzuki e-Address
-
-La movilidad eléctrica también tuvo espacio en los lanzamientos:
-
-- **TVS iQube**: scooter eléctrico con 100 km de autonomía y carga en toma doméstica normal. Precio: **$15.499.000 COP**. Ideal para la ciudad y con un costo de operación muy reducido.
-- **Suzuki e-Address**: Suzuki también presentó su apuesta eléctrica, aunque todavía sin detalles técnicos completos ni precio definido.
-
-## ¿Qué Significa Esto para Ti?
-
-Si estás buscando moto nueva en 2026, este es un buen momento: la competencia entre marcas está trayendo más tecnología y mejores precios. Los scooters premium como la PCX160 ABS subieron de categoría, pero también hay opciones equilibradas como la NMAX 155 o la nueva DR160X para quienes buscan relación precio-equipamiento.
-
-> ¿Quieres comparar estos modelos lado a lado? Usa nuestro [comparador interactivo](/comparador) con fichas técnicas completas y precios actualizados.
+- [Feria 2 Ruedas · cobertura oficial](https://www.feria2ruedas.com/prensa/blog/)
+- [Honda Colombia · PCX160 ABS](https://motos.honda.com.co/live-store/PCX-160-2026)
+- [AKT VOGE · catálogo colombiano](https://aktmotos.com/motos-akt/akt-voge/)
+- [Auteco · TVS iQube](https://www.auteco.com.co/moto-electrica-tvs-iqube/p)

@@ -18,7 +18,10 @@ transmision: "5 marchas"
 alimentacion: "Inyección electrónica"
 precio_cop: 8999000
 anio: 2027
-actualizado: "2026-12-09"
+suspension_delantera: "Horquilla telescópica hidráulica de 31 mm"
+suspension_trasera: "Monoamortiguador"
+uso_diario: "Con un tanque de 14 L, la P150 permite comparar capacidad con otras urbanas. Para estimar paradas de combustible, combina esa cifra con un rendimiento medido en tu recorrido."
+actualizado: "2026-12-13"
 descripcion: "La P150 utiliza dos discos, pero Grupo UMA especifica ABS de un solo canal en la rueda delantera. Si comparas su equipamiento con el de la N160 Pro, cuenta los canales de ABS además del número de discos."
 pros: []
 contras: []

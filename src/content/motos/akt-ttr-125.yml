@@ -19,7 +19,9 @@ llanta_delantero: "90/90-19"
 llanta_trasero: "110/90-17"
 anio: 2027
 precio_cop: 7790000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, OHV"
+capacidad_tanque_l: 10.98
+actualizado: "2026-12-13"
 descripcion: "La TTR 125 lleva rueda delantera de 19 pulgadas y trasera de 17. Declara 255 mm libres bajo el motor. Esa medida sirve para comparar el despeje, mientras que la comodidad al apoyar los pies depende de la altura y la anchura del asiento. La ficha técnica enlazada corresponde al acabado verde militar; el precio de referencia es el de la versión estándar."
 pros: []
 contras: []
@@ -28,3 +30,5 @@ fuentes:
     url: "https://aktmotos.com/wp-content/uploads/2026/04/akt-motos-ficha-tecnica-ttr-125-verde-militar.pdf#page=1"
   - nombre: "AKT Motos · catálogo colombiano y precios"
     url: "https://aktmotos.com/motos-akt/"
+  - nombre: "AKT · TTR 125 del catálogo colombiano"
+    url: "https://aktmotos.com/motos-akt/enduro/ttr-125/"

@@ -19,7 +19,14 @@ llanta_delantero: "120/70-12"
 llanta_trasero: "130/70-12"
 anio: 2027
 precio_cop: 8490000
-actualizado: "2026-12-09"
+motor: "Cuatro tiempos, OHC"
+capacidad_tanque_l: 6.13
+arranque: "Eléctrico y de pedal"
+encendido: "CDI"
+suspension_delantera: "Horquilla telescópica hidráulica"
+suspension_trasera: "Dos amortiguadores ajustables"
+uso_diario: "Pide el precio del mantenimiento de la CVT y verifica cuánto cuesta reemplazar correa y rodillos. En una Dynamic usada, identifica primero si es la versión Pro CBS o la RX FI."
+actualizado: "2026-12-13"
 descripcion: "La Dynamic Pro combina caja CVT y arranque de pedal además del eléctrico. Lleva ruedas de 12 pulgadas, con diferente medida adelante y atrás. Pide la cotización del juego indicando las dos."
 pros: []
 contras: []

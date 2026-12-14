@@ -5,6 +5,7 @@ const fields: [keyof MotoComparable, string, string?][] = [
   ['precio_cop','Precio de referencia'], ['cilindraje','Cilindraje','cc'], ['potencia_hp','Potencia','HP'],
   ['torque_nm','Torque','Nm'], ['alimentacion','Alimentación'], ['transmision','Transmisión'],
   ['combustible','Combustible'], ['capacidad_tanque_l','Tanque','L'], ['consumo_km_l','Rendimiento de referencia','km/L'],
+  ['consumo_nota','Origen del rendimiento'],
   ['peso_kg','Peso','kg'], ['altura_asiento_mm','Asiento','mm'], ['distancia_suelo_mm','Distancia al suelo','mm'],
   ['suspension_delantera','Suspensión delantera'], ['suspension_trasera','Suspensión trasera'],
   ['freno_delantero','Freno delantero'], ['freno_trasero','Freno trasero'],
