@@ -8,7 +8,7 @@
 | 2 | Identidad y credibilidad editorial | Completada |
 | 3 | Ampliación de guías y noticias | Aplazada por decisión del propietario |
 | 4 | SEO técnico, navegación e indexabilidad | Implementada y auditada localmente |
-| 5 | Ampliación del catálogo | En curso: 92 fichas nuevas; cobertura y fotografías pendientes |
+| 5 | Ampliación del catálogo | En curso: 92 fichas nuevas; 162 de 181 fichas con imagen, cobertura y 19 fotos pendientes |
 | 6 | Auditoría integral del portal | Pendiente |
 
 La fase 4 incorpora nueve páginas de navegación, metadatos y datos estructurados actualizados, archivos temáticos, navegación por marca y tipo, enlaces por afinidad, tablas de contenido y auditoría reproducible mediante `npm run build` y `npm run audit:seo`. La comprobación de indexación en Google requiere la versión publicada y los informes de Search Console; el resultado de la auditoría local no equivale a que las páginas estén indexadas.
@@ -32,7 +32,7 @@ Se agregaron 92 referencias a las 89 existentes. Esta ampliación es preliminar:
 | SYM | 9 | https://symcolombia.co/vehiculos/ ; pendiente NH Trazer 300 por falta de cilindrada exacta; VFE 185 en preventa. |
 | Victory | 9 | https://www.auteco.com.co/victory ; se conservan las dos fichas existentes y queda pendiente comprobar toda la gama y las variantes. |
 
-Fotografías: el propietario confirmó que no posee autorización para reutilizar las imágenes oficiales. No se copiaron fotos de los distribuidores, ni se usaron imágenes de generaciones distintas. Las 92 fichas nuevas no contienen fotografía todavía; usan el diseño existente sin foto. Solo incorporar archivos con derechos compatibles con uso comercial y adaptación, transparencia real, identificación de la referencia y atribución cuando corresponda. No marcar la fase como cerrada hasta completar la cobertura, verificar las imágenes y enriquecer las fichas que aún tienen escasos datos.
+Fotografías (19 de diciembre de 2026): el propietario declaró tener derechos completos para reutilizar las imágenes originalmente transparentes. Se incorporaron 92 archivos originales de catálogos colombianos, sin edición del fondo, y se conservaron las fotos anteriores. Hay 162 de 181 fichas con imagen; quedan 19 sin una foto transparente y fiel al modelo confirmada. Las fuentes de los archivos incorporados y las fichas pendientes constan en `imagenes-fase5.md`. No marcar esta fase como cerrada hasta completar la cobertura y verificar las fichas con datos escasos.
 
 El plan de octubre que sigue se conserva como historial de decisiones y no representa el estado actual del catálogo ni la numeración del plan editorial vigente.
 
