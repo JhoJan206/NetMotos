@@ -1,0 +1,36 @@
+id: "zontes-200u1"
+slug: "zontes-200u1"
+marca: "Zontes"
+modelo: "200U1"
+nombre_completo: "Zontes 200U1"
+tipo: "Naked"
+cilindraje: 198
+anio: 2027
+potencia_hp: 21.6
+potencia_rpm: 9000
+torque_nm: 19
+torque_rpm: 7000
+capacidad_tanque_l: 12.5
+peso_kg: 140
+base_peso: "en seco"
+altura_asiento_mm: 770
+precio_cop: 13999000
+motor: "Monocilíndrico de cuatro válvulas refrigerado por líquido"
+transmision: "Mecánica de seis marchas"
+alimentacion: "Sistema Bosch"
+suspension_delantera: "Horquilla telescópica invertida"
+suspension_trasera: "Monoamortiguador"
+freno_delantero: "Disco de 320 mm"
+freno_trasero: "Disco de 230 mm"
+llanta_delantero: "110/70-17"
+llanta_trasero: "130/70-17"
+combustible: "Gasolina extra"
+arranque: "Eléctrico"
+actualizado: "2026-12-19"
+descripcion: "La 200U1 se comercializa con motor de 198 cc y caja de seis velocidades. Tiene una altura de asiento de 770 mm."
+nota_version: "La documentación local especifica gasolina extra."
+pros: ["Depósito declarado de 12.5 litros."]
+contras: ["La documentación local especifica gasolina extra."]
+fuentes:
+  - nombre: "Zontes — ficha colombiana 200U1"
+    url: "https://www.auteco.com.co/moto-zontes-200u1/p"

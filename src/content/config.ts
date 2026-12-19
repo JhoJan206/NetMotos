@@ -7,6 +7,7 @@ const blog = defineCollection({
     category: z.enum(['Lanzamientos', 'Guías', 'Normativa', 'Noticias', 'Deportes', 'Seguridad Vial']),
     date: z.string(),
     actualizado: z.string().optional(),
+    nota_revision: z.string().optional(),
     excerpt: z.string(),
     cover_image: z.string().optional(),
     author: z.string().default('Jhojan Jacome'),

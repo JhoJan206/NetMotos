@@ -1,0 +1,20 @@
+id: "sym-adxtg-400"
+slug: "sym-adxtg-400"
+marca: "SYM"
+modelo: "ADXTG 400"
+nombre_completo: "SYM ADXTG 400"
+tipo: "Scooter"
+cilindraje: 399
+precio_cop: 36999000
+motor: "Motor de válvulas variables Hyper VVS"
+abs: "Bosch desconectable"
+suspension_delantera: "Horquilla invertida"
+suspension_trasera: "Basculante con bieletas"
+actualizado: "2026-12-19"
+descripcion: "Utiliza un motor de 399 cc y un conjunto de suspensión diferente al de los scooters de menor cilindrada."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana ADXTG 400"
+    url: "https://symcolombia.co/producto/adx-400/"

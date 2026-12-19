@@ -1,0 +1,21 @@
+id: "ducati-multistrada-v4-s"
+slug: "ducati-multistrada-v4-s"
+marca: "Ducati"
+modelo: "Multistrada V4 S"
+nombre_completo: "Ducati Multistrada V4 S"
+tipo: "Doble Propósito"
+cilindraje: 1158
+potencia_hp: 167.6
+potencia_rpm: 10750
+torque_nm: 124
+torque_rpm: 9000
+peso_kg: 232
+base_peso: "En orden de marcha sin combustible"
+actualizado: "2026-12-19"
+descripcion: "Multistrada con motor V4 Granturismo de 1158 cm³, en configuración S."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor y par identificados"]
+contras: ["Consumo local sin confirmar"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Multistrada V4 S"
+    url: "https://www.ducaticolombia.co/multistradav4-v4s/"

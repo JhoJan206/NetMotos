@@ -1,0 +1,22 @@
+id: "ducati-multistrada-v4-rally"
+slug: "ducati-multistrada-v4-rally"
+marca: "Ducati"
+modelo: "Multistrada V4 Rally"
+nombre_completo: "Ducati Multistrada V4 Rally"
+tipo: "Doble Propósito"
+cilindraje: 1158
+potencia_hp: 167.6
+potencia_rpm: 10750
+torque_nm: 121
+torque_rpm: 8750
+capacidad_tanque_l: 30
+peso_kg: 238
+base_peso: "Peso seco según ficha local"
+actualizado: "2026-12-19"
+descripcion: "La versión Rally incorpora un depósito de 30 litros y utiliza el motor V4 de 1158 cm³."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Depósito de 30 litros"]
+contras: ["Peso seco declarado de 238 kg"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Multistrada V4 Rally"
+    url: "https://www.ducaticolombia.co/multistrada-v4-rally/"

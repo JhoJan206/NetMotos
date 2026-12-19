@@ -1,0 +1,21 @@
+id: "sym-adxtg-300"
+slug: "sym-adxtg-300"
+marca: "SYM"
+modelo: "ADXTG 300"
+nombre_completo: "SYM ADXTG 300"
+tipo: "Scooter"
+cilindraje: 278.3
+precio_cop: 26599000
+potencia_hp: 25.4
+capacidad_tanque_l: 16
+transmision: "Automática CVT"
+abs: "Bosch"
+suspension_trasera: "Regulable"
+actualizado: "2026-12-19"
+descripcion: "El motor de 278,3 cc cumple Euro 5+ según la ficha local; el depósito tiene capacidad de 16 litros."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana ADXTG 300"
+    url: "https://symcolombia.co/producto/adxtg-300/"

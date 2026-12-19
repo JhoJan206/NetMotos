@@ -1,0 +1,23 @@
+id: "sym-drgbt-150"
+slug: "sym-drgbt-150"
+marca: "SYM"
+modelo: "DRGBT 150"
+nombre_completo: "SYM DRGBT 150"
+tipo: "Scooter"
+cilindraje: 149.6
+precio_cop: 13999000
+potencia_hp: 14.75
+peso_kg: 129
+capacidad_tanque_l: 7.3
+alimentacion: "Inyección electrónica"
+motor: "Refrigeración líquida"
+abs: "Doble canal"
+transmision: "Automática"
+actualizado: "2026-12-19"
+descripcion: "El conjunto combina ABS de dos canales, control de tracción y un depósito de 7,3 litros."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana DRGBT 150"
+    url: "https://symcolombia.co/producto/drgbt-150/"

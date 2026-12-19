@@ -1,0 +1,29 @@
+id: "voge-rally-300"
+slug: "voge-rally-300"
+marca: "Voge"
+modelo: "Rally 300"
+nombre_completo: "Voge Rally 300"
+tipo: "Doble Propósito"
+cilindraje: 292
+anio: 2027
+potencia_hp: 28.1
+potencia_rpm: 9000
+torque_nm: 25
+torque_rpm: 6500
+capacidad_tanque_l: 11
+precio_cop: 17990000
+encendido: "CDI"
+llanta_delantero: "3.00-21 51P"
+llanta_trasero: "5.10-18 69P"
+freno_delantero: "Disco de 265 mm, ABS"
+freno_trasero: "Disco de 220 mm, ABS desconectable"
+suspension_delantera: "Invertida de 41 mm, recorrido de 206 mm"
+suspension_trasera: "Monoamortiguador con bieletas"
+actualizado: "2026-12-19"
+descripcion: "La Rally 300 se distingue de la DS 300 por las ruedas de 21 y 18 pulgadas, suspensión de mayor recorrido y un tanque más pequeño."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Recorrido de suspensión delantera de 206 mm."]
+contras: ["El depósito tiene 5 litros menos que el de la DS 300."]
+fuentes:
+  - nombre: "Voge — ficha colombiana Rally 300"
+    url: "https://aktmotos.com/motos-akt/aventura/rally-300/"

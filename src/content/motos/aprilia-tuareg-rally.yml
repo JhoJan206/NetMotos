@@ -1,0 +1,22 @@
+id: "aprilia-tuareg-rally"
+slug: "aprilia-tuareg-rally"
+marca: "Aprilia"
+modelo: "Tuareg Rally"
+nombre_completo: "Aprilia Tuareg Rally"
+tipo: "Doble Propósito"
+cilindraje: 659
+motor: "Bicilíndrico paralelo refrigerado por líquido"
+potencia_hp: 79.1
+potencia_rpm: 9250
+torque_nm: 70
+torque_rpm: 6500
+transmision: "6 velocidades"
+suspension_delantera: "Kayaba regulable de 43 mm, recorrido 240 mm"
+actualizado: "2026-12-19"
+descripcion: "Modelo de la gama Tuareg con motor común de 659 cm³. Calibración de suspensión diferenciada para la versión Rally."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor identificado en documentación colombiana"]
+contras: ["Inventario y consumo no confirmados"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana Tuareg Rally"
+    url: "https://aprilia-colombia.com/wp-content/uploads/2025/05/Tuareg-Tuareg-660-actualizado-a-mayo-2025.pdf"

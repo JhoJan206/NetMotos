@@ -1,0 +1,17 @@
+id: "triumph-speed-triple-1200-rs"
+slug: "triumph-speed-triple-1200-rs"
+marca: "Triumph"
+modelo: "Speed Triple 1200 RS"
+nombre_completo: "Triumph Speed Triple 1200 RS"
+tipo: "Naked"
+cilindraje: 1160
+peso_kg: 198
+base_peso: "En orden de marcha"
+actualizado: "2026-12-19"
+descripcion: "Modelo naked con motor de 1160 cm³ y peso declarado por el distribuidor colombiano."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Speed Triple 1200 RS"
+    url: "https://triumphcolombia.com/motos/roadsters/speed-triple-1200-rs/"

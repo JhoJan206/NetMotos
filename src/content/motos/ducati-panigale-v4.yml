@@ -1,0 +1,15 @@
+id: "ducati-panigale-v4"
+slug: "ducati-panigale-v4"
+marca: "Ducati"
+modelo: "Panigale V4"
+nombre_completo: "Ducati Panigale V4"
+tipo: "Deportiva"
+cilindraje: 1103
+actualizado: "2026-12-19"
+descripcion: "Deportiva carenada con motor V4 de 1103 cm³. No se trasladan cifras de otras generaciones o versiones al existir diferencias en el catálogo local."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Variante identificada en el catálogo colombiano"]
+contras: ["Datos técnicos locales pendientes de conciliación"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Panigale V4"
+    url: "https://www.ducaticolombia.co/panigale-v4/"

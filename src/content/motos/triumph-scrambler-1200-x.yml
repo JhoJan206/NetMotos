@@ -1,0 +1,22 @@
+id: "triumph-scrambler-1200-x"
+slug: "triumph-scrambler-1200-x"
+marca: "Triumph"
+modelo: "Scrambler 1200 X"
+nombre_completo: "Triumph Scrambler 1200 X"
+tipo: "Clásica"
+cilindraje: 1200
+motor: "Bicilíndrico paralelo, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+potencia_hp: 88.8
+potencia_rpm: 7000
+torque_nm: 110
+torque_rpm: 4250
+transmision: "6 velocidades"
+actualizado: "2026-12-19"
+descripcion: "Modelo de la familia Scrambler 1200 con escape lateral elevado, identificado por la X en la ficha local."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Scrambler 1200 X"
+    url: "https://triumphcolombia.com/wp-content/uploads/2024/06/triumph-ficha-tecnica-scrambler-1200x-new.pdf"

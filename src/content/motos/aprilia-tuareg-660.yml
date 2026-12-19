@@ -1,0 +1,22 @@
+id: "aprilia-tuareg-660"
+slug: "aprilia-tuareg-660"
+marca: "Aprilia"
+modelo: "Tuareg 660"
+nombre_completo: "Aprilia Tuareg 660"
+tipo: "Doble Propósito"
+cilindraje: 659
+motor: "Bicilíndrico paralelo refrigerado por líquido"
+potencia_hp: 79.1
+potencia_rpm: 9250
+torque_nm: 70
+torque_rpm: 6500
+transmision: "6 velocidades"
+suspension_delantera: "Kayaba regulable de 43 mm, recorrido 240 mm"
+actualizado: "2026-12-19"
+descripcion: "Modelo de la gama Tuareg con motor común de 659 cm³. Horquilla Kayaba invertida de 43 mm."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor identificado en documentación colombiana"]
+contras: ["Inventario y consumo no confirmados"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana Tuareg 660"
+    url: "https://aprilia-colombia.com/aprilia-tuareg/"

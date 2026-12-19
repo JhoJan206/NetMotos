@@ -1,0 +1,17 @@
+id: "triumph-speed-twin-900"
+slug: "triumph-speed-twin-900"
+marca: "Triumph"
+modelo: "Speed Twin 900"
+nombre_completo: "Triumph Speed Twin 900"
+tipo: "Clásica"
+cilindraje: 900
+motor: "Bicilíndrico paralelo, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+actualizado: "2026-12-19"
+descripcion: "Clásica de la familia Speed Twin con bicilíndrico de 900 cm³. Se prioriza la versión nueva del catálogo local."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Speed Twin 900"
+    url: "https://triumphcolombia.com/motos/hidden/nueva-speed-twin-900/"

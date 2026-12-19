@@ -1,0 +1,22 @@
+id: "ducati-desmo450-mx"
+slug: "ducati-desmo450-mx"
+marca: "Ducati"
+modelo: "Desmo450 MX"
+nombre_completo: "Ducati Desmo450 MX"
+tipo: "Motocross"
+cilindraje: 449
+potencia_hp: 62.6
+potencia_rpm: 9400
+torque_nm: 53.5
+torque_rpm: 7500
+peso_kg: 104.8
+base_peso: "Peso seco"
+altura_asiento_mm: 970
+actualizado: "2026-12-19"
+descripcion: "Motocicleta específicamente catalogada para motocross; ficha informativa, no consta homologación para vía pública."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Modelo y cifras identificados"]
+contras: ["Asiento de 970 mm","No es una referencia de uso vial ordinario"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Desmo450 MX"
+    url: "https://www.ducaticolombia.co/desmo450-mx/"

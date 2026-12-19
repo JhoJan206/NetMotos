@@ -1,0 +1,22 @@
+id: "kymco-agility-fusion-trakku"
+slug: "kymco-agility-fusion-trakku"
+marca: "Kymco"
+modelo: "Agility Fusion Trakku"
+nombre_completo: "Kymco Agility Fusion Trakku"
+tipo: "Scooter"
+cilindraje: 124.6
+anio: 2027
+potencia_hp: 9.3
+potencia_rpm: 7000
+torque_nm: 9.1
+torque_rpm: 6500
+precio_cop: 9899000
+transmision: "Automática"
+actualizado: "2026-12-19"
+descripcion: "La Agility Fusion Trakku aparece en el portafolio local de Kymco comercializado por Auteco, con 124,6 cc y transmisión automática."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "Kymco — ficha colombiana Agility Fusion Trakku"
+    url: "https://www.auteco.com.co/moto-kymco-agility-fusion-trakku/p"

@@ -19,16 +19,17 @@ export interface Props {
   }
   attrs?: Record<string, string | number>
   compare?: boolean
+  heading?: 'h2' | 'h3'
 }
 
-const { moto, attrs = {}, compare = false } = Astro.props
+const { moto, attrs = {}, compare = false, heading: Heading = 'h3' } = Astro.props
 
 ---
 
 <article class="moto-card" {...attrs}>
   <a href={`/fichas-tecnicas/${moto.slug}`} class="moto-card-image" aria-label={moto.nombre_completo}>
     {moto.imagen ? (
-      <img src={moto.imagen} alt={moto.nombre_completo} class="moto-card-img" loading="lazy" />
+      <img src={moto.imagen} alt={moto.nombre_completo} class="moto-card-img" loading="lazy" decoding="async" />
     ) : (
       <div class="model-plate"><span>{moto.modelo}</span><strong>{moto.altura_asiento_mm ? moto.altura_asiento_mm + ' mm' : moto.cilindraje + ' cc'}</strong><small>{moto.altura_asiento_mm ? 'Altura del asiento' : 'Cilindrada'}</small></div>
     )}
@@ -38,9 +39,9 @@ const { moto, attrs = {}, compare = false } = Astro.props
       <span class="moto-marca">{moto.marca}</span>
       <span class="moto-tipo">{moto.tipo}</span>
     </div>
-    <h3 class="moto-card-title">
+    <Heading class="moto-card-title">
       <a href={`/fichas-tecnicas/${moto.slug}`}>{moto.nombre_completo}</a>
-    </h3>
+    </Heading>
     <div class="moto-card-specs">
       <span>{moto.cilindraje}cc</span>
       {moto.potencia_hp && <span>{moto.potencia_hp} HP</span>}

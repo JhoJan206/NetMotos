@@ -1,0 +1,20 @@
+id: "husqvarna-norden-901-expedition"
+slug: "husqvarna-norden-901-expedition"
+marca: "Husqvarna"
+modelo: "Norden 901 Expedition"
+nombre_completo: "Husqvarna Norden 901 Expedition"
+tipo: "Doble Propósito"
+cilindraje: 889
+anio: 2026
+peso_kg: 214.5
+base_peso: "Sin combustible"
+potencia_hp: 103.3
+torque_nm: 100
+actualizado: "2026-12-19"
+descripcion: "Variante Expedition de la Norden con equipamiento diferenciado. Los datos corresponden al catálogo localizado para Colombia."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Peso con base de medición indicada"]
+contras: ["Inventario físico nacional no confirmado"]
+fuentes:
+  - nombre: "Husqvarna — ficha colombiana Norden 901 Expedition"
+    url: "https://www.husqvarna-motorcycles.com/es-co/models/travel/norden-901-expedition2026.html"

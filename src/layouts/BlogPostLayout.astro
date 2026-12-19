@@ -2,8 +2,9 @@
 import BaseLayout from './BaseLayout.astro'
 import AdSlot from '../components/AdSlot.astro'
 import { getCollection } from 'astro:content'
-import { findRelatedMotos } from '../utils/related'
+import { findRelatedMotos, findRelatedArticles } from '../utils/related'
 import { formatDate } from '../utils/formatDate'
+import { topicPath, topicLabels } from '../utils/taxonomy'
 
 export interface Props {
   post: {
@@ -13,13 +14,16 @@ export interface Props {
     category: string
     date: string
     actualizado?: string
+    nota_revision?: string
     author?: string
     cover_image?: string
     body?: string
   }
+  headings?: { depth:number; slug:string; text:string }[]
 }
 
-const { post } = Astro.props
+const { post, headings = [] } = Astro.props
+const sections = headings.filter(heading=>heading.depth===2)
 const isoDate = post.date ? new Date(post.date).toISOString().split('T')[0] : ''
 const postUrl = `https://netmotos.lat/blog/${post.slug}`
 const image = post.cover_image || '/images/logo-netmotos.png'
@@ -27,18 +31,10 @@ const imageUrl = image.startsWith('http') ? image : `https://netmotos.lat${image
 
 const motos = (await getCollection('motos')).map(moto => moto.data)
 const relatedMotos = findRelatedMotos(post, motos, 4)
-function generateKeywords(title: string, category: string) {
-  const words = new Set<string>()
-  const t = title.toLowerCase()
-  ;['moto', 'colombia', 'precio', 'consumo'].forEach(w => words.add(w))
-  if (category) words.add(category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''))
-  const marcaMatch = t.match(/(akt|suzuki|tvs|bajaj|yamaha|honda|hero)/)
-  if (marcaMatch) words.add(marcaMatch[0])
-  t.split(' ').filter(w => w.length > 5).slice(0, 3).forEach(w => words.add(w))
-  return [...words]
-}
-
-const tags = generateKeywords(post.title, post.category)
+const allPosts = (await getCollection('blog')).map(p=>({...p.data,slug:p.slug,body:p.body}))
+const relatedPosts = findRelatedArticles(post,allPosts,3)
+const archivePath = topicPath(post.category)
+const hasArchive = post.category === 'Guías' || Boolean(topicLabels[post.category])
 const CATEGORY_COLORS: Record<string, string> = {
   Lanzamientos: '#E63946',
   'Guías': '#F4A261',
@@ -52,25 +48,28 @@ const color = CATEGORY_COLORS[post.category] || '#1D3557'
 const fechaPublicacion = formatDate(post.date)
 const fechaActualizacion = post.actualizado && post.actualizado !== post.date ? formatDate(post.actualizado) : ''
 const isoModificado = post.actualizado || post.date
+const authorName = post.author || 'Redacción NetMotos'
+const authorPath = authorName === 'Redacción NetMotos' ? '/sobre-nosotros#redaccion' : '/sobre-nosotros#quien-escribe'
+const correctionPath = '/contacto?corregir=' + encodeURIComponent(`/blog/${post.slug}`)
 
 const schema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
+  '@type': ['Noticias','Lanzamientos'].includes(post.category) ? 'NewsArticle' : 'BlogPosting',
   headline: post.title,
   description: post.excerpt,
-  image: [imageUrl],
+  image: post.cover_image ? [imageUrl] : undefined,
   datePublished: isoDate,
   dateModified: isoModificado,
   inLanguage: 'es-CO',
-  author: { '@type': post.author === 'Redacción NetMotos' ? 'Organization' : 'Person', name: post.author || 'NetMotos', url: 'https://netmotos.lat/sobre-nosotros#quien-escribe' },
+  author: { '@type': authorName === 'Redacción NetMotos' ? 'Organization' : 'Person', name: authorName, url: 'https://netmotos.lat' + authorPath },
   publisher: {
     '@type': 'Organization',
+    '@id': 'https://netmotos.lat/#organization',
     name: 'NetMotos',
     url: 'https://netmotos.lat',
     logo: { '@type': 'ImageObject', url: 'https://netmotos.lat/images/logo-netmotos.png' },
   },
   articleSection: post.category,
-  keywords: tags.join(', '),
   mainEntityOfPage: { '@type': 'WebPage', '@id': postUrl },
   url: postUrl,
 }
@@ -86,53 +85,58 @@ const schema = {
   breadcrumbs={[
     { name: 'Inicio', path: '/' },
     { name: 'Noticias', path: '/blog' },
+    ...(hasArchive ? [{name:post.category,path:archivePath}] : []),
     { name: post.title, path: `/blog/${post.slug}` },
   ]}
   articleMeta={{
     publishedTime: isoDate,
     modifiedTime: isoModificado,
     section: post.category,
-    tags,
-    keywords: tags.join(', '),
   }}
 >
   <div class="page-wrapper">
     <div class="container blog-post">
-      <nav class="breadcrumbs">
+      <nav class="breadcrumbs" aria-label="Ruta de navegación">
         <a href="/">Inicio</a>
         <span>/</span>
         <a href="/blog">Noticias</a>
+        {hasArchive && <><span>/</span><a href={archivePath}>{post.category}</a></>}
         <span>/</span>
-        <span>{post.title}</span>
+        <span aria-current="page">{post.title}</span>
       </nav>
 
       <div class="blog-post-layout">
         <article class="blog-post-main">
           <div class="blog-post-header" style={`border-top-color: ${color}`}>
             <div class="blog-post-meta">
-              <span class={`tag tag-${post.category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')}`}>
+              <a href={archivePath} class={`tag tag-${post.category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')}`}>
                 {post.category}
-              </span>
-              <span>{fechaPublicacion}</span>
-              {fechaActualizacion && <span>· Actualizado el {fechaActualizacion}</span>}
+              </a>
+              <time datetime={post.date}>{fechaPublicacion}</time>
+              {fechaActualizacion && <span>· Actualizado el <time datetime={isoModificado}>{fechaActualizacion}</time></span>}
             </div>
             <h1>{post.title}</h1>
-            {post.author && (
-              <p class="blog-post-author">
-                Por <a href="/sobre-nosotros#quien-escribe">{post.author}</a>
-              </p>
-            )}
+            <p class="blog-post-author">Por <a href={authorPath}>{authorName}</a></p>
           </div>
 
           {post.cover_image && (
             <div class="blog-post-cover">
-              <img src={post.cover_image} alt={post.title} loading="lazy" />
+              <img src={post.cover_image} alt={post.title} fetchpriority="high" />
             </div>
           )}
+
+          {sections.length >= 3 && <nav class="article-toc" aria-label="Contenido del artículo"><h2>En este artículo</h2><ol>{sections.map(section=><li><a href={'#'+section.slug}>{section.text}</a></li>)}</ol></nav>}
 
           <div class="blog-post-content markdown-content">
             <slot />
           </div>
+
+          <section class="editorial-note" aria-label="Información editorial">
+            <h2>Sobre esta publicación</h2>
+            {post.nota_revision && <p><strong>Nota de revisión ({fechaActualizacion || fechaPublicacion}):</strong> {post.nota_revision}</p>}
+            <p>Consulta cómo documentamos nuestros artículos y cómo se corrigen los datos que cambian o requieren aclaración.</p>
+            <div class="editorial-links"><a href="/politica-editorial">Criterios editoriales</a><a href={correctionPath}>Reportar un error en este artículo</a></div>
+          </section>
 
           <div class="blog-post-ad">
             <AdSlot id="blog-post-inline" />
@@ -152,6 +156,8 @@ const schema = {
             </section>
           )}
 
+          {relatedPosts.length > 0 && <section class="blog-related"><h2>Más artículos relacionados</h2><ul class="blog-related-list">{relatedPosts.map(item=><li><a href={'/blog/'+item.slug}>{item.title}</a><span class="blog-related-meta">{item.category}</span></li>)}</ul></section>}
+
           <div class="blog-post-nav">
             <a href="/blog" class="btn btn-outline">← Volver al blog</a>
           </div>
@@ -169,3 +175,15 @@ const schema = {
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  .article-toc { background:var(--color-bg); border:1px solid var(--color-border); border-radius:var(--radius-sm); padding:1rem 1.25rem; margin:0 0 1.5rem; }
+  .article-toc h2 { font-size:1.15rem; margin-bottom:.5rem; }
+  .article-toc ol { padding-inline-start:1.4rem; }
+  .article-toc a { color:var(--color-secondary); text-decoration:underline; text-underline-offset:3px; }
+  .editorial-note { margin: 2rem 0; padding: 1.25rem; border: 1px solid var(--color-border); border-left: 3px solid var(--color-secondary); border-radius: var(--radius-sm); background: var(--color-surface); }
+  .editorial-note h2 { font-size: 1.15rem; margin-bottom: .65rem; }
+  .editorial-note p { margin-bottom: .75rem; font-size: .95rem; }
+  .editorial-links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+  .editorial-links a { color: var(--color-secondary); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; font-size: .9rem; }
+</style>

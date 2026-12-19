@@ -1,0 +1,30 @@
+id: "victory-mrx-arizona"
+slug: "victory-mrx-arizona"
+marca: "Victory"
+modelo: "MRX Arizona"
+nombre_completo: "Victory MRX Arizona"
+tipo: "Doble Propósito"
+cilindraje: 199.5
+motor: "Monocilíndrico de cuatro tiempos, refrigeración por aire"
+alimentacion: "Carburador"
+encendido: "CDI"
+combustible: "Gasolina corriente"
+potencia_hp: 17.4
+potencia_rpm: 8000
+torque_nm: 17
+torque_rpm: 6000
+capacidad_tanque_l: 16
+transmision: "6 velocidades"
+abs: "ABS"
+freno_delantero: "Disco 280 mm"
+freno_trasero: "Disco 210 mm"
+llanta_delantero: "90/90-19"
+llanta_trasero: "110/90-17"
+actualizado: "2026-12-19"
+descripcion: "Variante Arizona de la MRX con depósito de 16 litros, seis marchas y frenos de disco. Se usa la cilindrada de la tabla técnica."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Depósito de 16 litros","ABS"]
+contras: ["Peso no indicado"]
+fuentes:
+  - nombre: "Victory — ficha colombiana MRX Arizona"
+    url: "https://www.auteco.com.co/moto-victory-mrx-arizona-trakku/p"

@@ -1,0 +1,27 @@
+id: "voge-ds800x-rally"
+slug: "voge-ds800x-rally"
+marca: "Voge"
+modelo: "DS800X Rally"
+nombre_completo: "Voge DS800X Rally"
+tipo: "Doble Propósito"
+cilindraje: 798
+anio: 2027
+potencia_hp: 93.8
+potencia_rpm: 9000
+torque_nm: 81
+torque_rpm: 6500
+motor: "Bicilíndrico"
+combustible: "Gasolina"
+llanta_delantero: "90/90-21"
+llanta_trasero: "150/70R18"
+freno_delantero: "Disco hidráulico"
+freno_trasero: "Disco hidráulico"
+abs: "Doble canal"
+actualizado: "2026-12-19"
+descripcion: "La DS800X Rally combina un motor de dos cilindros y ruedas de 21 y 18 pulgadas. No es una denominación alternativa de la DS900X: sus cilindradas y cifras de par son diferentes."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Ruedas de 21 y 18 pulgadas."]
+contras: ["Capacidad del tanque no indicada en la tabla web consultada."]
+fuentes:
+  - nombre: "Voge — ficha colombiana DS800X Rally"
+    url: "https://aktmotos.com/motos-akt/aventura/ds800x-rally/"

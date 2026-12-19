@@ -1,0 +1,30 @@
+id: "voge-ds-300"
+slug: "voge-ds-300"
+marca: "Voge"
+modelo: "DS 300"
+nombre_completo: "Voge DS 300"
+tipo: "Doble Propósito"
+cilindraje: 292
+anio: 2027
+potencia_hp: 25.5
+potencia_rpm: 8500
+torque_nm: 23.5
+torque_rpm: 7000
+capacidad_tanque_l: 16
+precio_cop: 15990000
+encendido: "CDI"
+llanta_delantero: "110/80-17"
+llanta_trasero: "150/60-17"
+freno_delantero: "Disco de 300 mm, ABS"
+freno_trasero: "Disco de 200 mm, ABS"
+suspension_delantera: "Invertida de 35 mm, recorrido de 134 mm"
+suspension_trasera: "Monoamortiguador con bieletas"
+abs: "Doble canal"
+actualizado: "2026-12-19"
+descripcion: "La DS 300 comparte la cilindrada de 292 cc con la Rally 300, pero su depósito es de 16 litros y su conjunto de ruedas es de 17 pulgadas."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Tanque de 16 litros."]
+contras: ["Menor recorrido delantero que la Rally 300."]
+fuentes:
+  - nombre: "Voge — ficha colombiana DS 300"
+    url: "https://aktmotos.com/motos-akt/aventura/ds-300/"

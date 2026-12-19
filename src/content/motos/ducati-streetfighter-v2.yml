@@ -1,0 +1,21 @@
+id: "ducati-streetfighter-v2"
+slug: "ducati-streetfighter-v2"
+marca: "Ducati"
+modelo: "Streetfighter V2"
+nombre_completo: "Ducati Streetfighter V2"
+tipo: "Naked"
+cilindraje: 890
+potencia_hp: 118
+potencia_rpm: 10750
+torque_nm: 93.3
+torque_rpm: 8250
+peso_kg: 178
+base_peso: "En orden de marcha sin combustible"
+actualizado: "2026-12-19"
+descripcion: "Streetfighter sin carenado integral, equipada con el V2 de 890 cm³. La ficha separa la generación V2 de la anterior de 955 cm³."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor y potencia identificados"]
+contras: ["Consumo no confirmado"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Streetfighter V2"
+    url: "https://www.ducaticolombia.co/streetfighter-v2/"

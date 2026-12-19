@@ -1,0 +1,36 @@
+id: "zontes-368g-nueva-generacion"
+slug: "zontes-368g-nueva-generacion"
+marca: "Zontes"
+modelo: "368G Nueva Generación"
+nombre_completo: "Zontes 368G Nueva Generación"
+tipo: "Scooter"
+cilindraje: 368
+anio: 2026
+potencia_hp: 38.8
+potencia_rpm: 7500
+torque_nm: 40
+torque_rpm: 6000
+capacidad_tanque_l: 17.5
+peso_kg: 191
+base_peso: "en seco"
+altura_asiento_mm: 790
+precio_cop: 35990000
+motor: "Monocilíndrico refrigerado por líquido"
+transmision: "Variador CVT"
+alimentacion: "Inyección electrónica"
+suspension_delantera: "Horquilla invertida de 41 mm ajustable"
+suspension_trasera: "Dos amortiguadores con depósito separado"
+freno_delantero: "Doble disco de 276 mm"
+freno_trasero: "Disco de 240 mm"
+llanta_delantero: "110/70-17"
+llanta_trasero: "150/70-14"
+combustible: "Gasolina extra"
+arranque: "Eléctrico"
+actualizado: "2026-12-19"
+descripcion: "La 368G tiene el mismo cilindraje que la 368M, pero un depósito de 17,5 litros y rueda delantera de 17 pulgadas."
+nota_version: "Pesa 191 kg en seco frente a 175 kg de la 368M."
+pros: ["Depósito declarado de 17.5 litros."]
+contras: ["Pesa 191 kg en seco frente a 175 kg de la 368M."]
+fuentes:
+  - nombre: "Zontes — ficha colombiana 368G Nueva Generación"
+    url: "https://www.auteco.com.co/moto-zontes-368g-nueva-generacion/p"

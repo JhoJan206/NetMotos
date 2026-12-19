@@ -1,0 +1,34 @@
+id: "victory-mrx-125-s"
+slug: "victory-mrx-125-s"
+marca: "Victory"
+modelo: "MRX 125 S"
+nombre_completo: "Victory MRX 125 S"
+tipo: "Doble Propósito"
+cilindraje: 124.7
+motor: "Monocilíndrico de cuatro tiempos, refrigeración por aire"
+alimentacion: "Carburador"
+encendido: "CDI"
+combustible: "Gasolina corriente"
+anio: 2027
+potencia_hp: 9.7
+potencia_rpm: 7500
+torque_nm: 9.2
+torque_rpm: 6000
+capacidad_tanque_l: 11
+transmision: "5 velocidades"
+peso_kg: 119
+base_peso: "Peso seco"
+altura_asiento_mm: 780
+abs: "CBS"
+freno_delantero: "Disco 267 mm"
+freno_trasero: "Tambor 130 mm"
+llanta_delantero: "90/90 R17"
+llanta_trasero: "110/90 R16"
+actualizado: "2026-12-19"
+descripcion: "Versión S de la MRX 125, con ruedas de 17 y 16 pulgadas y freno trasero de tambor según tabla técnica; el texto comercial contradice ese dato."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Asiento de 780 mm","Frenado combinado"]
+contras: ["Freno posterior de tambor según tabla"]
+fuentes:
+  - nombre: "Victory — ficha colombiana MRX 125 S"
+    url: "https://www.auteco.com.co/moto-victory-mrx-125-s-trakku/p"

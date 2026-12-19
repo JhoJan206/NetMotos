@@ -1,0 +1,25 @@
+id: "voge-ds525x"
+slug: "voge-ds525x"
+marca: "Voge"
+modelo: "DS525X"
+nombre_completo: "Voge DS525X"
+tipo: "Doble Propósito"
+cilindraje: 494
+anio: 2027
+potencia_hp: 47
+potencia_rpm: 8500
+torque_nm: 44.5
+torque_rpm: 7000
+capacidad_tanque_l: 16.66
+altura_asiento_mm: 820
+distancia_suelo_mm: 200
+motor: "Bicilíndrico DOHC"
+freno_delantero: "Doble disco Nissin con ABS"
+actualizado: "2026-12-19"
+descripcion: "La DS525X tiene un motor bicilíndrico de 494 cc. La ficha de AKT señala un depósito de 4,4 galones estadounidenses y una altura de sillín de 820 mm."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Distancia al suelo publicada de 200 mm."]
+contras: ["La cifra de tanque ha sido convertida de galones y redondeada."]
+fuentes:
+  - nombre: "Voge — ficha colombiana DS525X"
+    url: "https://aktmotos.com/motos-akt/aventura/ds525x/"

@@ -1,0 +1,20 @@
+id: "aprilia-tuono-457"
+slug: "aprilia-tuono-457"
+marca: "Aprilia"
+modelo: "Tuono 457"
+nombre_completo: "Aprilia Tuono 457"
+tipo: "Naked"
+cilindraje: 457
+motor: "Bicilíndrico paralelo refrigerado por líquido"
+potencia_hp: 46.9
+potencia_rpm: 9400
+peso_kg: 159
+base_peso: "Peso seco"
+actualizado: "2026-12-19"
+descripcion: "Naked con chasis de aluminio y motor bicilíndrico. Potencia convertida de los 35 kW publicados."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor identificado en documentación colombiana"]
+contras: ["Inventario y consumo no confirmados"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana Tuono 457"
+    url: "https://aprilia-colombia.com/aprilia-tuono-457/"

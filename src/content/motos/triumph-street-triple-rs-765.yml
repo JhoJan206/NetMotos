@@ -1,0 +1,22 @@
+id: "triumph-street-triple-rs-765"
+slug: "triumph-street-triple-rs-765"
+marca: "Triumph"
+modelo: "Street Triple RS 765"
+nombre_completo: "Triumph Street Triple RS 765"
+tipo: "Naked"
+cilindraje: 765
+motor: "Tricilíndrico en línea, refrigeración líquida, DOHC"
+alimentacion: "Inyección electrónica"
+transmision: "6 velocidades"
+potencia_hp: 128.2
+potencia_rpm: 12000
+torque_nm: 80
+torque_rpm: 9500
+actualizado: "2026-12-19"
+descripcion: "La Street Triple RS de 765 cm³ se distingue de la Speed Triple por su cilindrada y gama."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Street Triple RS 765"
+    url: "https://triumphcolombia.com/motos/roadsters/street-triple-rs-765/"

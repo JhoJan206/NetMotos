@@ -1,0 +1,23 @@
+id: "ducati-multistrada-v4-pikes-peak"
+slug: "ducati-multistrada-v4-pikes-peak"
+marca: "Ducati"
+modelo: "Multistrada V4 Pikes Peak"
+nombre_completo: "Ducati Multistrada V4 Pikes Peak"
+tipo: "Doble Propósito"
+cilindraje: 1158
+potencia_hp: 167.6
+potencia_rpm: 10750
+torque_nm: 124
+torque_rpm: 9000
+altura_asiento_mm: 840
+asiento_alternativo_mm: 860
+peso_kg: 227
+base_peso: "Peso seco según ficha local"
+actualizado: "2026-12-19"
+descripcion: "Variante Pikes Peak de la Multistrada V4, con motor de 1158 cm³ y configuración propia dentro del catálogo."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Configuración diferenciada"]
+contras: ["Peso seco de 227 kg"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Multistrada V4 Pikes Peak"
+    url: "https://www.ducaticolombia.co/multistrada-v4-pikes-peak/"

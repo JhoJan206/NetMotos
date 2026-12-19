@@ -1,0 +1,36 @@
+id: "zontes-703f"
+slug: "zontes-703f"
+marca: "Zontes"
+modelo: "703F"
+nombre_completo: "Zontes 703F"
+tipo: "Doble Propósito"
+cilindraje: 699
+anio: 2026
+potencia_hp: 95
+potencia_rpm: 10000
+torque_nm: 76
+torque_rpm: 7500
+capacidad_tanque_l: 22
+peso_kg: 215
+base_peso: "en seco"
+altura_asiento_mm: 845
+precio_cop: 41990000
+motor: "Tricilíndrico DOHC refrigerado por agua y aceite"
+transmision: "Mecánica"
+alimentacion: "Inyección electrónica"
+suspension_delantera: "Horquilla Marzocchi invertida ajustable"
+suspension_trasera: "Monoamortiguador Marzocchi ajustable"
+freno_delantero: "Doble disco de 310 mm J.Juan"
+freno_trasero: "Disco de 265 mm J.Juan"
+llanta_delantero: "90/90-21"
+llanta_trasero: "150/70-18"
+combustible: "Gasolina"
+arranque: "Eléctrico"
+actualizado: "2026-12-19"
+descripcion: "La 703F tiene ruedas de 21 y 18 pulgadas y depósito de 22 litros."
+nota_version: "El peso en seco y el peso neto no son equivalentes; Auteco publica 215 y 236 kg."
+pros: ["Depósito declarado de 22 litros."]
+contras: ["El peso en seco y el peso neto no son equivalentes; Auteco publica 215 y 236 kg."]
+fuentes:
+  - nombre: "Zontes — ficha colombiana 703F"
+    url: "https://www.auteco.com.co/moto-zontes-730f/p"

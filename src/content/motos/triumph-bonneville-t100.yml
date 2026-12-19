@@ -1,0 +1,25 @@
+id: "triumph-bonneville-t100"
+slug: "triumph-bonneville-t100"
+marca: "Triumph"
+modelo: "Bonneville T100"
+nombre_completo: "Triumph Bonneville T100"
+tipo: "Clásica"
+cilindraje: 900
+motor: "Bicilíndrico paralelo, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+potencia_hp: 64.1
+potencia_rpm: 7400
+torque_nm: 80
+torque_rpm: 3750
+transmision: "5 velocidades"
+freno_delantero: "Disco de 310 mm"
+freno_trasero: "Disco de 255 mm"
+abs: "ABS"
+actualizado: "2026-12-19"
+descripcion: "Clásica con motor de 900 cm³ y ruedas de radios, diferenciada de la T120."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Bonneville T100"
+    url: "https://triumphcolombia.com/motos/modern-classics/bonneville-t100/"

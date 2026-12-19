@@ -1,0 +1,35 @@
+id: "aprilia-tuono-660"
+slug: "aprilia-tuono-660"
+marca: "Aprilia"
+modelo: "Tuono 660"
+nombre_completo: "Aprilia Tuono 660"
+anio: 2022
+tipo: "Naked"
+cilindraje: 659
+motor: "Bicilíndrico paralelo DOHC refrigerado por líquido"
+potencia_hp: 93.9
+potencia_rpm: 10500
+torque_nm: 67
+torque_rpm: 8500
+transmision: "6 velocidades"
+altura_asiento_mm: 820
+capacidad_tanque_l: 15
+peso_kg: 183
+base_peso: "Con líquidos y depósito al 90%"
+consumo_km_l: 20.4
+consumo_nota: "Ciclo WMTC: 4,90 L/100 km; no es medición en Colombia."
+abs: "ABS multimapa"
+freno_delantero: "Doble disco 320 mm"
+freno_trasero: "Disco 220 mm"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "180/55 ZR17"
+actualizado: "2026-12-19"
+descripcion: "Tuono 660 estándar Euro 5. La página de gama del distribuidor menciona últimas unidades de 2022; no debe confundirse con la variante Factory."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["ABS multimapa","Peso y consumo homologado documentados"]
+contras: ["Últimas unidades de modelo 2022 según catálogo"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana Tuono 660"
+    url: "https://aprilia-colombia.com/wp-content/uploads/2022/03/Aprilia-Tuono-660-E5-Los-Coches.pdf"
+  - nombre: "Aprilia Colombia — gama comercial"
+    url: "https://aprilia-colombia.com/gama-aprilia/"

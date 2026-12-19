@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro'
 import { slugify } from '../utils/slugify'
 import MotoCard from '../components/MotoCard.astro'
 import { getCollection } from 'astro:content'
+import { typePath } from '../utils/taxonomy'
 
 const motos = (await getCollection('motos'))
   .map(m => m.data)
@@ -22,6 +23,7 @@ const schema = {
   '@type': 'CollectionPage',
   name: 'Fichas Técnicas de Motos en Colombia',
   description: 'Guía de fichas técnicas de motos para Colombia. Filtra por marca, cilindraje, tipo y precio de referencia.',
+  mainEntity: { '@type': 'ItemList', itemListElement: motos.map((moto,index) => ({ '@type': 'ListItem', position:index+1, name:moto.nombre_completo, url:new URL('/fichas-tecnicas/'+moto.slug,Astro.site).href })) },
 }
 ---
 
@@ -49,7 +51,8 @@ const schema = {
         Busca por modelo o combina marca, uso y presupuesto. El catálogo incluye referencias de años anteriores. Confirma existencias y el precio de la versión al cotizar.
       </p>
 
-      <nav aria-label="Catálogos por marca" class="brand-links">{marcas.map(m => <a href={`/marcas/${slugify(m)}`}>{m}</a>)}</nav>
+      <nav aria-label="Catálogos por marca" class="brand-links"><a href="/marcas">Todas las marcas</a>{marcas.map(m => <a href={`/marcas/${slugify(m)}`}>{m}</a>)}</nav>
+      <nav aria-label="Catálogos por tipo" class="brand-links"><a href="/tipos">Todos los tipos</a>{tipos.map(tipo => <a href={typePath(tipo)}>{tipo}</a>)}</nav>
       <div class="filtros-bar">
         <input
           id="f-busqueda"
@@ -92,7 +95,7 @@ const schema = {
           <option value="15000000">Hasta $15M</option>
           <option value="25000000">Hasta $25M</option>
           <option value="50000000">Hasta $50M</option>
-          <option value="mayor">Más de $50M</option>
+              <option value="mayor">Más de $50M</option>
         </select>
       </div>
 
@@ -107,16 +110,18 @@ const schema = {
         <div class="fichas-main">
           <div class="empty-state" id="f-empty" hidden>
             <p>No encontramos motos con esos filtros. Intenta con otros criterios.</p>
+            <button class="btn btn-outline" type="button" id="f-reset">Limpiar filtros</button>
           </div>
           <div class="grid-3" id="fichas-grid">
             {motos.map((moto, index) => (
               <MotoCard
                 moto={moto}
                 compare
+                heading="h2"
                 attrs={{
                   'data-id': moto.id,
                   'data-order': index,
-                  'data-nombre': normalizar(moto.nombre_completo),
+                  'data-nombre': normalizar([moto.nombre_completo,moto.marca,moto.modelo,moto.slug].join(' ')),
                   'data-marca': moto.marca,
                   'data-tipo': moto.tipo,
                   'data-cc': moto.cilindraje,
@@ -153,8 +158,12 @@ const schema = {
   const norm = (q: string) => q.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()
   const params = new URLSearchParams(location.search)
   input.value = params.get('q') || ''
+  for (const name of ['marca','tipo','cilindraje','precio','orden']) {
+    const value = params.get(name)
+    if (value && Array.from(select(name).options).some(option => option.value === value)) select(name).value = value
+  }
   function aplicar() {
-    const consulta = norm(input.value.trim())
+    const consulta = norm(input.value.trim()).split(/\s+/).filter(Boolean)
     const marca = select('marca').value
     const tipo = select('tipo').value
     const precio = select('precio').value
@@ -164,7 +173,7 @@ const schema = {
     for (const card of cards) {
       const d = card.dataset, cc = Number(d.cc), valor = Number(d.precio)
       const enPrecio = !precio || (!!valor && (precio === 'mayor' ? valor > 50000000 : valor <= Number(precio)))
-      card.hidden = !(d.nombre!.includes(consulta) && (!marca || d.marca === marca) && (!tipo || d.tipo === tipo)
+      card.hidden = !(consulta.every(word=>d.nombre!.includes(word)) && (!marca || d.marca === marca) && (!tipo || d.tipo === tipo)
         && (!limites || (cc > limites[0] && cc <= limites[1])) && enPrecio)
       if (!card.hidden) visibles++
     }
@@ -197,6 +206,12 @@ const schema = {
     pintar()
   })
   input.addEventListener('input',aplicar)
+  document.getElementById('f-reset')?.addEventListener('click', () => {
+    input.value = ''
+    for (const name of ['marca','tipo','cilindraje','precio','orden']) select(name).selectedIndex = 0
+    aplicar()
+    input.focus()
+  })
   document.querySelectorAll('.filtros-bar select').forEach(el => el.addEventListener('change',aplicar))
   aplicar()
   pintar()

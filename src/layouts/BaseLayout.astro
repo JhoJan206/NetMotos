@@ -19,32 +19,38 @@ export interface Props {
 
 const { title, canonical, breadcrumbs, noindex = false } = Astro.props
 const description = Astro.props.description || 'Fichas técnicas de motos en Colombia de todos los segmentos y cilindrajes. Compara modelos, calcula consumo y descubre la moto ideal para ti.'
-const url = `https://netmotos.lat${canonical}`
+const site = Astro.site || new URL('https://netmotos.lat')
+const url = new URL(canonical, site).href
 const fullTitle = `${title} | NetMotos`
 
 const rawImage = Astro.props.image || '/images/logo-netmotos.png'
-const image = rawImage.startsWith('http') ? rawImage : `https://netmotos.lat${rawImage}`
+const image = new URL(rawImage, site).href
 
-const schemas: any[] = [
+const schemas: any[] = canonical === '/' ? [
   {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
+    '@id': new URL('/#website', site).href,
     name: 'NetMotos',
-    url: 'https://netmotos.lat',
-    logo: 'https://netmotos.lat/images/logo-netmotos.png',
-    potentialAction: {
-      '@type': 'SearchAction',
-      target: 'https://netmotos.lat/fichas-tecnicas?q={search_term_string}',
-      'query-input': 'required name=search_term_string',
-    },
+    url: site.href,
+    inLanguage: 'es-CO',
+    publisher: { '@id': new URL('/#organization', site).href },
   },
-]
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': new URL('/#organization', site).href,
+    name: 'NetMotos',
+    url: site.href,
+    logo: { '@type': 'ImageObject', url: new URL('/images/logo-netmotos.png', site).href },
+  },
+] : []
 const extraSchema = Astro.props.schema
 if (extraSchema) {
   if (Array.isArray(extraSchema)) schemas.push(...extraSchema)
   else schemas.push(extraSchema)
 }
-if (breadcrumbs && breadcrumbs.length > 0) {
+if (breadcrumbs && breadcrumbs.length > 1) {
   schemas.push({
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -52,7 +58,7 @@ if (breadcrumbs && breadcrumbs.length > 0) {
       '@type': 'ListItem',
       position: i + 1,
       name: item.name,
-      item: `${'https://netmotos.lat'}${item.path}`,
+      item: new URL(item.path, site).href,
     })),
   })
 }
@@ -72,19 +78,21 @@ if (breadcrumbs && breadcrumbs.length > 0) {
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'max-image-preview:large'} />
     <link rel="canonical" href={url} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={url} />
     <meta property="og:type" content={Astro.props.type || 'website'} />
     <meta property="og:site_name" content="NetMotos" />
+    <meta property="og:locale" content="es_CO" />
     <meta property="og:image" content={image} />
     <meta property="og:image:alt" content={fullTitle} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={image} />
+    <meta name="twitter:image:alt" content={fullTitle} />
 
     {Astro.props.articleMeta && (
       <>
@@ -92,12 +100,11 @@ if (breadcrumbs && breadcrumbs.length > 0) {
         {Astro.props.articleMeta.modifiedTime && <meta property="article:modified_time" content={Astro.props.articleMeta.modifiedTime} />}
         {Astro.props.articleMeta.section && <meta property="article:section" content={Astro.props.articleMeta.section} />}
         {Astro.props.articleMeta.tags?.map((tag: string) => <meta property="article:tag" content={tag} />)}
-        {Astro.props.articleMeta.keywords && <meta name="news_keywords" content={Astro.props.articleMeta.keywords} />}
       </>
     )}
 
     {schemas.map(s => (
-      <script type="application/ld+json" set:html={JSON.stringify(s)} />
+      <script type="application/ld+json" set:html={JSON.stringify(s).replace(/</g, '\\u003c')} />
     ))}
 
     <script is:inline>
@@ -117,9 +124,10 @@ if (breadcrumbs && breadcrumbs.length > 0) {
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DT70F21310"></script>
   </head>
   <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido</a>
     <div class="colombia-flag"></div>
     <Navbar />
-    <main>
+    <main id="contenido-principal" tabindex="-1">
       <slot />
     </main>
     <Footer />

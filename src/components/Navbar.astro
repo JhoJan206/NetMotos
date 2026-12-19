@@ -1,33 +1,48 @@
 ---
 const currentPath = Astro.url.pathname
+const links = [
+  { path: '/fichas-tecnicas', label: 'Fichas Técnicas', active: /^\/(fichas-tecnicas|marcas|tipos)(\/|$)/.test(currentPath) },
+  { path: '/comparador', label: 'Comparador', active: currentPath === '/comparador' },
+  { path: '/calculadora-consumo', label: 'Calculadora', active: currentPath === '/calculadora-consumo' },
+  { path: '/blog', label: 'Noticias', active: /^\/(blog|temas)(\/|$)/.test(currentPath) },
+  { path: '/guias', label: 'Guías', active: currentPath === '/guias' },
+]
 ---
 
-<nav class="navbar">
+<nav class="navbar" aria-label="Navegación principal">
   <div class="container navbar-inner">
-    <a href="/" class="navbar-brand">
-      <img src="/images/Logo.png" alt="NetMotos" class="brand-logo" width="36" height="36" />
+    <a href="/" class="navbar-brand" aria-current={currentPath === '/' ? 'page' : undefined}>
+      <img src="/images/Logo.png" alt="" class="brand-logo" width="36" height="36" />
       <span class="brand-text">NetMotos</span>
     </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menú" aria-controls="navMenu" aria-expanded="false">
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Menú" aria-controls="navMenu" aria-expanded="false">
       <span class="hamburger" />
     </button>
     <div class="nav-menu" id="navMenu">
-      <a href="/fichas-tecnicas" class={currentPath.startsWith('/fichas-tecnicas') ? 'active' : ''}>Fichas Técnicas</a>
-      <a href="/comparador" class={currentPath === '/comparador' ? 'active' : ''}>Comparador</a>
-      <a href="/calculadora-consumo" class={currentPath === '/calculadora-consumo' ? 'active' : ''}>Calculadora</a>
-      <a href="/blog" class={currentPath.startsWith('/blog') ? 'active' : ''}>Noticias</a>
-      <a href="/guias" class={currentPath === '/guias' ? 'active' : ''}>Guías</a>
+      {links.map(link => <a href={link.path} class:list={[{ active: link.active }]} aria-current={currentPath === link.path ? 'page' : link.active ? 'location' : undefined}>{link.label}</a>)}
     </div>
   </div>
 </nav>
+
+<noscript><style is:inline>@media(max-width:768px){.navbar{position:static;height:auto}.navbar-inner{flex-wrap:wrap;padding-block:10px}.nav-toggle{display:none}.nav-menu{position:static;visibility:visible;opacity:1;transform:none;pointer-events:auto;flex-direction:row;flex-wrap:wrap;padding:6px 0;width:100%}.nav-menu a{width:auto;padding:6px 10px}}</style></noscript>
 
 <script>
   const toggle = document.getElementById('navToggle')
   const menu = document.getElementById('navMenu')
   if (toggle && menu) {
-    toggle.addEventListener('click', () => {
-      toggle.setAttribute('aria-expanded', String(menu.classList.toggle('open')))
-      toggle.querySelector('.hamburger')?.classList.toggle('open')
+    menu.classList.add('enhanced')
+    const setOpen = (open: boolean) => {
+      menu.classList.toggle('open', open)
+      toggle.setAttribute('aria-expanded', String(open))
+      toggle.querySelector('.hamburger')?.classList.toggle('open', open)
+    }
+    toggle.addEventListener('click', () => setOpen(!menu.classList.contains('open')))
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && menu.classList.contains('open')) { setOpen(false); toggle.focus() }
     })
+    document.addEventListener('click', event => {
+      if (event.target instanceof Node && !menu.contains(event.target) && !toggle.contains(event.target)) setOpen(false)
+    })
+    menu.addEventListener('click', event => { if (event.target instanceof Element && event.target.closest('a')) setOpen(false) })
   }
 </script>

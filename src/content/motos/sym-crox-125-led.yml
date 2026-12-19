@@ -1,0 +1,19 @@
+id: "sym-crox-125-led"
+slug: "sym-crox-125-led"
+marca: "SYM"
+modelo: "CROX 125 LED"
+nombre_completo: "SYM CROX 125 LED"
+tipo: "Scooter"
+cilindraje: 125
+precio_cop: 7899000
+anio: 2027
+potencia_hp: 10.05
+transmision: "Automática"
+actualizado: "2026-12-19"
+descripcion: "La edición LED figura de forma independiente en el catálogo colombiano, con iluminación LED como característica diferenciadora."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana CROX 125 LED"
+    url: "https://symcolombia.co/producto/crox-125-led/"

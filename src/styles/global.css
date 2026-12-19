@@ -31,7 +31,12 @@
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  scroll-padding-top: calc(var(--nav-height) + 16px);
 }
+
+.skip-link { position: fixed; z-index: 1100; top: 10px; left: 12px; padding: 12px 18px; background: white; color: var(--color-secondary); border: 2px solid var(--color-secondary); border-radius: 6px; transform: translateY(-160%); }
+.skip-link:focus { transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
   font-family: var(--font-family);

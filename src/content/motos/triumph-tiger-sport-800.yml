@@ -1,0 +1,22 @@
+id: "triumph-tiger-sport-800"
+slug: "triumph-tiger-sport-800"
+marca: "Triumph"
+modelo: "Tiger Sport 800"
+nombre_completo: "Triumph Tiger Sport 800"
+tipo: "Doble Propósito"
+cilindraje: 798
+motor: "Tricilíndrico en línea, refrigeración líquida, DOHC"
+alimentacion: "Inyección electrónica"
+transmision: "6 velocidades"
+potencia_hp: 113.5
+potencia_rpm: 10750
+torque_nm: 84
+torque_rpm: 8500
+actualizado: "2026-12-19"
+descripcion: "La Tiger Sport 800 utiliza un tricilíndrico de 798 cm³ distinto del de la Tiger 900."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Tiger Sport 800"
+    url: "https://triumphcolombia.com/motos/adventure/nueva-tiger-sport-800/"

@@ -1,67 +1,44 @@
 ---
-title: "Guía de Mantenimiento Básico para Motos 125cc en Colombia (2026)"
+title: "Mantenimiento de motos 125 cc: cómo interpretar el manual de cada modelo"
 slug: guia-mantenimiento-basico-motos-125cc-2026
 category: "Guías"
 date: "2026-06-08"
-actualizado: "2026-12-08"
-excerpt: "Todo lo que necesitas saber sobre el mantenimiento de tu moto 125cc en Colombia en 2026: aceite, frenos, cadena, llantas y costos aproximados por servicio."
+actualizado: "2026-12-19"
+excerpt: "Qué diferencia hay entre las tareas programadas, las piezas sujetas a desgaste y los costos que se deben consultar con un taller."
 cover_image: "/images/blog/guia-mantenimiento.webp"
 author: "Jhojan Jacome"
+nota_revision: "Se retiraron los intervalos universales, los precios sin respaldo y la estimación de vida útil de la versión anterior."
 ---
-Mantener tu moto en buen estado no solo alarga su vida útil, sino que también evita accidentes y multas. Aquí te contamos los cuidados esenciales, con costos referenciales actualizados.
 
-## 1. Cambio de Aceite
+Una motocicleta de 125 cc no tiene necesariamente el mismo calendario de mantenimiento que otra de su categoría. El fabricante establece las revisiones según el diseño del vehículo, su equipamiento y las condiciones de uso. Esta guía explica cómo leer ese calendario y distinguir los conceptos que aparecen en una orden de servicio.
 
-El mantenimiento más importante. El aceite lubrica el motor y evita el desgaste prematuro.
+## Identificar el manual correspondiente
 
-- **Cada cuánto**: cada 1.000 km o 3 meses (lo que ocurra primero)
-- **Tipo de aceite**: 20W50 o 10W40 (revisa el manual de tu moto)
-- **Costo aproximado**: $40.000 - $60.000 COP
+La colección de [manuales de AKT](https://aktmotos.com/manuales) distingue, por ejemplo, la nueva NKD 125 de las versiones NKD FP y Classic. El documento de la [Boxer CT125 Sport](https://grupouma.com/colombia/wp-content/uploads/sites/2/2026/04/MU-BOXER-CT-125-SPORT-CBS-2026.pdf) pertenece a otra configuración. No conviene trasladar automáticamente los intervalos de una de estas referencias a la otra.
 
-## 2. Mantenimiento de la Cadena
+En cada documento interesa identificar el modelo, las unidades de medida, el programa de servicios y las condiciones de garantía. Si una tabla contiene intervalos por tiempo y kilometraje, se debe interpretar según lo que indique el fabricante.
 
-La cadena es el componente que más atención requiere en una moto 125cc.
+## Qué conceptos distingue una orden de servicio
 
-- **Lubricación**: cada 300 km
-- **Tensión**: cada 500 km
-- **Cambio**: cada 10.000 km
-- **Costo de lubricante**: $18.000 COP
-- **Costo de cadena nueva**: $70.000 - $110.000 COP
+| Concepto | Información que documenta |
+| --- | --- |
+| Aceite | Especificación y periodicidad prescritas para el motor |
+| Transmisión | Tipo de transmisión e inspecciones previstas |
+| Frenos | Tipo de sistema, piezas y criterios de desgaste |
+| Neumáticos | Medidas y presiones especificadas por el fabricante |
+| Filtros | Piezas aplicables y calendario de servicio |
 
-## 3. Frenos
+El kilometraje de una revisión no equivale necesariamente a una fecha fija de sustitución de cada pieza. El desgaste se evalúa según las condiciones del fabricante y la inspección profesional. Una cifra genérica para toda la categoría no permite saber cuándo corresponde cambiar un componente.
 
-Si tu moto ya trae CBS o ABS (cada vez más común en los modelos 2026, adelantándose a la normativa obligatoria de octubre), el mantenimiento de frenos puede tener un costo algo mayor por la tecnología adicional, pero la seguridad ganada lo justifica.
+## Cómo comparar registros de mantenimiento
 
-- **Pastillas delanteras**: cambio cada 8.000 km (~$35.000)
-- **Pastillas traseras**: cambio cada 10.000 km (~$28.000)
-- **Líquido de frenos**: cambio cada año (~$22.000)
+Un presupuesto de taller puede incluir repuestos, consumibles, horas de trabajo e impuestos. Cuando se documentan costos, es importante conservar la fecha, la referencia exacta de la pieza y el alcance del servicio. Dos facturas con valores diferentes pueden corresponder a operaciones distintas.
 
-## 4. Llantas
+NetMotos no dispone de una serie de facturas propias que permita calcular un promedio representativo para todas las motocicletas de 125 cc. Por eso esta guía no publica un costo anual universal ni promete una cantidad determinada de años adicionales de vida útil.
 
-Revisa la presión al menos cada 15 días. La presión recomendada generalmente es:
-Consulta la presión en frío y las medidas indicadas en el manual o la etiqueta de tu versión. Revisa si el fabricante distingue entre conducción individual y con pasajero.
+## Fuentes y alcance
 
-## 5. Filtro de Aire
+- [AKT: biblioteca de manuales de usuario](https://aktmotos.com/manuales).
+- [Grupo UMA: manual Boxer CT125 Sport CBS 2026](https://grupouma.com/colombia/wp-content/uploads/sites/2/2026/04/MU-BOXER-CT-125-SPORT-CBS-2026.pdf).
 
-- **Limpieza**: cada 3.000 km
-- **Cambio**: cada 8.000 km (~$18.000)
-
-## Tabla de Costos Anuales Estimados
-
-| Concepto | Frecuencia | Costo Anual Aproximado |
-|----------|-------------|---------------------------|
-| Cambio de aceite | Cada 1.000 km | $220.000 |
-| Lubricación de cadena | Cada 300 km | $85.000 |
-| Pastillas de freno | Cada 8.000 km | $60.000 |
-| Cambio de cadena | Cada 10.000 km | $90.000 |
-| Filtro de aire | Cada 8.000 km | $18.000 |
-| Revisión técnico-mecánica | Cada año | $240.000 - $270.000 |
-| **Total estimado** | | **$710.000 - $745.000 / año** |
-
-*Valores de referencia; pueden variar según ciudad, taller y modelo específico de moto.*
-
-> Calcula tus gastos totales de combustible, SOAT y mantenimiento con nuestra [calculadora de consumo](/calculadora-consumo).
-
-## Conclusión
-
-Un mantenimiento regular puede costarte alrededor de **$59.000 al mes** en promedio, pero alargará la vida de tu moto de 3 a 5 años adicionales. No lo descuides, y si tu moto ya trae frenos CBS o ABS, no dejes de revisarlos: son tu primera línea de defensa en una frenada de emergencia.
+Esta información es documental. Las intervenciones en elementos de seguridad deben quedar a cargo de personal cualificado y ajustarse al manual de la referencia concreta.

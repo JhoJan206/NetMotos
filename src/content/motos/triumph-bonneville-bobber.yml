@@ -1,0 +1,21 @@
+id: "triumph-bonneville-bobber"
+slug: "triumph-bonneville-bobber"
+marca: "Triumph"
+modelo: "Bonneville Bobber"
+nombre_completo: "Triumph Bonneville Bobber"
+tipo: "Cruiser"
+cilindraje: 1200
+motor: "Bicilíndrico paralelo, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+potencia_hp: 77.1
+potencia_rpm: 6100
+torque_nm: 106
+torque_rpm: 4000
+actualizado: "2026-12-19"
+descripcion: "Variante Bobber con asiento individual y motor paralelo de 1200 cm³. Se utiliza la ficha técnica colombiana."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Bonneville Bobber"
+    url: "https://triumphcolombia.com/Docs/fichas-tecnicas/bobber-2024.pdf"

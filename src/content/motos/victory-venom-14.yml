@@ -1,0 +1,23 @@
+id: "victory-venom-14"
+slug: "victory-venom-14"
+marca: "Victory"
+modelo: "Venom 14"
+nombre_completo: "Victory Venom 14"
+tipo: "Naked"
+cilindraje: 149.4
+anio: 2026
+potencia_hp: 12.7
+potencia_rpm: 8500
+torque_nm: 12
+torque_rpm: 7000
+freno_delantero: "Disco 256 mm"
+freno_trasero: "Disco 220 mm"
+motor: "Monocilíndrico cuatro tiempos SOHC"
+actualizado: "2026-12-19"
+descripcion: "Modelo de la familia Venom con chasis tipo trellis y motor de 149,4 cm³."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Disco en ambos ejes"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Victory — ficha colombiana Venom 14"
+    url: "https://www.auteco.com.co/moto-victory-venom-14-trakku/p"

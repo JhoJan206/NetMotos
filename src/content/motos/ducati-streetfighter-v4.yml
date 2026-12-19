@@ -1,0 +1,22 @@
+id: "ducati-streetfighter-v4"
+slug: "ducati-streetfighter-v4"
+marca: "Ducati"
+modelo: "Streetfighter V4"
+nombre_completo: "Ducati Streetfighter V4"
+tipo: "Naked"
+cilindraje: 1103
+potencia_hp: 211.1
+potencia_rpm: 13500
+torque_nm: 120
+torque_rpm: 11250
+peso_kg: 191
+base_peso: "En orden de marcha sin combustible"
+altura_asiento_mm: 845
+actualizado: "2026-12-19"
+descripcion: "Modelo naked con motor V4 de 1103 cm³, distinto de la familia V2. Potencia convertida desde kW."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Identificación del motor V4","Base de peso declarada"]
+contras: ["Asiento de 845 mm"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Streetfighter V4"
+    url: "https://www.ducaticolombia.co/streetfighter-v4/"

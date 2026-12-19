@@ -1,0 +1,18 @@
+id: "aprilia-rsv4-1100-e5"
+slug: "aprilia-rsv4-1100-e5"
+marca: "Aprilia"
+modelo: "RSV4 1100 E5"
+nombre_completo: "Aprilia RSV4 1100 E5"
+tipo: "Deportiva"
+cilindraje: 1099
+motor: "Cuatro cilindros en V"
+potencia_hp: 213.9
+potencia_rpm: 13000
+actualizado: "2026-12-19"
+descripcion: "Deportiva carenada con motor de 1099 cm³; se identifica como referencia E5 conforme al listado colombiano."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Cilindrada y potencia publicadas"]
+contras: ["Disponibilidad específica y consumo no confirmados"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana RSV4 1100 E5"
+    url: "https://aprilia-colombia.com/aprilia-rsv4-1100/"

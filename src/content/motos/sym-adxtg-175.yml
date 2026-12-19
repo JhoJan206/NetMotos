@@ -1,0 +1,21 @@
+id: "sym-adxtg-175"
+slug: "sym-adxtg-175"
+marca: "SYM"
+modelo: "ADXTG 175"
+nombre_completo: "SYM ADXTG 175"
+tipo: "Scooter"
+cilindraje: 175
+precio_cop: 15299000
+potencia_hp: 17.75
+capacidad_tanque_l: 15
+transmision: "Automática"
+motor: "Refrigeración líquida"
+abs: "Doble canal"
+actualizado: "2026-12-19"
+descripcion: "Comparte la familia de scooters adventure con la ADXTG 150, pero la versión de 175 cc declara un depósito de 15 litros."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana ADXTG 175"
+    url: "https://symcolombia.co/producto/adxtg-175/"

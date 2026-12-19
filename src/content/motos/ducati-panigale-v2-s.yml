@@ -1,0 +1,22 @@
+id: "ducati-panigale-v2-s"
+slug: "ducati-panigale-v2-s"
+marca: "Ducati"
+modelo: "Panigale V2 S"
+nombre_completo: "Ducati Panigale V2 S"
+tipo: "Deportiva"
+cilindraje: 890
+potencia_hp: 118
+potencia_rpm: 10750
+torque_nm: 93.3
+torque_rpm: 8250
+altura_asiento_mm: 837
+peso_kg: 176
+base_peso: "Peso seco según ficha local"
+actualizado: "2026-12-19"
+descripcion: "Deportiva carenada de la familia Panigale V2 de 890 cm³. Peso indicado según la denominación de la ficha colombiana."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor de generación V2 identificado"]
+contras: ["Disponibilidad de unidades no verificable"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Panigale V2 S"
+    url: "https://www.ducaticolombia.co/panigale-v2-s/"

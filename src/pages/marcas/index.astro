@@ -1,0 +1,20 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro'
+import { getCollection } from 'astro:content'
+import { slugify } from '@utils/slugify'
+
+const motos = (await getCollection('motos')).map(m => m.data)
+const brands = [...new Set(motos.map(m => m.marca))].sort((a,b) => a.localeCompare(b,'es')).map(name => ({ name, path: '/marcas/' + slugify(name), count: motos.filter(m => m.marca === name).length }))
+const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Marcas de motocicletas en Colombia', mainEntity: { '@type': 'ItemList', itemListElement: brands.map((brand,i) => ({ '@type': 'ListItem', position: i + 1, name: brand.name, url: new URL(brand.path,Astro.site).href })) } }
+---
+<BaseLayout title="Marcas de motos en Colombia" description={`Consulta los catálogos de ${brands.length} marcas y sus fichas técnicas, organizadas por fabricante y tipo de motocicleta.`} canonical="/marcas" schema={schema} breadcrumbs={[{name:'Inicio',path:'/'},{name:'Marcas',path:'/marcas'}]}>
+  <div class="page-wrapper"><div class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <span aria-current="page">Marcas</span></nav>
+    <h1>Marcas de motos en Colombia</h1>
+    <p class="listing-intro">Explora {motos.length} fichas técnicas organizadas en {brands.length} catálogos. Los registros pueden corresponder a distintos años modelo.</p>
+    <div class="directory-grid">
+      {brands.map(brand => <a class="directory-card" href={brand.path}><strong>{brand.name}</strong><span>{brand.count} {brand.count === 1 ? 'ficha' : 'fichas'} →</span></a>)}
+    </div>
+    <p class="directory-back"><a href="/fichas-tecnicas">Ver el catálogo completo</a> · <a href="/tipos">Explorar por tipo</a></p>
+  </div></div>
+</BaseLayout>

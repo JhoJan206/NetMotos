@@ -1,0 +1,16 @@
+id: "triumph-tiger-900-desert-edition"
+slug: "triumph-tiger-900-desert-edition"
+marca: "Triumph"
+modelo: "Tiger 900 Desert Edition"
+nombre_completo: "Triumph Tiger 900 Desert Edition"
+tipo: "Doble Propósito"
+cilindraje: 888
+motor: "Tricilíndrico T-Plane"
+actualizado: "2026-12-19"
+descripcion: "Edición especial de la gama Tiger 900 incluida por el distribuidor colombiano. Suspensión Showa y ruedas de radios sin cámara. No se trasladan cifras de otras ediciones."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Tiger 900 Desert Edition"
+    url: "https://triumphcolombia.com/motos/adventure/nuevas-tiger-900/"

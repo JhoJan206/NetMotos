@@ -7,6 +7,7 @@ import { formatCOP } from '@utils/formatCurrency'
 import { formatDate } from '@utils/formatDate'
 import { slugify } from '@utils/slugify'
 import { findRelatedPosts } from '@utils/related'
+import { typePath } from '@utils/taxonomy'
 
 export async function getStaticPaths() {
   const entries = await getCollection('motos')
@@ -26,7 +27,7 @@ const number = (n: number) => n.toLocaleString('es-CO', { maximumFractionDigits:
 const unit = (n: number | undefined, suffix: string) => n && n > 0 ? number(n) + ' ' + suffix : undefined
 const rated = (n: number | undefined, suffix: string, rpm?: number) => n ? unit(n, suffix) + (rpm ? ' a ' + number(rpm) + ' rpm' : '') : undefined
 const asiento = [moto.altura_asiento_mm, moto.asiento_alternativo_mm].filter(n => n && n > 0).join(' / ')
-const description = 'Ficha de la ' + moto.nombre_completo + ' en Colombia. ' + number(moto.cilindraje) + ' cc' + (moto.potencia_hp ? ' y ' + number(moto.potencia_hp) + ' HP' : '') + '. Consulta la versión, el equipo y las alternativas de su segmento.'
+const description = `${moto.nombre_completo}${moto.anio ? ` (${moto.anio})` : ''}: ${number(moto.cilindraje)} cc${moto.potencia_hp ? ', '+number(moto.potencia_hp)+' HP' : ''}${moto.altura_asiento_mm ? ', asiento de '+number(moto.altura_asiento_mm)+' mm' : ''}. Especificaciones y fuentes para Colombia.`
 const groups = [
   { title: 'Motor y transmisión', rows: [
     ['Motor', moto.motor], ['Cilindraje', unit(moto.cilindraje, 'cc')], ['Potencia', rated(moto.potencia_hp, 'HP', moto.potencia_rpm)],
@@ -43,7 +44,7 @@ const groups = [
     ['Llanta delantera', moto.llanta_delantero], ['Llanta trasera', moto.llanta_trasero],
   ] },
 ]
-const posts = (await getCollection('blog')).map(p => ({...p.data, slug: p.slug}))
+const posts = (await getCollection('blog')).map(p => ({...p.data, slug: p.slug, body:p.body}))
 const related = findRelatedPosts(moto, posts, 2)
 const schema = {
   '@context': 'https://schema.org', '@type': 'Product', name: moto.nombre_completo,
@@ -53,10 +54,10 @@ const schema = {
   additionalProperty: [{ '@type': 'PropertyValue', name: 'Cilindraje', value: moto.cilindraje, unitText: 'cc' }],
 }
 ---
-<BaseLayout title={moto.nombre_completo + ' en Colombia · ficha y comparativa'} description={description} canonical={path} schema={schema} image={moto.imagen}
-  breadcrumbs={[{name:'Inicio',path:'/'},{name:moto.marca,path:marcaPath},{name:moto.nombre_completo,path}]}>
+<BaseLayout title={moto.nombre_completo + ' · ficha técnica en Colombia'} description={description} canonical={path} schema={schema} image={moto.imagen}
+  breadcrumbs={[{name:'Inicio',path:'/'},{name:'Marcas',path:'/marcas'},{name:moto.marca,path:marcaPath},{name:moto.nombre_completo,path}]}>
   <div class="page-wrapper"><article class="container ficha-detalle">
-    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href={marcaPath}>{moto.marca}</a> / {moto.modelo}</nav>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href="/marcas">Marcas</a> / <a href={marcaPath}>{moto.marca}</a> / <span aria-current="page">{moto.modelo}</span></nav>
     <header class:list={['ficha-header', { 'sin-foto': !moto.imagen }]}>
       {moto.imagen && (moto.imagen_credito ? <figure class="ficha-foto">
         <a class="ficha-image" href={moto.imagen_credito.origen}><img class="ficha-img" src={moto.imagen} alt={moto.nombre_completo} fetchpriority="high" /></a>
@@ -67,9 +68,9 @@ const schema = {
         </figcaption>
       </figure> : <a class="ficha-image" href={moto.imagen} aria-label={'Abrir imagen de referencia de ' + moto.nombre_completo}><img class="ficha-img" src={moto.imagen} alt={moto.nombre_completo} fetchpriority="high" /></a>)}
       <div class="ficha-header-info">
-        <p class="ficha-anio"><a href={marcaPath}>{moto.marca}</a> · {moto.tipo} · {moto.anio ? 'Modelo ' + moto.anio : 'Año modelo sin confirmar'}</p>
+        <p class="ficha-anio"><a href={marcaPath}>{moto.marca}</a> · <a href={typePath(moto.tipo)}>{moto.tipo}</a> · {moto.anio ? 'Modelo ' + moto.anio : 'Año modelo sin confirmar'}</p>
         <h1>{moto.nombre_completo}</h1>
-        {moto.actualizado && <p class="ficha-anio">Ficha revisada el <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></p>}
+        <p class="ficha-anio">Por <a href="/sobre-nosotros#redaccion">Redacción NetMotos</a>{moto.actualizado && <> · Revisada el <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></>}</p>
         <div class="ficha-highlights">
           {[[unit(moto.cilindraje,'cc'),'Cilindraje'],[unit(moto.potencia_hp,'HP'),'Potencia'],[formatCOP(moto.precio_cop),'Precio de referencia']].filter(([value]) => value).map(([value,label]) => <div class="highlight"><strong class="highlight-value">{value}</strong><span class="highlight-label">{label}</span></div>)}
         </div>
@@ -104,12 +105,12 @@ const schema = {
           <ul>{moto.fuentes?.map(s=><li><a href={s.url}>{s.nombre}</a></li>)}</ul></> :
           <p>Esta referencia procede del archivo de NetMotos. Su precio y rendimiento son orientativos. La ficha documental de esta versión está pendiente de cotejo con el fabricante.</p>}
         <p>{moto.precio_nota || 'Solicita una cotización que separe el vehículo, la matrícula, el SOAT y los accesorios.'}</p>
-        <a href="/politica-editorial">Criterios editoriales</a> · <a href="/contacto">Reportar una corrección</a>
+        <a href="/politica-editorial">Criterios editoriales</a> · <a href={'/contacto?corregir=' + encodeURIComponent(path)}>Reportar una corrección</a>
       </section>
       <AdSlot id="ficha-inline" />
     </div><aside class="ficha-sidebar">
       <div class="sidebar-card"><h2>Tu gasto mensual</h2><p>Calcula el combustible con el kilometraje de tu recorrido y el precio del galón en tu ciudad.</p><a class="btn btn-primary btn-sm" href={'/calculadora-consumo?moto='+moto.slug}>Calcular para esta moto</a></div>
-      <div class="sidebar-card"><h2>Para seguir leyendo</h2><ul>{related.map(p=><li><a href={'/blog/'+p.slug}>{p.title}</a></li>)}</ul></div>
+      <div class="sidebar-card"><h2>Para seguir leyendo</h2><ul>{related.map(p=><li><a href={'/blog/'+p.slug}>{p.title}</a></li>)}<li><a href={typePath(moto.tipo)}>Más fichas de este tipo</a></li><li><a href="/guias">Todas las guías</a></li></ul></div>
       <AdSlot id="sidebar-ficha" />
     </aside></div>
   </article></div>

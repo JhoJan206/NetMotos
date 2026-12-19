@@ -1,0 +1,22 @@
+id: "triumph-trident-660"
+slug: "triumph-trident-660"
+marca: "Triumph"
+modelo: "Trident 660"
+nombre_completo: "Triumph Trident 660"
+tipo: "Naked"
+cilindraje: 660
+motor: "Tricilíndrico en línea, refrigeración líquida, DOHC"
+alimentacion: "Inyección electrónica"
+transmision: "6 velocidades"
+potencia_hp: 79.9
+potencia_rpm: 10250
+torque_nm: 64
+torque_rpm: 6250
+actualizado: "2026-12-19"
+descripcion: "Naked tricilíndrica con diseño retro moderno, en la configuración publicada por Triumph Colombia."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Trident 660"
+    url: "https://triumphcolombia.com/motos/roadsters/nueva-trident-660/"

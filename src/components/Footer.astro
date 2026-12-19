@@ -15,6 +15,7 @@ const marcas = [...new Set(motos.map(moto => moto.data.marca))].sort((a, b) => a
     <div class="footer-col">
       <h4>Herramientas</h4>
       <a href="/fichas-tecnicas">Fichas Técnicas</a>
+      <a href="/tipos">Tipos de motos</a>
       <a href="/comparador">Comparador</a>
       <a href="/calculadora-consumo">Calculadora de Consumo</a>
     </div>
@@ -22,9 +23,11 @@ const marcas = [...new Set(motos.map(moto => moto.data.marca))].sort((a, b) => a
       <h4>Contenido</h4>
       <a href="/blog">Noticias</a>
       <a href="/guias">Guías de Compra</a>
+      <a href="/temas/lanzamientos">Lanzamientos</a>
+      <a href="/temas/normativa">Normativa</a>
     </div>
     <div class="footer-col footer-col--marcas">
-      <h4>Marcas</h4>
+      <h4><a href="/marcas">Marcas</a></h4>
       {marcas.map(marca => (
         <a href={`/marcas/${slugify(marca)}`}>{marca}</a>
       ))}

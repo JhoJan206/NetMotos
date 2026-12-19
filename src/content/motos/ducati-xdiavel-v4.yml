@@ -1,0 +1,22 @@
+id: "ducati-xdiavel-v4"
+slug: "ducati-xdiavel-v4"
+marca: "Ducati"
+modelo: "XDiavel V4"
+nombre_completo: "Ducati XDiavel V4"
+tipo: "Cruiser"
+cilindraje: 1158
+motor: "V4 Granturismo"
+potencia_hp: 168
+potencia_rpm: 10750
+torque_nm: 126
+torque_rpm: 7500
+peso_kg: 229
+base_peso: "En orden de marcha según ficha local"
+actualizado: "2026-12-19"
+descripcion: "La XDiavel V4 utiliza el V4 Granturismo de 1158 cm³ dentro de la familia cruiser."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor y régimen de par publicados"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana XDiavel V4"
+    url: "https://www.ducaticolombia.co/xdiavel-v4/"

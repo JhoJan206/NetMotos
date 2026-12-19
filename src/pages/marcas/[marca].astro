@@ -21,9 +21,9 @@ const schema = { '@context':'https://schema.org','@type':'CollectionPage',name:'
   mainEntity:{'@type':'ItemList',itemListElement:motos.map((m,i)=>({'@type':'ListItem',position:i+1,name:m.nombre_completo,url:new URL('/fichas-tecnicas/'+m.slug,Astro.site).href}))}}
 ---
 <BaseLayout title={'Motos '+marca+' en Colombia · catálogo por tipo'} description={'Explora '+motos.length+' referencias de '+marca+' por tipo, versión y cilindrada. Consulta fichas, precios de referencia y diferencias entre modelos.'} canonical={path} schema={schema}
-  breadcrumbs={[{name:'Inicio',path:'/'},{name:'Fichas técnicas',path:'/fichas-tecnicas'},{name:marca,path}]}>
+  breadcrumbs={[{name:'Inicio',path:'/'},{name:'Marcas',path:'/marcas'},{name:marca,path}]}>
   <div class="page-wrapper"><div class="container">
-    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href="/fichas-tecnicas">Fichas técnicas</a> / {marca}</nav>
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href="/marcas">Marcas</a> / <span aria-current="page">{marca}</span></nav>
     <header class="marca-portada"><h1>Motos {marca} en Colombia</h1>
       <p>{motos.length} {motos.length===1?'referencia':'referencias'} en la guía{precios.length ? ', con precios registrados desde '+formatCOP(Math.min(...precios)) : ''}. Consulta el año y la fecha de cada ficha antes de cotizar.</p>
       {marca==='CFMOTO' && <><p>Las NK llevan el motor a la vista, las SR incorporan carenado y las MT se orientan al viaje. La línea CFLITE reúne tres propuestas de 249 cc. En la gama 450 también cambia el motor según la familia.</p><a href="/blog/cfmoto-colombia-250-450-nk-sr-mt">Ver las diferencias entre CFLITE, NK, SR y MT →</a></>}

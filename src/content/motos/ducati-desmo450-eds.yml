@@ -1,0 +1,23 @@
+id: "ducati-desmo450-eds"
+slug: "ducati-desmo450-eds"
+marca: "Ducati"
+modelo: "Desmo450 EDS"
+nombre_completo: "Ducati Desmo450 EDS"
+tipo: "Enduro"
+cilindraje: 449.6
+potencia_hp: 41.4
+potencia_rpm: 6750
+torque_nm: 45
+torque_rpm: 5750
+peso_kg: 119.9
+base_peso: "En orden de marcha sin combustible"
+altura_asiento_mm: 970
+capacidad_tanque_l: 8.5
+actualizado: "2026-12-19"
+descripcion: "Modelo de enduro de competición catalogado por Ducati Colombia, no equivalente a una motocicleta de uso vial ordinario."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Cilindrada y peso con base declarada"]
+contras: ["Asiento de 970 mm","Homologación vial no confirmada"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Desmo450 EDS"
+    url: "https://www.ducaticolombia.co/ducati-desmo450-eds/"

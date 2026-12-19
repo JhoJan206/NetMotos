@@ -1,0 +1,21 @@
+id: "sym-adxtg-150"
+slug: "sym-adxtg-150"
+marca: "SYM"
+modelo: "ADXTG 150"
+nombre_completo: "SYM ADXTG 150"
+tipo: "Scooter"
+cilindraje: 150
+precio_cop: 14799000
+alimentacion: "Inyección electrónica"
+motor: "Refrigeración líquida"
+transmision: "Automática"
+abs: "Bosch en ambas ruedas"
+suspension_trasera: "Monoamortiguador"
+actualizado: "2026-12-19"
+descripcion: "La ADXTG 150 utiliza transmisión automática y frenos ABS en las dos ruedas. La ficha local no publica una cifra de potencia en su texto."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana ADXTG 150"
+    url: "https://symcolombia.co/producto/adxtg-150/"

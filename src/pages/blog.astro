@@ -12,6 +12,7 @@ const schema = {
   '@type': 'Blog',
   name: 'Noticias de Motos - NetMotos',
   description: 'Noticias, guías y artículos sobre el mundo de las motos en Colombia.',
+  blogPost: posts.map(post=>({'@type':'BlogPosting',headline:post.title,url:new URL('/blog/'+post.slug,Astro.site).href})),
 }
 ---
 
@@ -38,12 +39,13 @@ const schema = {
       <p class="listing-intro">
         Compara versiones vendidas en Colombia, consulta las fuentes de cada guía y calcula cuánto te costaría usar una moto en tus recorridos.
       </p>
+      <nav class="brand-links" aria-label="Archivos temáticos"><a href="/guias">Guías</a><a href="/temas/lanzamientos">Lanzamientos</a><a href="/temas/normativa">Normativa</a></nav>
       <nav class="blog-categories" aria-label="Filtrar artículos" id="temas" hidden>
         {['Todas', ...new Set(posts.map(p => p.category))].map((tema, i) => <button class:list={['cat-btn', { active: i === 0 }]} aria-pressed={i === 0 ? 'true' : 'false'} data-tema={tema}>{tema}</button>)}
       </nav>
       <p id="articulos-count" class="result-count" aria-live="polite">{posts.length} artículos</p>
       <div class="grid-3" id="archivo-blog">
-        {posts.map(post => <div data-categoria={post.category}><BlogCard post={post} /></div>)}
+        {posts.map(post => <div data-categoria={post.category}><BlogCard post={post} heading="h2" /></div>)}
       </div>
     </div>
   </div>
@@ -66,4 +68,6 @@ const schema = {
     })
     document.getElementById('articulos-count')!.textContent = cantidad === 1 ? '1 artículo' : cantidad + ' artículos'
   })
+  const initialTopic = new URLSearchParams(location.search).get('tema')
+  if (initialTopic) Array.from(temas.querySelectorAll<HTMLButtonElement>('button')).find(button => button.dataset.tema === initialTopic)?.click()
 </script>

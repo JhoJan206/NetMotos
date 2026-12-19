@@ -1,0 +1,21 @@
+id: "aprilia-rsv4-factory"
+slug: "aprilia-rsv4-factory"
+marca: "Aprilia"
+modelo: "RSV4 Factory"
+nombre_completo: "Aprilia RSV4 Factory"
+tipo: "Deportiva"
+cilindraje: 1099
+motor: "V4 longitudinal 65°, DOHC refrigerado por líquido"
+potencia_hp: 213.9
+potencia_rpm: 13000
+freno_delantero: "Doble disco 330 mm"
+freno_trasero: "Disco 220 mm"
+abs: "ABS en curva"
+actualizado: "2026-12-19"
+descripcion: "Versión Factory de la RSV4 con pinzas delanteras Brembo Stylema y ABS en curva; las cifras corresponden a la ficha colombiana."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Frenos identificados","ABS en curva"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana RSV4 Factory"
+    url: "https://aprilia-colombia.com/aprilia-rsv4-factory/"

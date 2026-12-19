@@ -1,0 +1,34 @@
+id: "victory-bet-adv"
+slug: "victory-bet-adv"
+marca: "Victory"
+modelo: "BET ADV"
+nombre_completo: "Victory BET ADV"
+tipo: "Scooter"
+cilindraje: 174
+anio: 2027
+motor: "Monocilíndrico 4 válvulas refrigerado por líquido"
+potencia_hp: 18.2
+potencia_rpm: 8500
+torque_nm: 17.2
+torque_rpm: 6500
+capacidad_tanque_l: 11.3
+transmision: "CVT"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina extra"
+altura_asiento_mm: 797
+peso_kg: 143.4
+base_peso: "Peso seco"
+freno_delantero: "Disco 240 mm"
+freno_trasero: "Disco 220 mm"
+suspension_delantera: "Horquilla invertida"
+suspension_trasera: "Doble amortiguador con cámara de gas"
+llanta_delantero: "110/80-14"
+llanta_trasero: "130/70-13"
+actualizado: "2026-12-19"
+descripcion: "Scooter de estilo crossover, diferente de la BET ABS en cilindrada, depósito y tamaño de ruedas."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Depósito de 11,3 litros","Inyección"]
+contras: ["Gasolina extra según fabricante"]
+fuentes:
+  - nombre: "Victory — ficha colombiana BET ADV"
+    url: "https://www.auteco.com.co/moto-victory-bet-adv-trakku/p"

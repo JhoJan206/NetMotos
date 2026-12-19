@@ -1,0 +1,15 @@
+id: "ducati-streetfighter-v4-s"
+slug: "ducati-streetfighter-v4-s"
+marca: "Ducati"
+modelo: "Streetfighter V4 S"
+nombre_completo: "Ducati Streetfighter V4 S"
+tipo: "Naked"
+cilindraje: 1103
+actualizado: "2026-12-19"
+descripcion: "Variante S de la Streetfighter V4. Las cifras de potencia del catálogo local no son uniformes, por lo que se omiten las no verificadas."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Versión S diferenciada"]
+contras: ["Datos de potencia local inconsistentes"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Streetfighter V4 S"
+    url: "https://www.ducaticolombia.co/streetfighter-v4-s/"

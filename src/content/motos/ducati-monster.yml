@@ -1,0 +1,19 @@
+id: "ducati-monster"
+slug: "ducati-monster"
+marca: "Ducati"
+modelo: "Monster"
+nombre_completo: "Ducati Monster"
+tipo: "Naked"
+cilindraje: 890
+potencia_hp: 111
+torque_nm: 91.1
+peso_kg: 175
+base_peso: "En orden de marcha sin combustible"
+actualizado: "2026-12-19"
+descripcion: "La Monster colombiana corresponde a la generación con bicilíndrico V2 de 890 cm³. No debe confundirse con la anterior Monster de 937 cm³."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Generación V2 identificada","Peso publicado con su base de medición"]
+contras: ["Precio y consumo sin confirmar"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Monster"
+    url: "https://www.ducaticolombia.co/monster/"

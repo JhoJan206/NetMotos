@@ -18,7 +18,7 @@ const destacadas = idsDestacadas
   .filter(Boolean)
 ---
 
-<BaseLayout title="Motos en Colombia · fichas técnicas y comparador" description="Compara motos por versión, precio y uso. Consulta el catálogo colombiano de CFMOTO y Victory y calcula tu gasto mensual en gasolina." canonical="/">
+<BaseLayout title="Motos en Colombia · fichas técnicas, guías y noticias" description={`Consulta ${motos.length} fichas técnicas de motocicletas en Colombia organizadas por marca y tipo, comparador, calculadora de consumo y actualidad del sector.`} canonical="/">
   <section class="portada">
     <div class="container apertura">
       <div class="apertura-copy">
@@ -37,7 +37,7 @@ const destacadas = idsDestacadas
     </div>
   </section>
   <nav class="colecciones" aria-label="Explorar catálogos"><div class="container"><strong>Catálogos por marca</strong>
-    {['CFMOTO','Victory','AKT','Yamaha','Bajaj','Honda'].map(m=><a href={'/marcas/'+m.toLowerCase()}>{m}</a>)}<a href="/fichas-tecnicas">Ver todas →</a>
+    {['CFMOTO','Victory','AKT','Yamaha','Bajaj','Honda'].map(m=><a href={'/marcas/'+m.toLowerCase()}>{m}</a>)}<a href="/marcas">Todas las marcas →</a><a href="/tipos">Por tipo</a>
   </div></nav>
 
   <section class="container section">

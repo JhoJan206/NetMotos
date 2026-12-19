@@ -1,0 +1,22 @@
+id: "ducati-scrambler-full-throttle"
+slug: "ducati-scrambler-full-throttle"
+marca: "Ducati"
+modelo: "Scrambler Full Throttle"
+nombre_completo: "Ducati Scrambler Full Throttle"
+tipo: "Clásica"
+cilindraje: 803
+potencia_hp: 71.9
+potencia_rpm: 8250
+torque_nm: 65.2
+torque_rpm: 7000
+motor: "Bicilíndrico en L, refrigerado por aire"
+alimentacion: "Inyección electrónica"
+transmision: "6 velocidades"
+actualizado: "2026-12-19"
+descripcion: "La Scrambler Full Throttle comparte el bicilíndrico de 803 cm³ de la familia Scrambler. Estética inspirada en las motos de pista plana. La potencia se convirtió de kW a hp mecánicos."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor bicilíndrico refrigerado por aire","Configuración específica de la versión"]
+contras: ["El catálogo no confirma consumo local ni inventario."]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Scrambler Full Throttle"
+    url: "https://www.ducaticolombia.co/scrambler/moto/full-throttle/"

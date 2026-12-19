@@ -1,0 +1,33 @@
+id: "victory-venom-18"
+slug: "victory-venom-18"
+marca: "Victory"
+modelo: "Venom 18"
+nombre_completo: "Victory Venom 18"
+tipo: "Naked"
+cilindraje: 199.5
+motor: "Monocilíndrico de cuatro tiempos, refrigeración por aire"
+alimentacion: "Carburador"
+encendido: "CDI"
+combustible: "Gasolina corriente"
+anio: 2026
+potencia_hp: 15.8
+potencia_rpm: 8000
+torque_nm: 15.5
+torque_rpm: 6000
+capacidad_tanque_l: 14
+transmision: "5 velocidades"
+peso_kg: 119
+base_peso: "Peso seco"
+altura_asiento_mm: 800
+freno_delantero: "Disco 256 mm"
+freno_trasero: "Disco 220 mm"
+llanta_delantero: "80/90-17"
+llanta_trasero: "130/70-17"
+actualizado: "2026-12-19"
+descripcion: "Naked de estética deportiva y bastidor tipo trellis, con motor carburado de 199,5 cm³."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Discos en ambos ejes","Depósito de 14 litros"]
+contras: ["Sistema ABS no especificado"]
+fuentes:
+  - nombre: "Victory — ficha colombiana Venom 18"
+    url: "https://www.auteco.com.co/moto-victory-venom-18-trakku/p"

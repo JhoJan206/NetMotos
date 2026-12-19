@@ -1,0 +1,25 @@
+id: "aprilia-tuono-v4-1100-rr-e4"
+slug: "aprilia-tuono-v4-1100-rr-e4"
+marca: "Aprilia"
+modelo: "Tuono V4 1100 RR E4"
+nombre_completo: "Aprilia Tuono V4 1100 RR E4"
+tipo: "Naked"
+cilindraje: 1077
+motor: "V4 longitudinal 65° DOHC, refrigeración líquida"
+potencia_hp: 173
+potencia_rpm: 11000
+torque_nm: 121
+torque_rpm: 9000
+transmision: "6 velocidades"
+arranque: "Eléctrico"
+suspension_delantera: "Invertida Sachs de 43 mm"
+actualizado: "2026-12-19"
+descripcion: "Referencia Euro 4 diferenciada de la versión Factory. Está listada en el catálogo principal del distribuidor, con ficha técnica propia de la generación anterior."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor y régimen de par publicados"]
+contras: ["Generación Euro 4","Unidades disponibles no confirmadas"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana Tuono V4 1100 RR E4"
+    url: "https://aprilia-colombia.com/wp-content/uploads/2021/01/APRILIA-TUONO-V4-1100-RR-LOS-COCHES.pdf"
+  - nombre: "Aprilia Colombia — catálogo vigente"
+    url: "https://aprilia-colombia.com/"

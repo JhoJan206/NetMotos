@@ -1,0 +1,36 @@
+id: "zontes-368m"
+slug: "zontes-368m"
+marca: "Zontes"
+modelo: "368M"
+nombre_completo: "Zontes 368M"
+tipo: "Scooter"
+cilindraje: 368
+anio: 2025
+potencia_hp: 38.2
+potencia_rpm: 7500
+torque_nm: 40
+torque_rpm: 6000
+capacidad_tanque_l: 12
+peso_kg: 175
+base_peso: "en seco"
+altura_asiento_mm: 760
+precio_cop: 24990000
+motor: "Monocilíndrico SOHC refrigerado por agua y aceite"
+transmision: "Automática"
+alimentacion: "Inyección electrónica"
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Dos amortiguadores"
+freno_delantero: "Disco de 276 mm"
+freno_trasero: "Disco de 240 mm"
+llanta_delantero: "120/70-15"
+llanta_trasero: "140/70-14"
+combustible: "Gasolina extra"
+arranque: "Eléctrico"
+actualizado: "2026-12-19"
+descripcion: "La 368M utiliza transmisión automática y ruedas de 15 y 14 pulgadas. Su capacidad de depósito es de 12 litros."
+nota_version: "El año modelo indicado es 2025, aunque sigue en el portafolio local."
+pros: ["Depósito declarado de 12 litros."]
+contras: ["El año modelo indicado es 2025, aunque sigue en el portafolio local."]
+fuentes:
+  - nombre: "Zontes — ficha colombiana 368M"
+    url: "https://www.auteco.com.co/moto-zontes-368m/p"

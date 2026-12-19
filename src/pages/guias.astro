@@ -14,6 +14,7 @@ const schema = {
   '@type': 'CollectionPage',
   name: 'Guías de Motos en Colombia',
   description: 'Artículos guía para elegir la mejor moto en Colombia según tu presupuesto y necesidades.',
+  mainEntity: { '@type':'ItemList',itemListElement:posts.map((post,index)=>({'@type':'ListItem',position:index+1,name:post.title,url:new URL('/blog/'+post.slug,Astro.site).href})) },
 }
 ---
 
@@ -47,7 +48,7 @@ const schema = {
             </div>
           ) : (
             <div class="grid-3">
-              {posts.map(post => <BlogCard post={post} />)}
+              {posts.map(post => <BlogCard post={post} heading="h2" />)}
             </div>
           )}
         </div>

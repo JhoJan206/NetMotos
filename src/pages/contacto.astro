@@ -36,7 +36,7 @@ const schema = {
       </p>
       <p style="background: var(--color-bg); border-left: 3px solid var(--color-secondary); color: var(--color-text); padding: 14px 18px; border-radius: var(--radius-sm); margin-bottom: 32px">
         Correo directo: <a href="mailto:jacomejhojan2006@gmail.com"><strong>jacomejhojan2006@gmail.com</strong></a>.
-        Respondemos en un plazo de 2 días hábiles.
+        Las consultas se revisan según su contenido y prioridad.
       </p>
       <div class="calc-form">
         <form action={FORMSPREE} method="POST">
@@ -52,7 +52,7 @@ const schema = {
             <label for="asunto">Asunto</label>
             <select id="asunto" name="asunto" required>
               <option value="">Selecciona un asunto</option>
-              <option value="error">Error en ficha técnica</option>
+              <option value="error">Corrección de una ficha o artículo</option>
               <option value="sugerencia">Sugerencia de nueva moto</option>
               <option value="colaboracion">Colaboración o contenido</option>
               <option value="publicidad">Publicidad o AdSense</option>
@@ -60,12 +60,32 @@ const schema = {
             </select>
           </div>
           <div class="calc-field">
+            <label for="referencia">Página o artículo (opcional)</label>
+            <input type="url" id="referencia" name="referencia" placeholder="https://netmotos.lat/…" />
+          </div>
+          <div class="calc-field">
             <label for="mensaje">Mensaje</label>
             <textarea id="mensaje" name="mensaje" required rows="6" placeholder="Escribe tu mensaje aquí..." style="width: 100%; padding: 10px 14px; border: 2px solid var(--color-border); border-radius: var(--radius-sm); font-family: inherit; font-size: 1rem; resize: vertical"></textarea>
           </div>
+          <p class="contact-hint">Para reportar un error, indica el dato publicado, el dato correcto y su fuente. Evita compartir documentos o datos personales innecesarios. Consulta la <a href="/privacidad">política de privacidad</a>.</p>
           <button type="submit" class="btn btn-primary">Enviar mensaje</button>
         </form>
       </div>
     </div>
   </div>
 </BaseLayout>
+
+<script>
+  const path = new URLSearchParams(window.location.search).get('corregir')
+  if (path && /^\/(blog|fichas-tecnicas)\/[a-z0-9.-]+$/.test(path)) {
+    const subject = document.querySelector<HTMLSelectElement>('#asunto')
+    const reference = document.querySelector<HTMLInputElement>('#referencia')
+    if (subject) subject.value = 'error'
+    if (reference) reference.value = new URL(path, 'https://netmotos.lat').href
+  }
+</script>
+
+<style>
+  .contact-hint { font-size: .9rem; color: var(--color-text-muted); margin: 0 0 1rem; }
+  .contact-hint a { text-decoration: underline; }
+</style>

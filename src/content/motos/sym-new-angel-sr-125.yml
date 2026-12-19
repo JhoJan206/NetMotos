@@ -1,0 +1,20 @@
+id: "sym-new-angel-sr-125"
+slug: "sym-new-angel-sr-125"
+marca: "SYM"
+modelo: "New Angel SR 125"
+nombre_completo: "SYM New Angel SR 125"
+tipo: "Semiautomática"
+cilindraje: 123
+precio_cop: 6599000
+potencia_hp: 9.8
+alimentacion: "Inyección electrónica"
+peso_kg: 98
+transmision: "Semiautomática"
+actualizado: "2026-12-19"
+descripcion: "El modelo New Angel SR está diferenciado de los scooters por su transmisión semiautomática; la cifra de cilindrada es de 123 cc."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana New Angel SR 125"
+    url: "https://symcolombia.co/producto/new-angel-125/"

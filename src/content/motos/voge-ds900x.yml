@@ -1,0 +1,27 @@
+id: "voge-ds900x"
+slug: "voge-ds900x"
+marca: "Voge"
+modelo: "DS900X"
+nombre_completo: "Voge DS900X"
+tipo: "Doble Propósito"
+cilindraje: 895
+anio: 2027
+potencia_hp: 94
+potencia_rpm: 8250
+torque_nm: 95
+torque_rpm: 6000
+capacidad_tanque_l: 17.03
+distancia_suelo_mm: 190
+motor: "Bicilíndrico DOHC de ocho válvulas"
+freno_delantero: "Doble disco Brembo ABS"
+freno_trasero: "Disco Brembo ABS"
+suspension_delantera: "Horquilla invertida KYB"
+suspension_trasera: "Monoamortiguador KYB ajustable"
+actualizado: "2026-12-19"
+descripcion: "La DS900X utiliza un bicilíndrico de 895 cc, suspensiones KYB y frenos Brembo. Su depósito se publica en galones estadounidenses y se expresa aquí en litros."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Suspensión trasera con ajuste de extensión y precarga."]
+contras: ["La fuente web no indica el peso en una base definida."]
+fuentes:
+  - nombre: "Voge — ficha colombiana DS900X"
+    url: "https://aktmotos.com/motos-akt/aventura/ds900x/"

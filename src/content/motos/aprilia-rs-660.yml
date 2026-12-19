@@ -1,0 +1,20 @@
+id: "aprilia-rs-660"
+slug: "aprilia-rs-660"
+marca: "Aprilia"
+modelo: "RS 660"
+nombre_completo: "Aprilia RS 660"
+tipo: "Deportiva"
+cilindraje: 659
+motor: "Bicilíndrico paralelo DOHC refrigerado por líquido"
+potencia_hp: 98.6
+potencia_rpm: 10500
+freno_delantero: "Doble disco 320 mm"
+freno_trasero: "Disco 220 mm"
+actualizado: "2026-12-19"
+descripcion: "Referente deportivo de 659 cm³ con doble disco delantero, según la ficha local de 100 CV."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor y frenos publicados"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana RS 660"
+    url: "https://aprilia-colombia.com/aprilia-rs-660/"

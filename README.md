@@ -11,9 +11,7 @@ NetMotos es un sitio de contenido orientado al mercado colombiano de motocicleta
 - Astro 5
 - React 19
 - TypeScript
-- Fuse.js
-- js-yaml
-- astrojs/sitemap
+- @astrojs/sitemap
 
 ## Estructura del proyecto
 
@@ -34,8 +32,11 @@ npm install      # Instalar dependencias
 npm run dev      # Servidor de desarrollo
 npm run build    # Generar sitio estático en dist/
 npm run preview  # Previsualizar el build localmente
+npm run audit:seo # Comprobar el contenido generado en dist/
 ```
 
 ## Despliegue
+
+La auditoría SEO comprueba títulos, descripciones, canonicals, metadatos sociales, datos estructurados, imágenes, destinos internos, páginas huérfanas, sitemap y fechas de revisión. Ejecutar después de cada compilación. No sustituye la comprobación de la versión publicada ni los informes de indexación de Google Search Console.
 
 El proyecto está configurado para desplegarse en Vercel: https://netmotos.lat

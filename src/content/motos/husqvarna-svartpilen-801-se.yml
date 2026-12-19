@@ -1,0 +1,19 @@
+id: "husqvarna-svartpilen-801-se"
+slug: "husqvarna-svartpilen-801-se"
+marca: "Husqvarna"
+modelo: "Svartpilen 801 SE"
+nombre_completo: "Husqvarna Svartpilen 801 SE"
+tipo: "Naked"
+cilindraje: 799
+anio: 2026
+peso_kg: 181
+base_peso: "Sin combustible"
+potencia_hp: 103.3
+actualizado: "2026-12-19"
+descripcion: "Edición SE de la Svartpilen, de estilo scrambler urbano. Los datos corresponden al catálogo localizado para Colombia."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Peso con base de medición indicada"]
+contras: ["Inventario físico nacional no confirmado"]
+fuentes:
+  - nombre: "Husqvarna — ficha colombiana Svartpilen 801 SE"
+    url: "https://www.husqvarna-motorcycles.com/es-co/models/naked/svartpilen/svartpilen-801-se2026.html"

@@ -1,0 +1,19 @@
+id: "husqvarna-vitpilen-801"
+slug: "husqvarna-vitpilen-801"
+marca: "Husqvarna"
+modelo: "Vitpilen 801"
+nombre_completo: "Husqvarna Vitpilen 801"
+tipo: "Naked"
+cilindraje: 799
+anio: 2026
+peso_kg: 180
+base_peso: "Sin combustible"
+potencia_hp: 103.3
+actualizado: "2026-12-19"
+descripcion: "Modelo de estilo roadster con motor de 799 cm³. Los datos corresponden al catálogo localizado para Colombia."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Peso con base de medición indicada"]
+contras: ["Inventario físico nacional no confirmado"]
+fuentes:
+  - nombre: "Husqvarna — ficha colombiana Vitpilen 801"
+    url: "https://www.husqvarna-motorcycles.com/es-co/models/naked/vitpilen/vitpilen-801-2026.html"

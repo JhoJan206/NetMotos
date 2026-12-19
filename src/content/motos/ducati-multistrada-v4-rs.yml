@@ -1,0 +1,21 @@
+id: "ducati-multistrada-v4-rs"
+slug: "ducati-multistrada-v4-rs"
+marca: "Ducati"
+modelo: "Multistrada V4 RS"
+nombre_completo: "Ducati Multistrada V4 RS"
+tipo: "Doble Propósito"
+cilindraje: 1103
+potencia_hp: 177.5
+potencia_rpm: 12250
+torque_nm: 118
+torque_rpm: 9500
+altura_asiento_mm: 840
+asiento_alternativo_mm: 860
+actualizado: "2026-12-19"
+descripcion: "La edición RS se distingue del resto de la gama V4 por su motor de 1103 cm³. Potencia convertida desde CV."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor diferente al Granturismo de 1158 cm³"]
+contras: ["Peso local no uniforme"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Multistrada V4 RS"
+    url: "https://www.ducaticolombia.co/multistrada-v4-rs/"

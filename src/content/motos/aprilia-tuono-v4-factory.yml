@@ -1,0 +1,21 @@
+id: "aprilia-tuono-v4-factory"
+slug: "aprilia-tuono-v4-factory"
+marca: "Aprilia"
+modelo: "Tuono V4 Factory"
+nombre_completo: "Aprilia Tuono V4 Factory"
+tipo: "Naked"
+cilindraje: 1077
+motor: "V4 longitudinal 65°, refrigeración líquida"
+potencia_hp: 173
+potencia_rpm: 11000
+freno_delantero: "Doble disco 330 mm"
+freno_trasero: "Disco 220 mm"
+abs: "ABS en curva"
+actualizado: "2026-12-19"
+descripcion: "Naked de cuatro cilindros con la configuración Factory de 1077 cm³ publicada por el distribuidor local."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["ABS en curva","Doble disco delantero"]
+contras: ["Versión exacta de inventario no confirmada"]
+fuentes:
+  - nombre: "Aprilia — ficha colombiana Tuono V4 Factory"
+    url: "https://aprilia-colombia.com/aprilia-tuono-v4-factory-2/"

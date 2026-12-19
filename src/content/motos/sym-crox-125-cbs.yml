@@ -1,0 +1,20 @@
+id: "sym-crox-125-cbs"
+slug: "sym-crox-125-cbs"
+marca: "SYM"
+modelo: "CROX 125 CBS"
+nombre_completo: "SYM CROX 125 CBS"
+tipo: "Scooter"
+cilindraje: 125
+precio_cop: 7699000
+anio: 2027
+potencia_hp: 10.05
+transmision: "Automática"
+freno_trasero: "Sistema combinado CBS"
+actualizado: "2026-12-19"
+descripcion: "Se distingue de la edición LED por la referencia específica CBS en el catálogo."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana CROX 125 CBS"
+    url: "https://symcolombia.co/producto/crox-125-cbs/"

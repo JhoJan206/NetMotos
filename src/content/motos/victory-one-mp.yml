@@ -1,0 +1,35 @@
+id: "victory-one-mp"
+slug: "victory-one-mp"
+marca: "Victory"
+modelo: "One MP"
+nombre_completo: "Victory One MP"
+tipo: "Semiautomática"
+cilindraje: 97
+anio: 2027
+motor: "Monocilíndrico 4 tiempos refrigerado por aire"
+potencia_hp: 5.9
+potencia_rpm: 7500
+torque_nm: 6.5
+torque_rpm: 5000
+abs: "CBS"
+capacidad_tanque_l: 3
+transmision: "Semiautomática de 4 velocidades"
+alimentacion: "Carburador"
+combustible: "Gasolina corriente"
+altura_asiento_mm: 750
+peso_kg: 94
+base_peso: "Peso seco"
+freno_delantero: "Disco 220 mm"
+freno_trasero: "Tambor 110 mm"
+suspension_delantera: "Telescópica hidráulica"
+suspension_trasera: "Doble amortiguador hidráulico"
+llanta_delantero: "2.50-17"
+llanta_trasero: "2.75-17"
+actualizado: "2026-12-19"
+descripcion: "Modelo semiautomático con motor de 97 cm³, cuatro marchas y CBS."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Peso seco de 94 kg","CBS"]
+contras: ["Depósito de 3 litros","Freno trasero de tambor"]
+fuentes:
+  - nombre: "Victory — ficha colombiana One MP"
+    url: "https://www.auteco.com.co/moto-victory-one-mp-trakku/p"

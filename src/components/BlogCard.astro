@@ -11,9 +11,10 @@ export interface Props {
     author?: string
     cover_image?: string
   }
+  heading?: 'h2' | 'h3'
 }
 
-const { post } = Astro.props
+const { post, heading: Heading = 'h3' } = Astro.props
 const fecha = formatDate(post.date)
 
 const CATEGORY_COLORS: Record<string, string> = {
@@ -36,7 +37,7 @@ const bgColor = CATEGORY_COLORS[post.category] || '#F0F0F0'
 <article class="blog-card">
   <a href={`/blog/${post.slug}`} class="blog-card-image" style={`background: ${bgColor}`}>
     {post.cover_image ? (
-      <img src={post.cover_image} alt={post.title} class="blog-card-img" loading="lazy" />
+      <img src={post.cover_image} alt={post.title} class="blog-card-img" loading="lazy" decoding="async" />
     ) : (
       <div class="dato-portada"><strong>{portada?.[0] || post.category}</strong>{portada && <span>{portada[1]}</span>}</div>
     )}
@@ -46,11 +47,11 @@ const bgColor = CATEGORY_COLORS[post.category] || '#F0F0F0'
       <span class={`tag tag-${post.category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')}`}>
         {post.category}
       </span>
-      <span class="blog-date">{fecha}</span>
+      <time class="blog-date" datetime={post.date}>{fecha}</time>
     </div>
-    <h3 class="blog-card-title">
+    <Heading class="blog-card-title">
       <a href={`/blog/${post.slug}`}>{post.title}</a>
-    </h3>
+    </Heading>
     <p class="blog-card-excerpt">{post.excerpt}</p>
     <div class="blog-card-footer">
       <span class="blog-author">{post.author}</span>

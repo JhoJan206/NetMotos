@@ -1,0 +1,18 @@
+id: "ducati-hypermotard-698-mono-rve"
+slug: "ducati-hypermotard-698-mono-rve"
+marca: "Ducati"
+modelo: "Hypermotard 698 Mono RVE"
+nombre_completo: "Ducati Hypermotard 698 Mono RVE"
+tipo: "Supermoto"
+cilindraje: 659
+potencia_hp: 76.4
+torque_nm: 63
+motor: "Monocilíndrico"
+actualizado: "2026-12-19"
+descripcion: "Variante de la Hypermotard de un solo cilindro, con arquitectura distinta a la Hypermotard V2. La cifra de potencia se convirtió desde CV."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Motor monocilíndrico identificado"]
+contras: ["Consumo local no publicado"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Hypermotard 698 Mono RVE"
+    url: "https://www.ducaticolombia.co/hypermotard-698-mono-rve/"

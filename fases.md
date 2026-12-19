@@ -1,5 +1,43 @@
 # Plan de fases — NetMotos.lat
 
+## Seguimiento del plan editorial vigente (19 de diciembre de 2026)
+
+| Fase | Trabajo | Estado local |
+|---|---|---|
+| 1 | Calidad y documentación del catálogo de 89 fichas | Completada, imágenes pendientes donde no hay licencia documentada |
+| 2 | Identidad y credibilidad editorial | Completada |
+| 3 | Ampliación de guías y noticias | Aplazada por decisión del propietario |
+| 4 | SEO técnico, navegación e indexabilidad | Implementada y auditada localmente |
+| 5 | Ampliación del catálogo | En curso: 92 fichas nuevas; cobertura y fotografías pendientes |
+| 6 | Auditoría integral del portal | Pendiente |
+
+La fase 4 incorpora nueve páginas de navegación, metadatos y datos estructurados actualizados, archivos temáticos, navegación por marca y tipo, enlaces por afinidad, tablas de contenido y auditoría reproducible mediante `npm run build` y `npm run audit:seo`. La comprobación de indexación en Google requiere la versión publicada y los informes de Search Console; el resultado de la auditoría local no equivale a que las páginas estén indexadas.
+
+
+### Fase 5 — cobertura documental (19-12-2026)
+
+Se agregaron 92 referencias a las 89 existentes. Esta ampliación es preliminar: una referencia listada en el catálogo colombiano no equivale a existencias físicas confirmadas. Las fichas mantienen sus fuentes locales, omiten valores sin respaldo y conservan la fecha de consulta. Las variantes de equipamiento comercial que no muestran diferencias técnicas no se duplican.
+
+| Marca | Fichas nuevas | Fuente principal / pendientes |
+|---|---:|---|
+| Ducati | 31 | https://www.ducaticolombia.co/ ; pendiente Diavel V4 RS (cilindrada no explícita en la ficha local). |
+| Aprilia | 10 | https://aprilia-colombia.com/ ; pendiente Tuono 660 Factory (el PDF enlazado describe la versión estándar). La Tuono 660 de 2022 aparece como últimas unidades. |
+| Benelli | 0 | https://www.auteco.com.co/benelli ; referencias marcadas no disponibles. |
+| Triumph | 14 | https://triumphcolombia.com/motos/ ; pendientes Trident 800 y Street Triple 765 RX, sin ficha local específica localizada. |
+| Husqvarna | 7 | https://www.husqvarna-motorcycles.com/es-co/models.html ; pendiente confirmar distribución efectiva y gama restante de competición. |
+| QJMOTOR | 0 | https://qjmotorcolombia.com/es/modelos ; preventa, entregas anunciadas desde marzo de 2027. |
+| Voge | 6 | https://aktmotos.com/motos-akt/akt-voge |
+| Zontes | 5 | https://www.auteco.com.co/zontes |
+| Kymco | 1 | https://www.auteco.com.co/kymco ; Agility Fusion identificada en catálogo vigente. |
+| SYM | 9 | https://symcolombia.co/vehiculos/ ; pendiente NH Trazer 300 por falta de cilindrada exacta; VFE 185 en preventa. |
+| Victory | 9 | https://www.auteco.com.co/victory ; se conservan las dos fichas existentes y queda pendiente comprobar toda la gama y las variantes. |
+
+Fotografías: el propietario confirmó que no posee autorización para reutilizar las imágenes oficiales. No se copiaron fotos de los distribuidores, ni se usaron imágenes de generaciones distintas. Las 92 fichas nuevas no contienen fotografía todavía; usan el diseño existente sin foto. Solo incorporar archivos con derechos compatibles con uso comercial y adaptación, transparencia real, identificación de la referencia y atribución cuando corresponda. No marcar la fase como cerrada hasta completar la cobertura, verificar las imágenes y enriquecer las fichas que aún tienen escasos datos.
+
+El plan de octubre que sigue se conserva como historial de decisiones y no representa el estado actual del catálogo ni la numeración del plan editorial vigente.
+
+---
+
 > **Objetivo:** ser aprobado en Google AdSense y construir tráfico orgánico sostenido que genere ingresos.
 >
 > **Última actualización:** 26 de octubre de 2026

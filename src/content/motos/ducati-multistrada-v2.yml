@@ -1,0 +1,21 @@
+id: "ducati-multistrada-v2"
+slug: "ducati-multistrada-v2"
+marca: "Ducati"
+modelo: "Multistrada V2"
+nombre_completo: "Ducati Multistrada V2"
+tipo: "Doble Propósito"
+cilindraje: 890
+potencia_hp: 114
+potencia_rpm: 9250
+torque_nm: 92
+torque_rpm: 8250
+altura_asiento_mm: 830
+asiento_alternativo_mm: 850
+actualizado: "2026-12-19"
+descripcion: "Multistrada de la familia V2 de 890 cm³. La altura del asiento admite la configuración alternativa indicada por la marca."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Altura de asiento configurable"]
+contras: ["Peso omitido por discrepancia entre secciones de la ficha"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Multistrada V2"
+    url: "https://www.ducaticolombia.co/multistrada-v2/"

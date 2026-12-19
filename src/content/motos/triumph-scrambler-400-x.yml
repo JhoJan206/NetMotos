@@ -1,0 +1,21 @@
+id: "triumph-scrambler-400-x"
+slug: "triumph-scrambler-400-x"
+marca: "Triumph"
+modelo: "Scrambler 400 X"
+nombre_completo: "Triumph Scrambler 400 X"
+tipo: "Doble Propósito"
+cilindraje: 398.15
+motor: "Monocilíndrico, refrigeración líquida, DOHC"
+potencia_hp: 39.4
+potencia_rpm: 8000
+torque_nm: 37.5
+torque_rpm: 6500
+alimentacion: "Inyección electrónica"
+actualizado: "2026-12-19"
+descripcion: "Estética scrambler y configuración diferenciada de la Speed 400. Ambas referencias comparten cilindrada y cifras de motor."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Scrambler 400 X"
+    url: "https://triumphcolombia.com/motos/modern-classics/scrambler-400x/"

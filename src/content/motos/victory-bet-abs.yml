@@ -1,0 +1,32 @@
+id: "victory-bet-abs"
+slug: "victory-bet-abs"
+marca: "Victory"
+modelo: "BET ABS"
+nombre_completo: "Victory BET ABS"
+tipo: "Scooter"
+cilindraje: 149.2
+motor: "Monocilíndrico SOHC 4 válvulas, refrigeración líquida"
+potencia_hp: 14.8
+potencia_rpm: 8000
+torque_nm: 14
+torque_rpm: 6750
+abs: "ABS"
+capacidad_tanque_l: 9
+transmision: "CVT"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina extra"
+altura_asiento_mm: 770
+freno_delantero: "Disco 270 mm"
+freno_trasero: "Disco 218 mm"
+suspension_delantera: "Telescópica hidráulica 33 mm"
+suspension_trasera: "Doble amortiguador, precarga ajustable"
+llanta_delantero: "100/80-14"
+llanta_trasero: "120/70-14"
+actualizado: "2026-12-19"
+descripcion: "Scooter de 149,2 cm³ con refrigeración líquida, inyección y frenos ABS."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["ABS","Asiento de 770 mm"]
+contras: ["Gasolina extra según fabricante"]
+fuentes:
+  - nombre: "Victory — ficha colombiana BET ABS"
+    url: "https://www.auteco.com.co/moto-victory-bet-abs-trakku/p"

@@ -1,0 +1,22 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro'
+import BlogCard from '@components/BlogCard.astro'
+import { getCollection } from 'astro:content'
+import { topicLabels, topicPath } from '@utils/taxonomy'
+import { slugify } from '@utils/slugify'
+export async function getStaticPaths() {
+  const all = (await getCollection('blog')).map(p=>({...p.data,slug:p.slug}))
+  return Object.entries(topicLabels).map(([category,info])=>({params:{tema:slugify(category)},props:{category,info,posts:all.filter(p=>p.category===category).sort((a,b)=>b.date.localeCompare(a.date))}})).filter(entry=>entry.props.posts.length>0)
+}
+const {category,info,posts} = Astro.props
+const path = topicPath(category)
+const schema = { '@context':'https://schema.org','@type':'CollectionPage',name:info.title,description:info.description,mainEntity:{'@type':'ItemList',itemListElement:posts.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.title,url:new URL('/blog/'+p.slug,Astro.site).href}))} }
+---
+<BaseLayout title={info.title} description={info.description} canonical={path} schema={schema} breadcrumbs={[{name:'Inicio',path:'/'},{name:'Noticias',path:'/blog'},{name:category,path}]}>
+  <div class="page-wrapper"><div class="container">
+    <nav class="breadcrumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> / <a href="/blog">Noticias</a> / <span aria-current="page">{category}</span></nav>
+    <h1>{info.title}</h1><p class="listing-intro">{info.description}</p>
+    <div class="grid-3">{posts.map(post=><BlogCard post={post} heading="h2" />)}</div>
+    <p class="directory-back"><a href="/blog">Todas las publicaciones</a> · <a href="/guias">Guías</a></p>
+  </div></div>
+</BaseLayout>

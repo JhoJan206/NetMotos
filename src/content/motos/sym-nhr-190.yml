@@ -1,0 +1,20 @@
+id: "sym-nhr-190"
+slug: "sym-nhr-190"
+marca: "SYM"
+modelo: "NHR 190"
+nombre_completo: "SYM NHR 190"
+tipo: "Doble Propósito"
+cilindraje: 183
+precio_cop: 12599000
+potencia_hp: 18.5
+alimentacion: "Inyección electrónica"
+motor: "Refrigeración líquida"
+transmision: "Mecánica de seis marchas"
+actualizado: "2026-12-19"
+descripcion: "La NHR 190 está clasificada como doble propósito en el catálogo local. Su motor de 183 cc tiene inyección y refrigeración líquida."
+nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
+pros: []
+contras: []
+fuentes:
+  - nombre: "SYM — ficha colombiana NHR 190"
+    url: "https://symcolombia.co/producto/nhr-190/"

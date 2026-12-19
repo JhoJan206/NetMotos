@@ -1,0 +1,22 @@
+id: "triumph-tiger-sport-660"
+slug: "triumph-tiger-sport-660"
+marca: "Triumph"
+modelo: "Tiger Sport 660"
+nombre_completo: "Triumph Tiger Sport 660"
+tipo: "Doble Propósito"
+cilindraje: 660
+motor: "Tricilíndrico en línea, refrigeración líquida, DOHC"
+alimentacion: "Inyección electrónica"
+transmision: "6 velocidades"
+potencia_hp: 79.9
+potencia_rpm: 10250
+torque_nm: 64
+torque_rpm: 6250
+actualizado: "2026-12-19"
+descripcion: "Modelo de turismo asfáltico con parabrisas ajustable. Datos de la ficha vigente en Colombia, con potencia convertida desde kW."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Datos de motor publicados en Colombia"]
+contras: ["Consumo local no confirmado"]
+fuentes:
+  - nombre: "Triumph — ficha colombiana Tiger Sport 660"
+    url: "https://triumphcolombia.com/motos/adventure/tiger-sport-660/"

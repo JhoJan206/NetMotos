@@ -1,0 +1,22 @@
+id: "ducati-hypermotard-v2-sp"
+slug: "ducati-hypermotard-v2-sp"
+marca: "Ducati"
+modelo: "Hypermotard V2 SP"
+nombre_completo: "Ducati Hypermotard V2 SP"
+tipo: "Supermoto"
+cilindraje: 890
+potencia_hp: 118.7
+potencia_rpm: 10750
+torque_nm: 94
+torque_rpm: 8250
+altura_asiento_mm: 880
+peso_kg: 177
+base_peso: "En orden de marcha sin combustible"
+actualizado: "2026-12-19"
+descripcion: "La familia Hypermotard V2 utiliza el motor de 890 cm³. La ficha corresponde a la variante SP."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Potencia y par con régimen declarado"]
+contras: ["Asiento alto de 880 mm"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana Hypermotard V2 SP"
+    url: "https://www.ducaticolombia.co/hypermotard-v2s/"

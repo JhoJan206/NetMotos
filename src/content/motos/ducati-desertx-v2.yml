@@ -1,0 +1,19 @@
+id: "ducati-desertx-v2"
+slug: "ducati-desertx-v2"
+marca: "Ducati"
+modelo: "DesertX V2"
+nombre_completo: "Ducati DesertX V2"
+tipo: "Doble Propósito"
+cilindraje: 890
+potencia_hp: 108.8
+potencia_rpm: 9000
+torque_nm: 92
+torque_rpm: 7000
+actualizado: "2026-12-19"
+descripcion: "La DesertX V2 corresponde al modelo de 890 cm³; se distingue de la DesertX de la generación anterior."
+nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+pros: ["Potencia y par con régimen publicado"]
+contras: ["Consumo local no disponible"]
+fuentes:
+  - nombre: "Ducati — ficha colombiana DesertX V2"
+    url: "https://www.ducaticolombia.co/desertx-v2/"
