@@ -97,26 +97,43 @@ Recursos originales de catálogo con canal alfa verificado. El propietario del p
 | cfmoto-800mt-x | https://cfmotocolombia.com/categorias_motos/motos/ (archivo 800MT-X.webp) |
 | cfmoto-700mt | https://cfmotocolombia.com/categorias_motos/motos/ (archivo Diseno-sin-titulo-18.png) |
 
+| qjmotor-cov-125 | https://qjmotorcolombia.com/es/modelos (archivo idmoto_315) |
+| qjmotor-cov-125-x | https://qjmotorcolombia.com/es/modelos (archivo idmoto_337) |
+| qjmotor-atr-200 | https://qjmotorcolombia.com/es/modelos (archivo idmoto_314) |
+| qjmotor-srk-500s | https://qjmotorcolombia.com/es/modelos (archivo idmoto_332) |
+| qjmotor-srk-450-rr | https://qjmotorcolombia.com/es/modelos (archivo idmoto_326) |
+| qjmotor-srt-600-sx | https://qjmotorcolombia.com/es/modelos (archivo idmoto_329) |
+| qjmotor-srt-800-rx | https://qjmotorcolombia.com/es/modelos (archivo idmoto_309) |
+| qjmotor-srt-500-rx | https://qjmotorcolombia.com/es/modelos (archivo idmoto_328) |
+| qjmotor-srv-300 | https://qjmotorcolombia.com/es/modelos (archivo idmoto_311) |
+| qjmotor-srv-300-a | https://qjmotorcolombia.com/es/modelos (archivo idmoto_331) |
+| benelli-leoncino-500-trail | https://auteco.vtexassets.com/arquivos/ids/334537-800-auto?aspect=true&height=auto&v=638623494334570000&width=800 |
+| benelli-leoncino-800-trail | https://auteco.vtexassets.com/arquivos/ids/220843-800-auto?aspect=true&height=auto&v=638043877084370000&width=800 |
+| benelli-trk-502 | https://auteco.vtexassets.com/arquivos/ids/1501432-800-auto?aspect=true&height=auto&v=639026267064870000&width=800 |
+| husqvarna-norden-901-expedition | https://azwecdnepstoragewebsiteuploads.azureedge.net/PHO_BIKE_90_RE_Husqvarna-travel-bikes-norden-901-expedition-2025-right-side-view-studio-image_%23SALL_%23AEPI_%23V1.png |
+| aprilia-tuono-457 | https://apriliaindia.com/images/tuono-457/tuono_457_spec_red.webp |
+| aprilia-tuono-660 | https://images.piaggio.com/aprilia/vehicles/ap6175200ebm00/ap6175200ebm01/ap6175200ebm01-01-m.png |
+| cfmoto-450cl-c-bobber | https://mojomotorcycles.s3.ap-southeast-2.amazonaws.com/articles/6/37469/9509efcf-10af-4812-9bf7-f92829f26e88.png |
+| cfmoto-450sr | https://cfimages.cfmoto.com/cfmoto/sr450srmf_f4599fbbc5.png |
+| cfmoto-cflite-250sr | https://static.wixstatic.com/media/dab146_3a4b1494f69e49e8bded1fdc1685cd90~mv2.png |
+| ducati-desmo450-eds | https://images.ctfassets.net/x7j9qwvpvr5s/3jEDT5uRS22eQMEUsmMtxc/07a88194aef5a8934a4fc23c27963329/2026-06-09-Desmo450-EDS-EU-MY27-Model-Preview-1050x650.png |
+| suzuki-gn-125 | https://www.suzuki.com.co/sites/default/files/2026-05/Image_20260529_155058_572.png |
+| victory-one-mp | https://auteco.vtexassets.com/arquivos/ids/1503610/moto_victory_onemp_negro_rojo_2025_foto01.png.png?v=639040244203900000 |
+| cfmoto-cflite-250nk | https://static.wixstatic.com/media/cbeda3_91cf21a14a6b4959b1fd664d86659b3d~mv2.png |
+| yamaha-ybr-125 | https://images.ctfassets.net/8zlbnewncp6f/6hhvClqQAnFRzdH6V6OOwX/c9aff9787428db9ce1e4c98b882d42cf/YAMAHA_YBRZ-PORTADA-Galgo_Colombia.png |
+| aprilia-tuareg-rally | https://storeusa.aprilia.com/img/slides/Aprilia_Tuareg-Rally_Lat-dx.png |
+| triumph-tiger-900-alpine-edition | https://production.autoforce.com/uploads/version/profile_image/14281/model_main_webp_comprar-snowdonia-white-graphic-black-aegean-blue_74816e4cd2.png.webp |
+| cfmoto-300sr | https://solucionessobreruedas.mx/cfm_assets/images/productos/300sr-sport-2026/color1.webp |
+| benelli-tnt-25n | https://cdn.keeway.com/benelli-3-0/media/1816/conversions/2560x2180-%2810%29-md.png |
+| aprilia-rs-660 | https://images.piaggio.com/aprilia/vehicles/ap6115200ebm00/ap6115200ebm02/ap6115200ebm02-01.png |
+| aprilia-tuono-v4-1100-rr-e4 | https://cdn.motochecker.at/motorrad/aprilia-tuono-v4-1100-rr-0.png |
+| cfmoto-800nk-high | https://cfmoto.oss-cn-hangzhou.aliyuncs.com/tmp/upload/image/20240424/CL/800NK_CL_2.png |
+
 ## Fichas pendientes de imagen
 
-No se incorporaron fotografías opacas, collages, imágenes con otra referencia o archivos cuya denominación sugiere generación artificial. Pendientes al 19 de diciembre de 2026:
+Pendientes al 19 de diciembre de 2026: dos referencias de las que solo se localizaron fotos opacas, fondos parcialmente transparentes o composiciones no aptas para el catálogo.
 
-- aprilia-rs-660
-- aprilia-tuareg-rally
-- aprilia-tuono-457
-- aprilia-tuono-660
-- aprilia-tuono-v4-1100-rr-e4
 - aprilia-tuono-v4-factory
-- cfmoto-300sr
-- cfmoto-450cl-c-bobber
-- cfmoto-450sr
-- cfmoto-800nk-high
-- cfmoto-cflite-250nk
-- cfmoto-cflite-250sr
-- ducati-desmo450-eds
 - husqvarna-fs-450
-- husqvarna-norden-901-expedition
-- suzuki-gn-125
-- triumph-tiger-900-alpine-edition
-- victory-one-mp
-- yamaha-ybr-125
+
+Las 14 fichas nuevas tienen imagen original con transparencia comprobada. Las referencias del catálogo colombiano se complementaron con imágenes de la misma versión en otros mercados cuando no se halló un archivo transparente local; las fuentes están en la tabla.

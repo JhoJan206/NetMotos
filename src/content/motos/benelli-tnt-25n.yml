@@ -1,0 +1,37 @@
+id: "benelli-tnt-25n"
+slug: "benelli-tnt-25n"
+marca: "Benelli"
+modelo: "TNT 25N"
+nombre_completo: "Benelli TNT 25N"
+tipo: "Naked"
+disponibilidad: "No disponible"
+cilindraje: 249
+potencia_hp: 25.8
+potencia_rpm: 9250
+torque_nm: 21.1
+torque_rpm: 8000
+peso_kg: 146
+base_peso: "En seco"
+capacidad_tanque_l: 13.5
+altura_asiento_mm: 760
+suspension_delantera: "Barras invertidas de 41 mm y 120 mm de recorrido"
+suspension_trasera: "Monoshock de 51mm de recorrido, ajustable en precarga"
+freno_delantero: "Disco flotante de 280 mm con mordaza de 4 pistones"
+freno_trasero: "Disco de 240 mm"
+llanta_delantero: "110/70-17"
+llanta_trasero: "150/60-17"
+transmision: "Mecánica 6 velocidades"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica"
+motor: "Monocilíndrico 4 tiempos 4 válvulas DOHC"
+encendido: "TCI"
+combustible: "Gasolina extra"
+actualizado: "2026-12-19"
+descripcion: "Referencia naked de Benelli, con motor de 249 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Auteco Colombia señala esta referencia como no disponible al 19 de diciembre de 2026. Su inclusión es informativa."
+pros: ["Inyección electrónica","Mecánica 6 velocidades"]
+contras: ["Sin disponibilidad confirmada en el país"]
+fuentes:
+  - nombre: "Benelli - ficha oficial colombiana"
+    url: "https://www.auteco.com.co/moto-benelli-tnt-25n/p"
+imagen: "/images/motos/benelli-tnt-25n.png"

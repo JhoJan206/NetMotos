@@ -1,0 +1,37 @@
+id: "qjmotor-srv-300-a"
+slug: "qjmotor-srv-300-a"
+marca: "QJMOTOR"
+modelo: "SRV 300 A"
+nombre_completo: "QJMOTOR SRV 300 A"
+tipo: "Cruiser"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 296
+potencia_hp: 30.3
+potencia_rpm: 9000
+torque_nm: 26
+torque_rpm: 5000
+peso_kg: 155
+base_peso: "En seco"
+capacidad_tanque_l: 13.5
+altura_asiento_mm: 700
+suspension_delantera: "Horquilla telescópica invertida"
+suspension_trasera: "Horquilla telescopica con amortiguación de aceite"
+freno_delantero: "Disco de 280 mm ABS"
+freno_trasero: "Disco de 240 mm ABS"
+llanta_delantero: "120/80/R16"
+llanta_trasero: "150/80/R15"
+transmision: "Automático por correa"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica (EFI)"
+motor: "Refrigeración líquida"
+abs: "Doble canal (ambos frenos con ABS según la ficha)"
+actualizado: "2026-12-19"
+descripcion: "Referencia cruiser de QJMOTOR, con motor de 296 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección electrónica (EFI)","Automático por correa"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/srv-300-a-331"
+imagen: "/images/motos/qjmotor-srv-300-a.png"

@@ -1,0 +1,37 @@
+id: "qjmotor-cov-125"
+slug: "qjmotor-cov-125"
+marca: "QJMOTOR"
+modelo: "COV 125"
+nombre_completo: "QJMOTOR COV 125"
+tipo: "Doble Propósito"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 124.8
+potencia_hp: 14.7
+potencia_rpm: 9500
+torque_nm: 12.1
+torque_rpm: 7500
+peso_kg: 115
+base_peso: "En seco"
+capacidad_tanque_l: 8
+altura_asiento_mm: 885
+suspension_delantera: "Horquilla invertida"
+suspension_trasera: "Monoamortiguador con brazo oscilante"
+freno_delantero: "Disco 320 mm con ABS"
+freno_trasero: "Disco 220 mm con ABS"
+llanta_delantero: "100/80/R17"
+llanta_trasero: "130/70/R17"
+transmision: "Manual de 6 velocidades"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica (EFI)"
+motor: "Refrigeración líquido"
+abs: "Doble canal (ambos frenos con ABS según la ficha)"
+actualizado: "2026-12-19"
+descripcion: "Referencia doble propósito de QJMOTOR, con motor de 124.8 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección electrónica (EFI)","Manual de 6 velocidades"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/cov-125-315"
+imagen: "/images/motos/qjmotor-cov-125.png"

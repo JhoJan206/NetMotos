@@ -1,0 +1,36 @@
+id: "qjmotor-srt-500-rx"
+slug: "qjmotor-srt-500-rx"
+marca: "QJMOTOR"
+modelo: "SRT 500 RX"
+nombre_completo: "QJMOTOR SRT 500 RX"
+tipo: "Doble Propósito"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 449.5
+potencia_hp: 46.9
+potencia_rpm: 9500
+torque_nm: 41
+torque_rpm: 8000
+peso_kg: 184
+base_peso: "En seco"
+capacidad_tanque_l: 18
+altura_asiento_mm: 835
+suspension_delantera: "Horquilla Telescópico Invertida"
+suspension_trasera: "Monoamortiguador central"
+freno_delantero: "DISCO de 320 mm"
+freno_trasero: "DISCO 240 mm"
+llanta_delantero: "90/90/R21"
+llanta_trasero: "140/70/R18"
+transmision: "Mecánica"
+arranque: "Eléctrico"
+alimentacion: "Inyección Electrónica (EFI)"
+motor: "Refrigeración líquido"
+actualizado: "2026-12-19"
+descripcion: "Referencia doble propósito de QJMOTOR, con motor de 449.5 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección Electrónica (EFI)","Mecánica"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/srt500rx-328"
+imagen: "/images/motos/qjmotor-srt-500-rx.png"

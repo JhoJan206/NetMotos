@@ -1,0 +1,37 @@
+id: "qjmotor-srt-600-sx"
+slug: "qjmotor-srt-600-sx"
+marca: "QJMOTOR"
+modelo: "SRT 600 SX"
+nombre_completo: "QJMOTOR SRT 600 SX"
+tipo: "Doble Propósito"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 554
+potencia_hp: 55.2
+potencia_rpm: 8250
+torque_nm: 54
+torque_rpm: 5500
+peso_kg: 206
+base_peso: "En seco"
+capacidad_tanque_l: 20.5
+altura_asiento_mm: 845
+suspension_delantera: "telescópica invertida"
+suspension_trasera: "Mono amortiguador"
+freno_delantero: "Doble disco 320 mm ABS"
+freno_trasero: "Disco 260 mm ABS"
+llanta_delantero: "110/80/R19"
+llanta_trasero: "150/70/R17"
+transmision: "Mecanica"
+arranque: "Electrico"
+alimentacion: "Inyección Electronica"
+motor: "Refrigeración liquido"
+abs: "Doble canal (ambos frenos con ABS según la ficha)"
+actualizado: "2026-12-19"
+descripcion: "Referencia doble propósito de QJMOTOR, con motor de 554 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección Electronica","Mecanica"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/srt-600-sx-329"
+imagen: "/images/motos/qjmotor-srt-600-sx.png"

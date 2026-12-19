@@ -8,7 +8,7 @@
 | 2 | Identidad y credibilidad editorial | Completada |
 | 3 | Ampliación de guías y noticias | Aplazada por decisión del propietario |
 | 4 | SEO técnico, navegación e indexabilidad | Implementada y auditada localmente |
-| 5 | Ampliación del catálogo | En curso: 92 fichas nuevas; 162 de 181 fichas con imagen, cobertura y 19 fotos pendientes |
+| 5 | Ampliación del catálogo | En curso: 106 fichas nuevas; 193 de 195 fichas con imagen, cobertura y 2 fotos pendientes |
 | 6 | Auditoría integral del portal | Pendiente |
 
 La fase 4 incorpora nueve páginas de navegación, metadatos y datos estructurados actualizados, archivos temáticos, navegación por marca y tipo, enlaces por afinidad, tablas de contenido y auditoría reproducible mediante `npm run build` y `npm run audit:seo`. La comprobación de indexación en Google requiere la versión publicada y los informes de Search Console; el resultado de la auditoría local no equivale a que las páginas estén indexadas.
@@ -16,23 +16,23 @@ La fase 4 incorpora nueve páginas de navegación, metadatos y datos estructurad
 
 ### Fase 5 — cobertura documental (19-12-2026)
 
-Se agregaron 92 referencias a las 89 existentes. Esta ampliación es preliminar: una referencia listada en el catálogo colombiano no equivale a existencias físicas confirmadas. Las fichas mantienen sus fuentes locales, omiten valores sin respaldo y conservan la fecha de consulta. Las variantes de equipamiento comercial que no muestran diferencias técnicas no se duplican.
+Se agregaron 106 referencias a las 89 existentes. Esta ampliación es preliminar: una referencia listada en el catálogo colombiano no equivale a existencias físicas confirmadas. Las fichas mantienen sus fuentes locales, omiten valores sin respaldo y conservan la fecha de consulta. Las variantes de equipamiento comercial que no muestran diferencias técnicas no se duplican.
 
 | Marca | Fichas nuevas | Fuente principal / pendientes |
 |---|---:|---|
 | Ducati | 31 | https://www.ducaticolombia.co/ ; pendiente Diavel V4 RS (cilindrada no explícita en la ficha local). |
 | Aprilia | 10 | https://aprilia-colombia.com/ ; pendiente Tuono 660 Factory (el PDF enlazado describe la versión estándar). La Tuono 660 de 2022 aparece como últimas unidades. |
-| Benelli | 0 | https://www.auteco.com.co/benelli ; referencias marcadas no disponibles. |
+| Benelli | 4 | https://www.auteco.com.co/benelli ; referencias marcadas no disponibles. |
 | Triumph | 14 | https://triumphcolombia.com/motos/ ; pendientes Trident 800 y Street Triple 765 RX, sin ficha local específica localizada. |
 | Husqvarna | 7 | https://www.husqvarna-motorcycles.com/es-co/models.html ; pendiente confirmar distribución efectiva y gama restante de competición. |
-| QJMOTOR | 0 | https://qjmotorcolombia.com/es/modelos ; preventa, entregas anunciadas desde marzo de 2027. |
+| QJMOTOR | 10 | https://qjmotorcolombia.com/es/modelos ; preventa, entregas anunciadas desde marzo de 2027. |
 | Voge | 6 | https://aktmotos.com/motos-akt/akt-voge |
 | Zontes | 5 | https://www.auteco.com.co/zontes |
 | Kymco | 1 | https://www.auteco.com.co/kymco ; Agility Fusion identificada en catálogo vigente. |
 | SYM | 9 | https://symcolombia.co/vehiculos/ ; pendiente NH Trazer 300 por falta de cilindrada exacta; VFE 185 en preventa. |
 | Victory | 9 | https://www.auteco.com.co/victory ; se conservan las dos fichas existentes y queda pendiente comprobar toda la gama y las variantes. |
 
-Fotografías (19 de diciembre de 2026): el propietario declaró tener derechos completos para reutilizar las imágenes originalmente transparentes. Se incorporaron 92 archivos originales de catálogos colombianos, sin edición del fondo, y se conservaron las fotos anteriores. Hay 162 de 181 fichas con imagen; quedan 19 sin una foto transparente y fiel al modelo confirmada. Las fuentes de los archivos incorporados y las fichas pendientes constan en `imagenes-fase5.md`. No marcar esta fase como cerrada hasta completar la cobertura y verificar las fichas con datos escasos.
+Fotografías (19 de diciembre de 2026): el propietario declaró tener derechos completos para reutilizar las imágenes originalmente transparentes. Se incorporaron 123 archivos originales de catálogos colombianos y de otras fuentes de la misma referencia, sin edición del fondo, y se conservaron las fotos anteriores. Hay 193 de 195 fichas con imagen; quedan 2 sin una foto transparente y fiel al modelo confirmada. Las fuentes de los archivos incorporados y las fichas pendientes constan en `imagenes-fase5.md`. No marcar esta fase como cerrada hasta completar la cobertura y verificar las fichas con datos escasos.
 
 El plan de octubre que sigue se conserva como historial de decisiones y no representa el estado actual del catálogo ni la numeración del plan editorial vigente.
 

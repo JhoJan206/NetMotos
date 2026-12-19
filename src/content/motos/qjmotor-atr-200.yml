@@ -1,0 +1,36 @@
+id: "qjmotor-atr-200"
+slug: "qjmotor-atr-200"
+marca: "QJMOTOR"
+modelo: "ATR 200"
+nombre_completo: "QJMOTOR ATR 200"
+tipo: "Scooter"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 175
+potencia_hp: 17.4
+potencia_rpm: 8500
+torque_nm: 15.2
+torque_rpm: 6500
+peso_kg: 133
+base_peso: "En seco"
+altura_asiento_mm: 780
+suspension_delantera: "Horquilla telescópica"
+suspension_trasera: "Amortiguador hidráulico telescópico"
+freno_delantero: "Disco con ABS 240 mm"
+freno_trasero: "Disco con ABS 220 mm"
+llanta_delantero: "110/80/R14"
+llanta_trasero: "130/70/R13"
+transmision: "Automática por banda (CVT)"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica (EFI)"
+motor: "Refrigeración líquida"
+abs: "Doble canal (ambos frenos con ABS según la ficha)"
+actualizado: "2026-12-19"
+descripcion: "Referencia scooter de QJMOTOR, con motor de 175 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata. La ficha oficial indica dos capacidades distintas del tanque (8 y 8,5 L), sin confirmación de cuál corresponde a la versión local."
+pros: ["Inyección electrónica (EFI)","Automática por banda (CVT)"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/atr-200-314"
+imagen: "/images/motos/qjmotor-atr-200.png"

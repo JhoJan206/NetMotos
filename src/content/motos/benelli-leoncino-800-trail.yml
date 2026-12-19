@@ -1,0 +1,37 @@
+id: "benelli-leoncino-800-trail"
+slug: "benelli-leoncino-800-trail"
+marca: "Benelli"
+modelo: "Leoncino 800 Trail"
+nombre_completo: "Benelli Leoncino 800 Trail"
+tipo: "Clásica"
+disponibilidad: "No disponible"
+cilindraje: 754
+potencia_hp: 76.2
+potencia_rpm: 8500
+torque_nm: 67
+torque_rpm: 6500
+peso_kg: 212
+base_peso: "En seco"
+capacidad_tanque_l: 15
+altura_asiento_mm: 800
+suspension_delantera: "Telescópica hidráulica invertida /Recorrido 140 mm"
+suspension_trasera: "Monoshock de 48 mm de recorrido"
+freno_delantero: "Doble disco flotante de 320 mm"
+freno_trasero: "Disco de 260 mm"
+llanta_delantero: "120/70-19"
+llanta_trasero: "180/55 -17"
+transmision: "Mecánica 6 velocidades"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica"
+motor: "4T, Bicilíndrico, 8 válvulas DOHC"
+encendido: "TCI"
+combustible: "Gasolina extra"
+actualizado: "2026-12-19"
+descripcion: "Referencia clásica de Benelli, con motor de 754 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Auteco Colombia señala esta referencia como no disponible al 19 de diciembre de 2026. Su inclusión es informativa."
+pros: ["Inyección electrónica","Mecánica 6 velocidades"]
+contras: ["Sin disponibilidad confirmada en el país"]
+fuentes:
+  - nombre: "Benelli - ficha oficial colombiana"
+    url: "https://www.auteco.com.co/moto-benelli-leoncino-800-trail/p"
+imagen: "/images/motos/benelli-leoncino-800-trail.png"

@@ -1,0 +1,26 @@
+id: "qjmotor-srk-500s"
+slug: "qjmotor-srk-500s"
+marca: "QJMOTOR"
+modelo: "SRK 500S"
+nombre_completo: "QJMOTOR SRK 500S"
+tipo: "Naked"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 450
+potencia_hp: 46.9
+potencia_rpm: 9500
+torque_nm: 41
+torque_rpm: 6750
+transmision: "Mecánica de seis velocidades, cadena"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica EFI"
+motor: "Refrigeración líquida"
+actualizado: "2026-12-19"
+descripcion: "Referencia naked de QJMOTOR, con motor de 450 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección electrónica EFI","Mecánica de seis velocidades, cadena"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/srk-500s-332"
+imagen: "/images/motos/qjmotor-srk-500s.png"

@@ -47,6 +47,7 @@ const motos = defineCollection({
     llanta_delantero: z.string().optional(),
     llanta_trasero: z.string().optional(),
     precio_cop: z.number().optional(),
+    disponibilidad: z.enum(['No disponible', 'Preventa', 'Disponible']).optional(),
     imagen: z.string().optional(),
     imagen_credito: z.object({
       autor: z.string(),

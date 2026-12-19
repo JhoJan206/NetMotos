@@ -1,0 +1,37 @@
+id: "benelli-leoncino-500-trail"
+slug: "benelli-leoncino-500-trail"
+marca: "Benelli"
+modelo: "Leoncino 500 Trail"
+nombre_completo: "Benelli Leoncino 500 Trail"
+tipo: "Clásica"
+disponibilidad: "No disponible"
+cilindraje: 500
+potencia_hp: 47.6
+potencia_rpm: 8500
+torque_nm: 46
+torque_rpm: 6000
+peso_kg: 198
+base_peso: "En seco"
+capacidad_tanque_l: 12.7
+altura_asiento_mm: 815
+suspension_delantera: "Barras invertidas de 50 mm y 135 mm de recorrido"
+suspension_trasera: "Monoshock de 138 mm de recorrido"
+freno_delantero: "Doble disco lobulado flotante de 320 mm con mordaza de 2 pistones"
+freno_trasero: "Disco lobulado de 260 mm con mordaza de un pistón"
+llanta_delantero: "110/80 R19 M/C"
+llanta_trasero: "150/70 R17 M/C"
+transmision: "Mecánica 6 velocidades"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica"
+motor: "Bicilíndrico, 4 tiempos, 8 válvulas DOHC"
+encendido: "TCI"
+combustible: "Gasolina extra"
+actualizado: "2026-12-19"
+descripcion: "Referencia clásica de Benelli, con motor de 500 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Auteco Colombia señala esta referencia como no disponible al 19 de diciembre de 2026. Su inclusión es informativa."
+pros: ["Inyección electrónica","Mecánica 6 velocidades"]
+contras: ["Sin disponibilidad confirmada en el país"]
+fuentes:
+  - nombre: "Benelli - ficha oficial colombiana"
+    url: "https://www.auteco.com.co/moto-benelli-leoncino-500-trail/p"
+imagen: "/images/motos/benelli-leoncino-500-trail.png"

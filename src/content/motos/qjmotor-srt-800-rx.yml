@@ -1,0 +1,37 @@
+id: "qjmotor-srt-800-rx"
+slug: "qjmotor-srt-800-rx"
+marca: "QJMOTOR"
+modelo: "SRT 800 RX"
+nombre_completo: "QJMOTOR SRT 800 RX"
+tipo: "Doble Propósito"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 799
+potencia_hp: 93.8
+potencia_rpm: 9000
+torque_nm: 87
+torque_rpm: 6750
+peso_kg: 196
+base_peso: "En seco"
+capacidad_tanque_l: 21
+altura_asiento_mm: 830
+suspension_delantera: "Horquilla invertida"
+suspension_trasera: "Monoamortiguador ajustable"
+freno_delantero: "Doble disco de 320mm ABS"
+freno_trasero: "Disco de 260 mm ABS"
+llanta_delantero: "90/90/R21"
+llanta_trasero: "150/70/R18"
+transmision: "Mecánica de 6 velocidades, transmisión final por cadena"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica (EFI)"
+motor: "Refrigeración líquida"
+abs: "Doble canal (ambos frenos con ABS según la ficha)"
+actualizado: "2026-12-19"
+descripcion: "Referencia doble propósito de QJMOTOR, con motor de 799 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección electrónica (EFI)","Mecánica de 6 velocidades, transmisión final por cadena"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/srt-800-rx-309"
+imagen: "/images/motos/qjmotor-srt-800-rx.png"

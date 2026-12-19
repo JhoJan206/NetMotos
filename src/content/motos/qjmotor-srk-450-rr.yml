@@ -1,0 +1,37 @@
+id: "qjmotor-srk-450-rr"
+slug: "qjmotor-srk-450-rr"
+marca: "QJMOTOR"
+modelo: "SRK 450 RR"
+nombre_completo: "QJMOTOR SRK 450 RR"
+tipo: "Deportiva"
+disponibilidad: "Preventa"
+anio: 2027
+cilindraje: 421
+potencia_hp: 76.4
+potencia_rpm: 14000
+torque_nm: 39
+torque_rpm: 13000
+peso_kg: 176
+base_peso: "En seco"
+capacidad_tanque_l: 16.5
+altura_asiento_mm: 795
+suspension_delantera: "Horquilla invertida telescópica"
+suspension_trasera: "Amortiguación hidráulica con muelle helicoidal telescópio"
+freno_delantero: "Disco 300 mm ABS hidráulico"
+freno_trasero: "Disco 240 mm ABS hidráulico"
+llanta_delantero: "120/70/R17"
+llanta_trasero: "160/60/R17"
+transmision: "Mecánica"
+arranque: "ELECTRICO"
+alimentacion: "Inyección electrónica EFI"
+motor: "Refrigeración liquido"
+abs: "Doble canal (ambos frenos con ABS según la ficha)"
+actualizado: "2026-12-19"
+descripcion: "Referencia deportiva de QJMOTOR, con motor de 421 cc, consignada en el catálogo oficial colombiano."
+nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
+pros: ["Inyección electrónica EFI","Mecánica"]
+contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+fuentes:
+  - nombre: "QJMOTOR - ficha oficial colombiana"
+    url: "https://qjmotorcolombia.com/es/modelos/srk-450-rr-326"
+imagen: "/images/motos/qjmotor-srk-450-rr.png"

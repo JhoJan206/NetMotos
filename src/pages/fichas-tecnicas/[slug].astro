@@ -70,6 +70,7 @@ const schema = {
       <div class="ficha-header-info">
         <p class="ficha-anio"><a href={marcaPath}>{moto.marca}</a> · <a href={typePath(moto.tipo)}>{moto.tipo}</a> · {moto.anio ? 'Modelo ' + moto.anio : 'Año modelo sin confirmar'}</p>
         <h1>{moto.nombre_completo}</h1>
+        {moto.disponibilidad && <p class="ficha-nota">Disponibilidad en Colombia: {moto.disponibilidad}</p>}
         <p class="ficha-anio">Por <a href="/sobre-nosotros#redaccion">Redacción NetMotos</a>{moto.actualizado && <> · Revisada el <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></>}</p>
         <div class="ficha-highlights">
           {[[unit(moto.cilindraje,'cc'),'Cilindraje'],[unit(moto.potencia_hp,'HP'),'Potencia'],[formatCOP(moto.precio_cop),'Precio de referencia']].filter(([value]) => value).map(([value,label]) => <div class="highlight"><strong class="highlight-value">{value}</strong><span class="highlight-label">{label}</span></div>)}
