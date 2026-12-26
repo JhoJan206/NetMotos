@@ -8,13 +8,28 @@ cilindraje: 660
 motor: "Tricilíndrico en línea, refrigeración líquida, DOHC"
 alimentacion: "Inyección electrónica"
 transmision: "6 velocidades"
-potencia_hp: 79.9
-potencia_rpm: 10250
-torque_nm: 64
-torque_rpm: 6250
-actualizado: "2026-12-19"
+potencia_hp: 93.87
+potencia_rpm: 11250
+torque_nm: 68
+torque_rpm: 8250
+capacidad_tanque_l: 18.6
+altura_asiento_mm: 835
+distancia_entre_ejes_mm: 1418
+llanta_delantero: "120/70 R17"
+llanta_trasero: "180/55 R17"
+suspension_delantera: "Horquilla invertida Showa de 41 mm"
+suspension_trasera: "Monoamortiguador Showa con precarga remota"
+recorrido_delantero_mm: 150
+recorrido_trasero_mm: 150
+freno_delantero: "Doble disco 310 mm Nissin"
+freno_trasero: "Disco de 255 mm"
+abs: "ABS optimizado para curvas"
+compresion: "12:1"
+peso_kg: 211
+base_peso: "En orden de marcha, ficha colombiana"
+actualizado: "2026-12-26"
 descripcion: "Modelo de turismo asfáltico con parabrisas ajustable. Datos de la ficha vigente en Colombia, con potencia convertida desde kW."
-nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+nota_version: "Se utilizan las especificaciones de la generación actual del catálogo colombiano (70 kW). La imagen es referencial; no acredita el año de una unidad."
 pros: ["Datos de motor publicados en Colombia"]
 contras: ["Consumo local no confirmado"]
 fuentes:

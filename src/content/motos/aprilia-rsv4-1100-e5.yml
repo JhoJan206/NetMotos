@@ -8,7 +8,25 @@ cilindraje: 1099
 motor: "Cuatro cilindros en V"
 potencia_hp: 213.9
 potencia_rpm: 13000
-actualizado: "2026-12-19"
+torque_nm: 125
+torque_rpm: 10500
+alimentacion: "Inyección electrónica con doble inyector por cilindro"
+transmision: "6 velocidades"
+capacidad_tanque_l: 17.8
+peso_kg: 202
+base_peso: "En orden de marcha con líquidos (ficha estadounidense 2021)"
+altura_asiento_mm: 851
+suspension_delantera: "Sachs 43 mm regulable"
+suspension_trasera: "Monoamortiguador Sachs regulable"
+recorrido_delantero_mm: 127
+recorrido_trasero_mm: 130
+freno_delantero: "Doble disco 330 mm Brembo Stylema"
+freno_trasero: "Disco de 220 mm"
+abs: "Bosch en curva"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "200/55 ZR17"
+alcance_tecnico: "Datos complementarios de documentación oficial de otro mercado; verificar el año y el equipamiento de la unidad colombiana."
+actualizado: "2026-12-26"
 descripcion: "Deportiva carenada con motor de 1099 cm³; se identifica como referencia E5 conforme al listado colombiano."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Cilindrada y potencia publicadas"]
@@ -16,4 +34,6 @@ contras: ["Disponibilidad específica y consumo no confirmados"]
 fuentes:
   - nombre: "Aprilia — ficha colombiana RSV4 1100 E5"
     url: "https://aprilia-colombia.com/aprilia-rsv4-1100/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://storeusa.aprilia.com/files/technical/rsv4_1100_my21.pdf#page=1"
 imagen: "/images/motos/aprilia-rsv4-1100-e5.png"

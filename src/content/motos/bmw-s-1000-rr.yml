@@ -1,0 +1,40 @@
+id: "bmw-s-1000-rr"
+slug: "bmw-s-1000-rr"
+marca: "BMW"
+modelo: "S 1000 RR"
+nombre_completo: "BMW S 1000 RR"
+tipo: "Deportiva"
+anio: 2027
+cilindraje: 999
+potencia_hp: 206.52
+potencia_rpm: 13750
+torque_nm: 113
+torque_rpm: 11000
+motor: "Cuatro cilindros en línea, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 16.5
+consumo_km_l: 15.63
+consumo_nota: "Conversión de 6,4 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 198
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "Horquilla invertida de 45 mm"
+freno_delantero: "Dos discos de 320 mm"
+freno_trasero: "Disco de 220 mm"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+abs: "BMW Motorrad ABS"
+precio_cop: 115990000
+precio_nota: "Valor publicado para la versión Pure (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 832 mm - 858 mm."
+descripcion: "Superdeportiva de cuatro cilindros con chasis de aluminio y distribución variable ShiftCam."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/sport/s1000rr/technicaldata.html"
+imagen: "/images/motos/bmw-s-1000-rr.png"

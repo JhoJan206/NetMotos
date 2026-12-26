@@ -12,7 +12,17 @@ torque_nm: 70
 torque_rpm: 6500
 transmision: "6 velocidades"
 suspension_delantera: "Kayaba regulable de 43 mm, recorrido 240 mm"
-actualizado: "2026-12-19"
+capacidad_tanque_l: 18
+peso_kg: 199
+base_peso: "En orden de marcha, depósito al menos al 90 %"
+altura_asiento_mm: 913
+suspension_trasera: "Monoamortiguador Kayaba regulable específico Rally"
+recorrido_delantero_mm: 240
+recorrido_trasero_mm: 240
+freno_delantero: "Doble disco 300 mm Brembo"
+freno_trasero: "Disco 260 mm Brembo"
+abs: "Doble canal"
+actualizado: "2026-12-26"
 descripcion: "Modelo de la gama Tuareg con motor común de 659 cm³. Calibración de suspensión diferenciada para la versión Rally."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor identificado en documentación colombiana"]

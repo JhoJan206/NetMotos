@@ -23,10 +23,14 @@ combustible: "Gasolina corriente sin plomo, según manual"
 distancia_suelo_mm: 178
 suspension_delantera: "Horquilla telescópica hidráulica"
 suspension_trasera: "Monoamortiguador Nitrox"
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "La NS125 usa carburador, cinco marchas y un tanque de 12 litros. Si una publicación la describe como N125 FI, verifica la referencia antes de comparar. El manual de esta unidad señala arranque eléctrico y de pedal."
 pros: []
 contras: []
+precio_cop: 8799000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://grupouma.com/colombia/motos/"
   - nombre: "Grupo UMA Colombia · documentación técnica"
     url: "https://grupouma.com/colombia/wp-content/uploads/sites/2/2026/04/MU-PULSAR-NS-125-2026.pdf#page=10"

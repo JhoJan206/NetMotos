@@ -15,12 +15,16 @@ transmision: "Mecánica de seis velocidades, cadena"
 arranque: "Eléctrico"
 alimentacion: "Inyección electrónica EFI"
 motor: "Refrigeración líquida"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Referencia naked de QJMOTOR, con motor de 450 cc, consignada en el catálogo oficial colombiano."
 nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
 pros: ["Inyección electrónica EFI","Mecánica de seis velocidades, cadena"]
 contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+precio_cop: 23490000
+precio_nota: "Precio oficial de lista referencial 2027; modelo en preventa, sin descontar bonos."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://qjmotorcolombia.com/es/precios"
   - nombre: "QJMOTOR - ficha oficial colombiana"
     url: "https://qjmotorcolombia.com/es/modelos/srk-500s-332"
 imagen: "/images/motos/qjmotor-srk-500s.png"

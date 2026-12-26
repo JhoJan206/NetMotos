@@ -10,6 +10,7 @@ export interface Props {
     date: string
     author?: string
     cover_image?: string
+    cover_alt?: string
   }
   heading?: 'h2' | 'h3'
 }
@@ -26,6 +27,9 @@ const CATEGORY_COLORS: Record<string, string> = {
   'Seguridad Vial': '#FFD6E8',
 }
 const portadas: Record<string, [string, string]> = {
+  'triumph-speed-400-scrambler-400-x-diferencias': ['45 mm', 'Diferencia de altura entre las dos Triumph'],
+  'norden-901-expedition-diferencias-ficha-tecnica': ['10,5 kg', 'Diferencia de peso sin combustible'],
+  'tuareg-660-rally-diferencias-colombia': ['53 mm', 'Diferencia de altura del asiento'],
   'cfmoto-colombia-250-450-nk-sr-mt': ['30 mm', 'Entre los asientos de la 250NK y la 250SR'],
   'medir-consumo-moto-dos-tanqueos': ['km ÷ litros', 'Cómo leer tu recibo de gasolina'],
   'deportivas-carenadas-16-millones-colombia': ['$9.000', 'Entre la RS200 y la Gixxer SF 250 en vitrina'],
@@ -37,7 +41,7 @@ const bgColor = CATEGORY_COLORS[post.category] || '#F0F0F0'
 <article class="blog-card">
   <a href={`/blog/${post.slug}`} class="blog-card-image" style={`background: ${bgColor}`}>
     {post.cover_image ? (
-      <img src={post.cover_image} alt={post.title} class="blog-card-img" loading="lazy" decoding="async" />
+      <img src={post.cover_image} alt={post.cover_alt || post.title} class="blog-card-img" loading="lazy" decoding="async" />
     ) : (
       <div class="dato-portada"><strong>{portada?.[0] || post.category}</strong>{portada && <span>{portada[1]}</span>}</div>
     )}

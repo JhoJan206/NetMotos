@@ -17,12 +17,16 @@ llanta_trasero: "130/70-13"
 freno_delantero: "Disco hidráulico ABS"
 freno_trasero: "Disco hidráulico ABS"
 abs: "Ambas ruedas"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "La XRS 180 es el scooter de la gama AKT-Voge. La ficha colombiana especifica ruedas de distinto diámetro y un depósito de 2,4 galones estadounidenses, convertido aquí a litros."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Frenos de disco con ABS en ambas ruedas."]
 contras: ["La ficha web no precisa el peso ni la altura del asiento."]
+precio_cop: 13990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aktmotos.com/motos-akt/akt-voge"
   - nombre: "Voge — ficha colombiana XRS 180"
     url: "https://aktmotos.com/motos-akt/akt-voge/180-xrs/"
 imagen: "/images/motos/voge-xrs-180.webp"

@@ -9,7 +9,25 @@ potencia_hp: 108.8
 potencia_rpm: 9000
 torque_nm: 92
 torque_rpm: 7000
-actualizado: "2026-12-19"
+motor: "Bicilíndrico en V a 90°, 4 válvulas por cilindro, refrigeración líquida y distribución variable en admisión"
+alimentacion: "Inyección electrónica, cuerpo de 52 mm"
+transmision: "6 marchas, DQS 2.0"
+capacidad_tanque_l: 18
+peso_kg: 209
+base_peso: "En orden de marcha sin combustible"
+altura_asiento_mm: 880
+distancia_entre_ejes_mm: 1615
+suspension_delantera: "KYB invertida de 46 mm regulable"
+suspension_trasera: "Amortiguador KYB con precarga remota"
+llanta_delantero: "90/90-21"
+llanta_trasero: "150/70 R18"
+freno_delantero: "Doble disco 305 mm Brembo"
+freno_trasero: "Disco 265 mm"
+abs: "ABS en curva"
+consumo_km_l: 18.52
+consumo_nota: "Conversión de 5,4 L/100 km declarados en ficha internacional."
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "La DesertX V2 corresponde al modelo de 890 cm³; se distingue de la DesertX de la generación anterior."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Potencia y par con régimen publicado"]
@@ -17,4 +35,6 @@ contras: ["Consumo local no disponible"]
 fuentes:
   - nombre: "Ducati — ficha colombiana DesertX V2"
     url: "https://www.ducaticolombia.co/desertx-v2/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/desertx/desertx-v2"
 imagen: "/images/motos/ducati-desertx-v2.webp"

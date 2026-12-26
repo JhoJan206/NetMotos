@@ -10,12 +10,36 @@ peso_kg: 214.5
 base_peso: "Sin combustible"
 potencia_hp: 103.3
 torque_nm: 100
-actualizado: "2026-12-19"
+motor: "Bicilíndrico paralelo de cuatro tiempos, refrigeración líquida"
+transmision: "6 marchas, cadena"
+arranque: "Eléctrico"
+alimentacion: "Inyección electrónica Dellorto con acelerador electrónico Bosch"
+abs: "Bosch 9MB de dos canales"
+consumo_km_l: 22.22
+consumo_nota: "Conversión de 4,5 L/100 km declarados por Husqvarna para la configuración homologada; no es prueba local."
+capacidad_tanque_l: 19
+distancia_entre_ejes_mm: 1529
+altura_asiento_mm: 887
+asiento_alternativo_mm: 907
+distancia_suelo_mm: 270
+suspension_delantera: "WP XPLOR invertida de 48 mm"
+suspension_trasera: "Monoamortiguador WP XPLOR"
+recorrido_delantero_mm: 240
+recorrido_trasero_mm: 240
+freno_delantero: "Doble disco 320 mm"
+freno_trasero: "Disco 260 mm"
+potencia_rpm: 8000
+torque_rpm: 6500
+actualizado: "2026-12-26"
 descripcion: "Variante Expedition de la Norden con equipamiento diferenciado. Los datos corresponden al catálogo localizado para Colombia."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Peso con base de medición indicada"]
 contras: ["Inventario físico nacional no confirmado"]
+precio_cop: 77990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.autocolombiana.com.co/husqvarna/modelos"
   - nombre: "Husqvarna — ficha colombiana Norden 901 Expedition"
     url: "https://www.husqvarna-motorcycles.com/es-co/models/travel/norden-901-expedition2026.html"
 imagen: "/images/motos/husqvarna-norden-901-expedition.png"

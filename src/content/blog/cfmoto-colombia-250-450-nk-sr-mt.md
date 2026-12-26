@@ -6,6 +6,9 @@ date: "2026-12-08"
 actualizado: "2026-12-13"
 excerpt: "Dos motos de la misma familia 450 pueden tener distinto motor, tanque y altura. Comparamos cuatro compras concretas con las fichas colombianas en la mano."
 author: "Redacción NetMotos"
+cover_image: "/images/blog/cfmoto-colombia-250-450-nk-sr-mt.webp"
+cover_alt: "450NK, 450SR, 450MT Sport en una composición comparativa de NetMotos"
+cover_credit: "Composición editorial de NetMotos con imágenes del catálogo."
 ---
 
 Si tienes una 450SR y una 450MT guardadas entre tus favoritas, el número del carenado dice poco sobre cómo encajarán en tu garaje. La SR tiene asiento a 795 mm y ruedas de 17 pulgadas. En las MT Sport y Rally el asiento sube a 820 mm, la rueda delantera pasa a 21 pulgadas y el tanque gana 3,5 litros. Conviene decidir qué diferencia te sirve antes de mirar accesorios.

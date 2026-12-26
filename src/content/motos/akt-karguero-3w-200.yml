@@ -22,11 +22,15 @@ distancia_suelo_mm: 305
 llanta_delantero: "4.50-12"
 llanta_trasero: "4.50-12"
 uso_diario: "Si estás presupuestando entregas, calcula cuánto ocupan los bultos además de cuánto pesan. El manual distingue la capacidad de carga del peso del conductor. Usa la categoría de motocarro en la calculadora y registra el consumo con una carga representativa."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "El Karguero tiene tres ruedas y suspensión trasera de ballestas. Su manual declara 598 kg de capacidad de carga. Esa cifra sirve para planear el reparto y es distinta del peso del propio vehículo. En la calculadora le corresponde la categoría de motocarro."
 pros: []
 contras: []
+precio_cop: 14490000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aktmotos.com/motos-akt/kargueros/karguero-3w-200/"
   - nombre: "AKT Motos · documentación técnica"
     url: "https://aktmotos.com/wp-content/uploads/2026/10/Manual-Usuario-Karguero-2026-Baja-oct2026-3.pdf#page=45"
   - nombre: "AKT Motos · catálogo colombiano y precios"

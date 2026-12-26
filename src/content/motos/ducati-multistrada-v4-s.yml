@@ -11,7 +11,24 @@ torque_nm: 124
 torque_rpm: 9000
 peso_kg: 232
 base_peso: "En orden de marcha sin combustible"
-actualizado: "2026-12-19"
+motor: "V4 Granturismo a 90°, refrigeración líquida"
+alimentacion: "Inyección electrónica Continental con acelerador electrónico"
+transmision: "6 marchas"
+capacidad_tanque_l: 22
+altura_asiento_mm: 840
+asiento_alternativo_mm: 860
+distancia_entre_ejes_mm: 1566
+llanta_delantero: "120/70 ZR19"
+llanta_trasero: "170/60 ZR17"
+freno_trasero: "Disco de 280 mm Brembo"
+abs: "ABS en curva"
+consumo_km_l: 15.15
+consumo_nota: "Conversión de 6,6 L/100 km declarados en ficha internacional."
+suspension_delantera: "Horquilla invertida de 50 mm con control electrónico Skyhook"
+suspension_trasera: "Monoamortiguador con regulación electrónica Skyhook"
+freno_delantero: "Doble disco 330 mm Brembo Stylema"
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "Multistrada con motor V4 Granturismo de 1158 cm³, en configuración S."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor y par identificados"]
@@ -19,4 +36,6 @@ contras: ["Consumo local sin confirmar"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Multistrada V4 S"
     url: "https://www.ducaticolombia.co/multistradav4-v4s/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/multistrada/multistrada-v4?tab=Spec"
 imagen: "/images/motos/ducati-multistrada-v4-s.png"

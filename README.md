@@ -40,3 +40,23 @@ npm run audit:seo # Comprobar el contenido generado en dist/
 La auditoría SEO comprueba títulos, descripciones, canonicals, metadatos sociales, datos estructurados, imágenes, destinos internos, páginas huérfanas, sitemap y fechas de revisión. Ejecutar después de cada compilación. No sustituye la comprobación de la versión publicada ni los informes de indexación de Google Search Console.
 
 El proyecto está configurado para desplegarse en Vercel: https://netmotos.lat
+
+## Canales oficiales
+
+La página `/redes`, los enlaces del inicio y el pie de página utilizan una sola configuración. Hasta que se indiquen los perfiles, los canales aparecen como próximos y remiten a la sección informativa correspondiente, sin enlazar cuentas ajenas.
+
+Configurar las direcciones HTTPS reales de los perfiles en las variables de entorno públicas del proyecto:
+
+- `PUBLIC_TIKTOK_URL`
+- `PUBLIC_FACEBOOK_URL`
+- `PUBLIC_INSTAGRAM_URL`
+
+Después de una nueva compilación, los botones apuntarán a esas direcciones y las que sean válidas se incluirán en `sameAs` de la organización. No se incrustan SDK, píxeles ni publicaciones de redes sociales.
+
+La página `/redes` sirve como punto de entrada para las biografías, pero si una publicación trata de una moto o un artículo específico, puede enlazar directamente a su ficha o artículo. Para distinguir canales en los informes existentes de Analytics, se pueden identificar los enlaces mediante parámetros UTM: `utm_source=tiktok|facebook|instagram`, `utm_medium=social` y un nombre de campaña coherente.
+
+## Profundidad de fichas
+
+La cobertura de cada ficha se calcula sobre 16 campos principales (motor, cilindrada, potencia, torque, transmisión, alimentación, tanque, peso, asiento, suspensiones, frenos, neumáticos y ABS). No es una puntuación de calidad ni de verificación: solo representa los campos consignados. Los valores no confirmados permanecen ausentes y se muestran en los apartados de datos pendientes.
+
+Las fuentes colombianas tienen prioridad. Una ficha internacional solo complementa una referencia compatible, con una nota sobre el mercado y/o la generación; nunca se aproxima el precio nacional a partir de otro país. El consumo homologado no se presenta como una medición propia. El archivo YAML mantiene la procedencia editorial de estas cifras.

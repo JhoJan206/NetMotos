@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content'
 import BaseLayout from '@layouts/BaseLayout.astro'
 import AdSlot from '@components/AdSlot.astro'
+import ShareActions from '@components/ShareActions.astro'
 import CompararBoton from '@components/CompararBoton'
 import { formatCOP } from '@utils/formatCurrency'
 import { formatDate } from '@utils/formatDate'
@@ -30,20 +31,23 @@ const asiento = [moto.altura_asiento_mm, moto.asiento_alternativo_mm].filter(n =
 const description = `${moto.nombre_completo}${moto.anio ? ` (${moto.anio})` : ''}: ${number(moto.cilindraje)} cc${moto.potencia_hp ? ', '+number(moto.potencia_hp)+' HP' : ''}${moto.altura_asiento_mm ? ', asiento de '+number(moto.altura_asiento_mm)+' mm' : ''}. Especificaciones y fuentes para Colombia.`
 const groups = [
   { title: 'Motor y transmisión', rows: [
-    ['Motor', moto.motor], ['Cilindraje', unit(moto.cilindraje, 'cc')], ['Potencia', rated(moto.potencia_hp, 'HP', moto.potencia_rpm)],
+    ['Motor', moto.motor], ['Relación de compresión', moto.compresion], ['Cilindraje', unit(moto.cilindraje, 'cc')], ['Potencia', rated(moto.potencia_hp, 'HP', moto.potencia_rpm)],
     ['Torque', rated(moto.torque_nm, 'Nm', moto.torque_rpm)], ['Alimentación', moto.alimentacion], ['Transmisión', moto.transmision],
     ['Encendido', moto.encendido], ['Arranque', moto.arranque], ['Combustible', moto.combustible], ['Tanque', unit(moto.capacidad_tanque_l, 'L')],
-    ['Rendimiento de referencia', unit(moto.consumo_km_l, 'km/L') || 'Sin cifra documentada'],
+    ['Rendimiento de referencia', unit(moto.consumo_km_l, 'km/L')],
     ['Origen del rendimiento', moto.consumo_nota],
   ] },
   { title: 'Medidas y parte ciclo', rows: [
     ['Peso' + (moto.base_peso ? ' ' + moto.base_peso : ' de referencia'), unit(moto.peso_kg, 'kg')],
-    ['Altura del asiento', asiento && asiento + ' mm'], ['Distancia al suelo', unit(moto.distancia_suelo_mm, 'mm')],
-    ['Suspensión delantera', moto.suspension_delantera], ['Suspensión trasera', moto.suspension_trasera],
+    ['Altura del asiento', asiento && asiento + ' mm'], ['Distancia al suelo', unit(moto.distancia_suelo_mm, 'mm')], ['Distancia entre ejes', unit(moto.distancia_entre_ejes_mm, 'mm')],
+    ['Suspensión delantera', moto.suspension_delantera], ['Recorrido delantero', unit(moto.recorrido_delantero_mm, 'mm')], ['Suspensión trasera', moto.suspension_trasera], ['Recorrido trasero', unit(moto.recorrido_trasero_mm, 'mm')],
     ['Freno delantero', moto.freno_delantero], ['Freno trasero', moto.freno_trasero], ['ABS', moto.abs],
     ['Llanta delantera', moto.llanta_delantero], ['Llanta trasera', moto.llanta_trasero],
   ] },
 ]
+const essential = [moto.motor,moto.cilindraje,moto.potencia_hp,moto.torque_nm,moto.transmision,moto.alimentacion,moto.capacidad_tanque_l,moto.peso_kg,moto.altura_asiento_mm,moto.suspension_delantera,moto.suspension_trasera,moto.freno_delantero,moto.freno_trasero,moto.llanta_delantero,moto.llanta_trasero,moto.abs]
+const documentedCount = essential.filter(v => typeof v === 'number' ? v > 0 : Boolean(v)).length
+const pending = groups.flatMap(group=>group.rows).filter(([label,value])=>!value && label !== 'Origen del rendimiento')
 const posts = (await getCollection('blog')).map(p => ({...p.data, slug: p.slug, body:p.body}))
 const related = findRelatedPosts(moto, posts, 2)
 const schema = {
@@ -73,17 +77,24 @@ const schema = {
         {moto.disponibilidad && <p class="ficha-nota">Disponibilidad en Colombia: {moto.disponibilidad}</p>}
         <p class="ficha-anio">Por <a href="/sobre-nosotros#redaccion">Redacción NetMotos</a>{moto.actualizado && <> · Revisada el <time datetime={moto.actualizado}>{formatDate(moto.actualizado)}</time></>}</p>
         <div class="ficha-highlights">
-          {[[unit(moto.cilindraje,'cc'),'Cilindraje'],[unit(moto.potencia_hp,'HP'),'Potencia'],[formatCOP(moto.precio_cop),'Precio de referencia']].filter(([value]) => value).map(([value,label]) => <div class="highlight"><strong class="highlight-value">{value}</strong><span class="highlight-label">{label}</span></div>)}
+          {[[unit(moto.cilindraje,'cc'),'Cilindraje'],[unit(moto.potencia_hp,'HP'),'Potencia'],[unit(moto.torque_nm,'Nm'),'Torque'],[unit(moto.peso_kg,'kg'),'Peso'],[unit(moto.altura_asiento_mm,'mm'),'Asiento'],[moto.precio_cop ? formatCOP(moto.precio_cop) : undefined,'Precio de referencia']].filter(([value]) => value).map(([value,label]) => <div class="highlight"><strong class="highlight-value">{value}</strong><span class="highlight-label">{label}</span></div>)}
         </div>
-        <CompararBoton client:load motoId={moto.id} />
+        <div class="ficha-actions"><CompararBoton client:load motoId={moto.id} /><ShareActions title={moto.nombre_completo} path={path} /></div>
         {!moto.imagen && moto.fuentes?.[0] && <a class="ficha-referencia" href={moto.fuentes[0].url}>Consultar la referencia del fabricante o distribuidor</a>}
       </div>
     </header>
     {documentada && moto.descripcion && <p class="intro">{moto.descripcion}</p>}
     {documentada && moto.nota_version && <p class="ficha-nota">{moto.nota_version}</p>}
-    <div class="ficha-content"><div class="ficha-main">
+    {moto.alcance_tecnico && <p class="ficha-nota">{moto.alcance_tecnico}</p>}
+    <div class="ficha-summary">
+      <div><strong>{documentedCount} de {essential.length}</strong><span>especificaciones principales publicadas</span></div>
+      <div class="coverage-track" role="meter" aria-label="Especificaciones principales publicadas" aria-valuemin="0" aria-valuemax={essential.length} aria-valuenow={documentedCount}><span style={`width:${documentedCount/essential.length*100}%`}></span></div>
+      <a href="#fuentes-ficha">Ver fuentes y datos pendientes</a>
+    </div>
+    <nav class="ficha-tabs" aria-label="Secciones de la ficha"><a href="#especificaciones">Especificaciones</a><a href="#comparacion">Comparación</a><a href="#fuentes-ficha">Fuentes y alcance</a></nav>
+    <div class="ficha-content"><div class="ficha-main" id="especificaciones">
       {groups.filter(group => group.rows.some(([,value]) => value)).map(group => <section class="ficha-section"><h2>{group.title}</h2><table class="specs-table"><tbody>{group.rows.filter(([,v])=>v).map(([label,value])=><tr><th scope="row" class="spec-label">{label}</th><td class="spec-value">{value}</td></tr>)}</tbody></table></section>)}
-      <section class="ficha-section">
+      <section class="ficha-section" id="comparacion">
         <h2>Modelos de cilindrada cercana para comparar</h2>
         {alternatives.length ? <>
           <p>Las referencias más cercanas por cilindrada en esta categoría son las siguientes. El precio corresponde a la versión registrada en cada ficha.</p>
@@ -101,7 +112,8 @@ const schema = {
         <h2>Qué revisar antes de elegirla</h2>
         <p>{moto.uso_diario}</p>
       </section>}
-      <section class="ficha-section"><h2>Fuentes y alcance de la ficha</h2>
+      <section class="ficha-section" id="fuentes-ficha"><h2>Fuentes y alcance de la ficha</h2>
+        {pending.length > 0 && <details class="pending-data"><summary>{pending.length} datos sin confirmar</summary><p>Estos campos no se completan con estimaciones ni con valores de otro modelo.</p><ul>{pending.map(([label]) => <li>{label}</li>)}</ul></details>}
         {documentada ? <><p>Confirma el año y la versión de la unidad que te ofrecen.</p>
           <ul>{moto.fuentes?.map(s=><li><a href={s.url}>{s.nombre}</a></li>)}</ul></> :
           <p>Esta referencia procede del archivo de NetMotos. Su precio y rendimiento son orientativos. La ficha documental de esta versión está pendiente de cotejo con el fabricante.</p>}
@@ -117,6 +129,23 @@ const schema = {
   </article></div>
 </BaseLayout>
 <style>
+  .ficha-summary {display:grid;grid-template-columns:auto minmax(100px,1fr) auto;gap:1rem;align-items:center;padding:1rem 1.2rem;background:#fff;border:1px solid var(--color-border);border-radius:12px;margin-bottom:1rem}
+  .ficha-summary strong,.ficha-summary span:not(.coverage-track span) {display:block}
+  .ficha-summary strong {font-size:1.2rem;color:var(--color-secondary)}
+  .ficha-summary span {font-size:.83rem;color:var(--color-text-muted)}
+  .coverage-track {height:9px;border-radius:20px;background:#e5eaf0;overflow:hidden}
+  .coverage-track span {display:block;height:100%;background:var(--color-secondary);border-radius:20px}
+  .ficha-summary a {font-size:.85rem;text-decoration:underline}
+  .ficha-tabs {display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.3rem}
+  .ficha-tabs a {background:#fff;border:1px solid var(--color-border);padding:.6rem .85rem;border-radius:8px;color:var(--color-secondary);font-weight:600;font-size:.88rem}
+  .ficha-main {min-width:0}
+  .ficha-section {background:white;border:1px solid var(--color-border);border-radius:12px;padding:clamp(.8rem,2vw,1.4rem)}
+  .specs-table tr:nth-child(even) {background:#f7f9fb}
+  .ficha-actions {display:flex;flex-wrap:wrap;align-items:center;gap:.7rem}
+  .ficha-highlights {grid-template-columns:repeat(auto-fit,minmax(112px,1fr))}
+  .pending-data {background:#f5f7fa;border-radius:8px;padding:.7rem 1rem}
+  .pending-data summary {cursor:pointer;font-weight:600}
+  @media(max-width:650px){.ficha-summary{grid-template-columns:1fr;gap:.5rem}.ficha-tabs{gap:.35rem}.ficha-tabs a{font-size:.8rem;padding:.5rem}.ficha-header .ficha-highlights{grid-template-columns:repeat(2,minmax(0,1fr))}.specs-table{overflow-wrap:anywhere}}
   .ficha-header {background:white;border:1px solid var(--color-border);border-radius:16px;padding:clamp(1rem,3vw,2rem);align-items:center}
   .sin-foto {grid-template-columns:1fr;border-top:5px solid var(--color-secondary)}
   .ficha-img {object-fit:contain}

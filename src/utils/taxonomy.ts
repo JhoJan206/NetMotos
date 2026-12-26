@@ -4,6 +4,7 @@ export const typeLabels: Record<string, string> = {
   Naked: 'Motos naked',
   Deportiva: 'Motos deportivas',
   Scooter: 'Scooters',
+  Touring: 'Motos touring',
   Cruiser: 'Motos cruiser',
   Supermoto: 'Motos supermoto',
   'Doble Propósito': 'Motos de doble propósito',

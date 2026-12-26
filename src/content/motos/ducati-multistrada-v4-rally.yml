@@ -12,7 +12,14 @@ torque_rpm: 8750
 capacidad_tanque_l: 30
 peso_kg: 238
 base_peso: "Peso seco según ficha local"
-actualizado: "2026-12-19"
+motor: "V4 Granturismo a 90°, refrigeración líquida"
+llanta_delantero: "120/70 R19"
+llanta_trasero: "170/60 R17"
+freno_delantero: "Doble disco 330 mm Brembo Stylema"
+freno_trasero: "Disco 280 mm Brembo"
+abs: "ABS en curva"
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "La versión Rally incorpora un depósito de 30 litros y utiliza el motor V4 de 1158 cm³."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Depósito de 30 litros"]
@@ -20,4 +27,6 @@ contras: ["Peso seco declarado de 238 kg"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Multistrada V4 Rally"
     url: "https://www.ducaticolombia.co/multistrada-v4-rally/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/multistrada/multistrada-v4-rally"
 imagen: "/images/motos/ducati-multistrada-v4-rally.png"

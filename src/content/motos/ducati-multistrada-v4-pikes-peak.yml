@@ -13,7 +13,22 @@ altura_asiento_mm: 840
 asiento_alternativo_mm: 860
 peso_kg: 227
 base_peso: "Peso seco según ficha local"
-actualizado: "2026-12-19"
+motor: "V4 Granturismo a 90°, refrigeración líquida"
+alimentacion: "Inyección electrónica Continental con acelerador electrónico"
+transmision: "6 marchas"
+capacidad_tanque_l: 22
+distancia_entre_ejes_mm: 1595
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+freno_trasero: "Disco de 280 mm Brembo"
+abs: "ABS en curva"
+consumo_km_l: 15.15
+consumo_nota: "Conversión de 6,6 L/100 km declarados en ficha internacional."
+suspension_delantera: "Öhlins 48 mm con control electrónico Smart EC 2.0"
+suspension_trasera: "Öhlins TTX36 con regulación electrónica"
+freno_delantero: "Doble disco 330 mm Brembo Stylema"
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "Variante Pikes Peak de la Multistrada V4, con motor de 1158 cm³ y configuración propia dentro del catálogo."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Configuración diferenciada"]
@@ -21,4 +36,6 @@ contras: ["Peso seco de 227 kg"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Multistrada V4 Pikes Peak"
     url: "https://www.ducaticolombia.co/multistrada-v4-pikes-peak/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/multistrada/multistrada-v4-pikes-peak?tab=Tech+Specs"
 imagen: "/images/motos/ducati-multistrada-v4-pikes-peak.png"

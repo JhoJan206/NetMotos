@@ -18,11 +18,15 @@ motor: "Monocilíndrico OHC de dos válvulas refrigerado por aire"
 capacidad_tanque_l: 3.5
 distancia_suelo_mm: 156
 nota_version: "El tanque y el despeje corresponden al manual colombiano. La página de la Navi y el manual publican pesos ligeramente distintos. Las versiones Mix y Adventure se deben comprobar por separado."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "En la Navi, Honda declara tambores del mismo diámetro en las dos ruedas. El motor automático tiene 109,19 cc. Para presupuestar seguro y combustible, toma esa cifra de la ficha y anota aparte el consumo de tus propios recorridos."
 pros: []
 contras: []
+precio_cop: 7500000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://motos.honda.com.co/motos"
   - nombre: "Honda Colombia · documentación técnica"
     url: "https://www.motos.honda.com.co/motos-honda/NAVI/NAVI"
   - nombre: "Honda Colombia · ficha Navi"

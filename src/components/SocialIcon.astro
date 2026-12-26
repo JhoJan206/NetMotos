@@ -1,0 +1,15 @@
+---
+interface Props { id: string; size?: number }
+const { id, size = 22 } = Astro.props
+---
+<svg class:list={['social-icon', 'social-icon-' + id]} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  {id === 'tiktok' && <path fill="currentColor" d="M14.3 2h3c.25 2.6 1.9 4.2 4.7 4.6v3a8 8 0 0 1-4.7-1.5v8a6 6 0 1 1-6-6h.9v3h-.9a3 3 0 1 0 3 3V2Z" />}
+  {id === 'facebook' && <><circle cx="12" cy="12" r="11" fill="currentColor"/><path fill="#fff" d="M13.65 23v-8.1h2.65l.42-3.1h-3.07V9.85c0-.9.24-1.5 1.56-1.5h1.66V5.57a21 21 0 0 0-2.44-.14c-2.41 0-4.07 1.47-4.07 4.18v2.19H7.63v3.1h2.73V23Z"/></>}
+  {id === 'instagram' && <><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.1" fill="none" stroke="currentColor" stroke-width="2.15"/><circle cx="12" cy="12" r="4.25" fill="none" stroke="currentColor" stroke-width="2.15"/><circle cx="17.7" cy="6.4" r="1.3" fill="currentColor"/></>}
+</svg>
+<style>
+  .social-icon{display:inline-block;flex:none;vertical-align:middle}
+  .social-icon-tiktok{color:#161823}
+  .social-icon-facebook{color:#0866ff}
+  .social-icon-instagram{color:#b83280}
+</style>

@@ -26,12 +26,16 @@ arranque: "Eléctrico"
 alimentacion: "Inyección electrónica (EFI)"
 motor: "Refrigeración líquida"
 abs: "Doble canal (ambos frenos con ABS según la ficha)"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Referencia cruiser de QJMOTOR, con motor de 296 cc, consignada en el catálogo oficial colombiano."
 nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
 pros: ["Inyección electrónica (EFI)","Mecánica de 6 velocidades, transmisión final por cadena"]
 contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+precio_cop: 21990000
+precio_nota: "Precio oficial de lista referencial 2027; modelo en preventa, sin descontar bonos."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://qjmotorcolombia.com/es/precios"
   - nombre: "QJMOTOR - ficha oficial colombiana"
     url: "https://qjmotorcolombia.com/es/modelos/srv-300-311"
 imagen: "/images/motos/qjmotor-srv-300.png"

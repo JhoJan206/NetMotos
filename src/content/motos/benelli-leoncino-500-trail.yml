@@ -26,12 +26,16 @@ alimentacion: "Inyección electrónica"
 motor: "Bicilíndrico, 4 tiempos, 8 válvulas DOHC"
 encendido: "TCI"
 combustible: "Gasolina extra"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Referencia clásica de Benelli, con motor de 500 cc, consignada en el catálogo oficial colombiano."
 nota_version: "Auteco Colombia señala esta referencia como no disponible al 19 de diciembre de 2026. Su inclusión es informativa."
 pros: ["Inyección electrónica","Mecánica 6 velocidades"]
 contras: ["Sin disponibilidad confirmada en el país"]
+precio_cop: 36590000
+precio_nota: "Precio publicado por Auteco en su catálogo colombiano; no confirma inventario."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.auteco.com.co/a/benelli-leoncino"
   - nombre: "Benelli - ficha oficial colombiana"
     url: "https://www.auteco.com.co/moto-benelli-leoncino-500-trail/p"
 imagen: "/images/motos/benelli-leoncino-500-trail.png"

@@ -1,0 +1,42 @@
+id: "bmw-c-400-x"
+slug: "bmw-c-400-x"
+marca: "BMW"
+modelo: "C 400 X"
+nombre_completo: "BMW C 400 X"
+tipo: "Scooter"
+anio: 2027
+cilindraje: 350
+potencia_hp: 33.53
+potencia_rpm: 7500
+torque_nm: 35
+torque_rpm: 5750
+motor: "Monocilíndrico de cuatro tiempos"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "Automática CVT"
+capacidad_tanque_l: 12.8
+consumo_km_l: 27.78
+consumo_nota: "Conversión de 3.6 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 206
+base_peso: "En orden de marcha, especificación europea"
+altura_asiento_mm: 775
+suspension_delantera: "Horquilla telescópica de 35 mm"
+suspension_trasera: "Dos amortiguadores con precarga ajustable"
+freno_delantero: "Dos discos de 265 mm"
+freno_trasero: "Disco de 265 mm"
+llanta_delantero: "120/70 -15"
+llanta_trasero: "150/70 -14"
+abs: "BMW Motorrad ABS"
+precio_cop: 50990000
+precio_nota: "Valor publicado para la versión KL (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados."
+descripcion: "Scooter urbano de 350 cc con cambio CVT, ruedas de 15 y 14 pulgadas."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/urban/c400x/technicaldata.html"
+imagen: "/images/motos/bmw-c-400-x.png"

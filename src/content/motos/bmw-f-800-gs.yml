@@ -1,0 +1,38 @@
+id: "bmw-f-800-gs"
+slug: "bmw-f-800-gs"
+marca: "BMW"
+modelo: "F 800 GS"
+nombre_completo: "BMW F 800 GS"
+tipo: "Doble Propósito"
+anio: 2027
+cilindraje: 895
+potencia_hp: 85.83
+potencia_rpm: 6750
+motor: "Bicilíndrico en línea refrigerado por líquido"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 15
+consumo_km_l: 23.26
+consumo_nota: "Conversión de 4,3 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 227
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "Horquilla telescópica de 41 mm"
+freno_delantero: "Dos discos de 305 mm"
+freno_trasero: "Disco de 265 mm"
+llanta_delantero: "110/80 R19"
+llanta_trasero: "150/70 R17"
+abs: "BMW Motorrad ABS"
+precio_cop: 64990000
+precio_nota: "Valor publicado para la versión Traveler (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 760 mm - 845 mm. La fuente técnica no muestra una cifra de par base completa."
+descripcion: "Adventure bicilíndrica de 895 cc con rueda delantera de 19 pulgadas y trasera de 17 pulgadas."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/adventure/f800gs/technicaldata.html"
+imagen: "/images/motos/bmw-f-800-gs.png"

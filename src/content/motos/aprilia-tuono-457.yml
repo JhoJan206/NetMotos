@@ -10,12 +10,16 @@ potencia_hp: 46.9
 potencia_rpm: 9400
 peso_kg: 159
 base_peso: "Peso seco"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Naked con chasis de aluminio y motor bicilíndrico. Potencia convertida de los 35 kW publicados."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor identificado en documentación colombiana"]
 contras: ["Inventario y consumo no confirmados"]
+precio_cop: 34990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aprilia-colombia.com/"
   - nombre: "Aprilia — ficha colombiana Tuono 457"
     url: "https://aprilia-colombia.com/aprilia-tuono-457/"
 imagen: "/images/motos/aprilia-tuono-457.webp"

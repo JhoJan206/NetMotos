@@ -26,12 +26,16 @@ arranque: "ELECTRICO"
 alimentacion: "Inyección electrónica EFI"
 motor: "Refrigeración liquido"
 abs: "Doble canal (ambos frenos con ABS según la ficha)"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Referencia deportiva de QJMOTOR, con motor de 421 cc, consignada en el catálogo oficial colombiano."
 nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
 pros: ["Inyección electrónica EFI","Mecánica"]
 contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+precio_cop: 34990000
+precio_nota: "Precio oficial de lista referencial 2027; modelo en preventa, sin descontar bonos."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://qjmotorcolombia.com/es/precios"
   - nombre: "QJMOTOR - ficha oficial colombiana"
     url: "https://qjmotorcolombia.com/es/modelos/srk-450-rr-326"
 imagen: "/images/motos/qjmotor-srk-450-rr.png"

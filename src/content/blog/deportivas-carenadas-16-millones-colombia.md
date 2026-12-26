@@ -5,6 +5,9 @@ category: "Guías"
 date: "2026-12-08"
 excerpt: "La Gixxer SF 250 y la Pulsar RS200 se separan por solo $9.000 en vitrina. Al sumar el SOAT de 2026, el orden cambia. Así quedan junto a la R15 V4 y la CFLITE 250SR."
 author: "Redacción NetMotos"
+cover_image: "/images/blog/deportivas-carenadas-16-millones-colombia.webp"
+cover_alt: "Gixxer SF 250, Pulsar RS200, R15 V4, CFLITE 250SR en una composición comparativa de NetMotos"
+cover_credit: "Composición editorial de NetMotos con imágenes del catálogo."
 ---
 
 Con un presupuesto cercano a $16 millones, la comparación entre deportivas carenadas tiene un detalle fácil de pasar por alto. Dos motos pueden costar casi lo mismo y caer en categorías distintas del seguro obligatorio. Hicimos la cuenta con precios colombianos consultados el **8 de diciembre de 2026** y las tarifas del SOAT de ese año.

@@ -12,7 +12,15 @@ torque_rpm: 8250
 altura_asiento_mm: 880
 peso_kg: 177
 base_peso: "En orden de marcha sin combustible"
-actualizado: "2026-12-19"
+motor: "Bicilíndrico en V a 90°, 4 válvulas por cilindro, refrigeración líquida y distribución variable en admisión"
+capacidad_tanque_l: 12.5
+distancia_entre_ejes_mm: 1514
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+suspension_delantera: "Öhlins 48 mm regulable"
+suspension_trasera: "Monoamortiguador Öhlins regulable"
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "La familia Hypermotard V2 utiliza el motor de 890 cm³. La ficha corresponde a la variante SP."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Potencia y par con régimen declarado"]
@@ -20,4 +28,6 @@ contras: ["Asiento alto de 880 mm"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Hypermotard V2 SP"
     url: "https://www.ducaticolombia.co/hypermotard-v2s/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/motard/hypermotard-v2"
 imagen: "/images/motos/ducati-hypermotard-v2-sp.png"

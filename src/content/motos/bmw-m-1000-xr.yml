@@ -1,0 +1,42 @@
+id: "bmw-m-1000-xr"
+slug: "bmw-m-1000-xr"
+marca: "BMW"
+modelo: "M 1000 XR"
+nombre_completo: "BMW M 1000 XR"
+tipo: "Touring"
+anio: 2027
+cilindraje: 999
+potencia_hp: 198.47
+potencia_rpm: 12750
+torque_nm: 113
+torque_rpm: 11000
+motor: "Cuatro cilindros en línea, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 20
+consumo_km_l: 15.38
+consumo_nota: "Conversión de 6,5 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 223
+base_peso: "En orden de marcha, especificación europea"
+altura_asiento_mm: 850
+suspension_delantera: "Horquilla invertida de 45 mm, DDC"
+suspension_trasera: "Monoamortiguador de ajuste electrónico"
+freno_delantero: "Dos discos de 320 mm"
+freno_trasero: "Disco de 220 mm"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "200/55 ZR17"
+abs: "BMW Motorrad ABS"
+precio_cop: 177990000
+precio_nota: "Valor publicado para la versión M (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados."
+descripcion: "La variante M de la XR combina un tetracilíndrico con suspensiones de ajuste electrónico."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/sport/m1000xr/technicaldata.html"
+imagen: "/images/motos/bmw-m-1000-xr.png"

@@ -12,12 +12,28 @@ torque_nm: 70
 torque_rpm: 6500
 transmision: "6 velocidades"
 suspension_delantera: "Kayaba regulable de 43 mm, recorrido 240 mm"
-actualizado: "2026-12-19"
+capacidad_tanque_l: 18
+peso_kg: 204
+base_peso: "En orden de marcha, depósito al menos al 90 %"
+altura_asiento_mm: 860
+suspension_trasera: "Monoamortiguador Kayaba regulable"
+recorrido_delantero_mm: 240
+recorrido_trasero_mm: 240
+freno_delantero: "Doble disco 300 mm Brembo"
+freno_trasero: "Disco 260 mm Brembo"
+abs: "Doble canal"
+actualizado: "2026-12-26"
 descripcion: "Modelo de la gama Tuareg con motor común de 659 cm³. Horquilla Kayaba invertida de 43 mm."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor identificado en documentación colombiana"]
 contras: ["Inventario y consumo no confirmados"]
+precio_cop: 65990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Ficha técnica oficial Colombia"
+    url: "https://aprilia-colombia.com/wp-content/uploads/2025/05/Tuareg-Tuareg-660-actualizado-a-mayo-2025.pdf"
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aprilia-colombia.com/"
   - nombre: "Aprilia — ficha colombiana Tuareg 660"
     url: "https://aprilia-colombia.com/aprilia-tuareg/"
 imagen: "/images/motos/aprilia-tuareg-660.webp"

@@ -8,11 +8,26 @@ cilindraje: 449.9
 anio: 2026
 peso_kg: 109.4
 base_peso: "Sin combustible"
-actualizado: "2026-12-19"
+motor: "Monocilíndrico de cuatro tiempos"
+transmision: "5 marchas"
+arranque: "Eléctrico"
+alimentacion: "Keihin EFI de 44 mm"
+capacidad_tanque_l: 7.2
+altura_asiento_mm: 894
+distancia_suelo_mm: 281
+suspension_delantera: "WP XACT de 48 mm, cartucho cerrado"
+suspension_trasera: "WP XACT con bieletas"
+freno_delantero: "Disco 310 mm"
+freno_trasero: "Disco 220 mm"
+actualizado: "2026-12-26"
 descripcion: "Modelo de competición listado en el catálogo colombiano; no consta homologación vial. Los datos corresponden al catálogo localizado para Colombia."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Peso con base de medición indicada"]
 contras: ["Inventario físico nacional no confirmado"]
+precio_cop: 64990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.autocolombiana.com.co/husqvarna/modelos/supermoto"
   - nombre: "Husqvarna — ficha colombiana FS 450"
     url: "https://www.husqvarna-motorcycles.com/es-co/models/supermoto/fs-450-2026.html"

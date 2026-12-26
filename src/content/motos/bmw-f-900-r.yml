@@ -1,0 +1,41 @@
+id: "bmw-f-900-r"
+slug: "bmw-f-900-r"
+marca: "BMW"
+modelo: "F 900 R"
+nombre_completo: "BMW F 900 R"
+tipo: "Naked"
+anio: 2027
+cilindraje: 895
+potencia_hp: 103.26
+potencia_rpm: 8500
+torque_nm: 93
+torque_rpm: 6750
+motor: "Bicilíndrico en línea refrigerado por líquido"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 13
+consumo_km_l: 23.81
+consumo_nota: "Conversión de 4,2 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 208
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "Horquilla invertida de 43 mm"
+suspension_trasera: "Monoamortiguador"
+freno_delantero: "Dos discos de 320 mm"
+freno_trasero: "Disco de 265 mm"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "180/55 ZR17"
+abs: "BMW Motorrad ABS Pro"
+precio_cop: 49990000
+precio_nota: "Valor publicado para la versión Pure (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 760 mm - 835 mm."
+descripcion: "Roadster bicilíndrica con ruedas de 17 pulgadas y depósito de 13 litros."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/naked-bike/f900r/technicaldata.html"
+imagen: "/images/motos/bmw-f-900-r.png"

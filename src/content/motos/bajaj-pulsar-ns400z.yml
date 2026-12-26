@@ -21,10 +21,14 @@ arranque: "Eléctrico"
 suspension_delantera: "Horquilla invertida hidráulica"
 suspension_trasera: "Monoamortiguador Nitrox"
 uso_diario: "La NS400Z y la Dominar 400 comparten cilindrada declarada en las versiones de esta guía. Antes de compararlas por peso, comprueba la condición de medición y qué accesorios trae la unidad cotizada."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "Grupo UMA expresa la potencia de esta NS400Z en 43 PS. La tabla la convierte a HP para compararla con las demás. El peso de 174 kg corresponde al orden de marcha."
 pros: []
 contras: []
+precio_cop: 18299000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://grupouma.com/colombia/motos/"
   - nombre: "Grupo UMA Colombia · documentación técnica"
     url: "https://grupouma.com/colombia/motos/pulsar/pulsar-ns400z"

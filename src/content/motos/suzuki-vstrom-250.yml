@@ -20,10 +20,14 @@ freno_delantero: "Disco con ABS"
 freno_trasero: "Disco con ABS"
 abs: "En ambas ruedas"
 uso_diario: "Si comparas la SX con la Gixxer SF 250, prueba ambas con tu calzado habitual. El asiento de la SX queda 35 mm más alto y conviene considerar el ancho del sillín para valorar el apoyo real."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "La V-Strom 250 SX tiene el asiento a 835 mm, 35 mm por encima de la Gixxer SF 250. Conviene probar esa diferencia con las botas que usas normalmente. El despeje de 205 mm mide otra cosa: la separación entre la moto y el suelo."
 pros: []
 contras: []
+precio_cop: 20990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://suzuki.com.co/motocicletas"
   - nombre: "Suzuki Colombia · V-Strom 250 SX"
     url: "https://www.suzuki.com.co/motocicletas/aventura/v-strom-250-sx"

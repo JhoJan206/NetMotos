@@ -4,7 +4,7 @@ marca: "Kawasaki"
 modelo: "Z400"
 nombre_completo: "Kawasaki Z400"
 tipo: "Naked"
-imagen: "/images/motos/kawasaki-z400.webp"
+imagen: "/images/motos/kawasaki-z400-actualizada.png"
 cilindraje: 399
 torque_nm: 38
 torque_rpm: 8000
@@ -32,3 +32,8 @@ contras: []
 fuentes:
   - nombre: "Kawasaki Latinoamérica · Z400 ABS 2023 · documentación técnica"
     url: "https://www.kawasaki-la.com/es-la/products/ProductSpecSheetPDF/2023-z400-abs#page=1"
+imagen_credito:
+  autor: "HeavY913"
+  origen: "https://commons.wikimedia.org/wiki/File:Z400_2023.png"
+  licencia: "CC BY-SA 4.0"
+  alcance: "Archivo original sin modificaciones."

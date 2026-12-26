@@ -1,0 +1,44 @@
+---
+import SocialIcon from "./SocialIcon.astro"
+interface Props { title: string; path: string }
+const { title, path } = Astro.props
+const url = new URL(path, Astro.site || 'https://netmotos.lat').href
+---
+<div class="share-actions" data-share-title={title} data-share-url={url}>
+  <button class="share-button" type="button" data-share hidden>Compartir</button>
+  <button class="share-button" type="button" data-copy hidden>Copiar enlace</button>
+  <a class="share-button" href={'https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url)} target="_blank" rel="noopener noreferrer"><SocialIcon id="facebook" size={17}/> Compartir en Facebook</a>
+  <span data-share-status role="status" aria-live="polite"></span>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('.share-actions').forEach(root => {
+    const title = root.dataset.shareTitle || document.title
+    const url = root.dataset.shareUrl || location.href
+    const native = root.querySelector<HTMLButtonElement>('[data-share]')
+    const copy = root.querySelector<HTMLButtonElement>('[data-copy]')
+    const status = root.querySelector<HTMLElement>('[data-share-status]')
+    const report = (message: string) => { if (status) status.textContent = message }
+    if (native && typeof navigator.share === 'function') {
+      native.hidden = false
+      native.addEventListener('click', async () => {
+        try { await navigator.share({ title, url }); report('Contenido compartido.') }
+        catch (error) { if (!(error instanceof DOMException && error.name === 'AbortError')) report('No se pudo compartir. Puedes copiar el enlace.') }
+      })
+    }
+    if (copy && navigator.clipboard) {
+      copy.hidden = false
+      copy.addEventListener('click', async () => {
+        try { await navigator.clipboard.writeText(url); report('Enlace copiado.') }
+        catch { report('No se pudo copiar. Utiliza la dirección de la página.') }
+      })
+    }
+  })
+</script>
+<style>
+  .share-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem}
+  .share-button{display:inline-flex;align-items:center;gap:.4rem;font:inherit;font-size:.8rem;font-weight:650;color:#1d3557;border:1px solid #c7d3df;background:white;border-radius:7px;padding:.5rem .7rem;text-decoration:none;min-height:38px}
+  .share-button:hover{border-color:#e63946;color:#a21b2b}
+  .share-actions [hidden]{display:none}
+  [data-share-status]{font-size:.78rem;color:#1d3557;flex-basis:100%}
+  [data-share-status]:empty{display:none}
+</style>

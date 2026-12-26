@@ -5,7 +5,29 @@ modelo: "Streetfighter V4 S"
 nombre_completo: "Ducati Streetfighter V4 S"
 tipo: "Naked"
 cilindraje: 1103
-actualizado: "2026-12-19"
+motor: "V4 a 90° Desmosedici Stradale, distribución desmodrómica, refrigeración líquida"
+potencia_hp: 211.1
+potencia_rpm: 13500
+torque_nm: 120
+torque_rpm: 11250
+alimentacion: "Inyección electrónica con dos inyectores por cilindro"
+transmision: "6 marchas, cadena"
+capacidad_tanque_l: 16
+peso_kg: 189
+base_peso: "En orden de marcha sin combustible"
+altura_asiento_mm: 845
+distancia_entre_ejes_mm: 1496
+suspension_delantera: "Öhlins NIX30 43 mm con ajuste electrónico"
+suspension_trasera: "Öhlins TTX36 con ajuste electrónico"
+recorrido_delantero_mm: 125
+recorrido_trasero_mm: 130
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "200/60 ZR17"
+freno_delantero: "Doble disco de 330 mm Brembo Hypure"
+freno_trasero: "Disco de 245 mm"
+abs: "Race eCBS"
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "Variante S de la Streetfighter V4. Las cifras de potencia del catálogo local no son uniformes, por lo que se omiten las no verificadas."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Versión S diferenciada"]
@@ -13,4 +35,6 @@ contras: ["Datos de potencia local inconsistentes"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Streetfighter V4 S"
     url: "https://www.ducaticolombia.co/streetfighter-v4-s/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/streetfighter/streetfighter-v4?tab=Specs"
 imagen: "/images/motos/ducati-streetfighter-v4-s.png"

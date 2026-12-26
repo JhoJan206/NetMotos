@@ -15,7 +15,20 @@ transmision: "5 velocidades"
 freno_delantero: "Disco de 310 mm"
 freno_trasero: "Disco de 255 mm"
 abs: "ABS"
-actualizado: "2026-12-19"
+capacidad_tanque_l: 14.5
+peso_kg: 228
+base_peso: "En orden de marcha, ficha colombiana"
+altura_asiento_mm: 790
+distancia_entre_ejes_mm: 1450
+llanta_delantero: "100/90-18"
+llanta_trasero: "150/70 R17"
+suspension_delantera: "Horquilla de 41 mm"
+suspension_trasera: "Dos amortiguadores con precarga ajustable"
+consumo_km_l: 24.39
+consumo_nota: "Conversión de 4.1 L/100 km de la ficha europea de la generación 2021."
+alcance_tecnico: "Las medidas y componentes fueron cotejados con la ficha de Triumph Colombia. Cuando se incluye consumo homologado europeo se identifica por separado; no equivale a una medición local."
+compresion: "11:1"
+actualizado: "2026-12-26"
 descripcion: "Clásica con motor de 900 cm³ y ruedas de radios, diferenciada de la T120."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]
@@ -23,4 +36,6 @@ contras: ["Consumo local no confirmado"]
 fuentes:
   - nombre: "Triumph — ficha colombiana Bonneville T100"
     url: "https://triumphcolombia.com/motos/modern-classics/bonneville-t100/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://es.triumphmotorcycles.com/motorcycles/classic/bonneville-t100/specification"
 imagen: "/images/motos/triumph-bonneville-t100.webp"

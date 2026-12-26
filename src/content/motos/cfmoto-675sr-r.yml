@@ -26,8 +26,7 @@ precio_nota: "Precio de referencia publicado por CFMOTO Colombia. Se toma el val
 capacidad_tanque_l: 15
 transmision: "Manual de 6 velocidades, embrague antirrebote"
 combustible: "Gasolina extra, según ficha del importador"
-imagen: "/images/motos/cfmoto-675sr-r-referencia.jpg"
-imagen_credito: {"autor":"802xr","origen":"https://commons.wikimedia.org/wiki/File:CFMoto_675SR-R.jpg","licencia":"CC BY 4.0","alcance":"Unidad de exhibición"}
+imagen: "/images/motos/cfmoto-675sr-r-actualizada.png"
 actualizado: "2026-12-13"
 descripcion: "El salto desde una 450SR incluye un tercer cilindro, doble disco delantero y 20 kg adicionales declarados en vacío. La diferencia de precio también compra suspensiones ajustables. Si tu prioridad es viajar con frecuencia, revisa el espacio disponible para equipaje en la unidad que te entregarán."
 pros:

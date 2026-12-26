@@ -23,10 +23,12 @@ abs: "En la rueda delantera"
 suspension_delantera: "Horquilla telescópica"
 suspension_trasera: "Monoamortiguador Pro-Arm"
 uso_diario: "La XR150L 2.0 y la XTZ150 de 2024 usan las mismas medidas nominales de rueda. Para una compra de uso mixto, verifica el tipo de llanta que te ofrecen y confirma el sistema de frenos si miras una XR usada anterior a esta versión ABS."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "La XR150L 2.0 permite arranque eléctrico y de pedal. Lleva rueda delantera de 19 y trasera de 17 pulgadas. La denominación ABS de esta ficha se refiere al disco delantero."
 pros: []
 contras: []
+precio_cop: 10590000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
   - nombre: "Honda Colombia · documentación técnica"
     url: "https://motos.honda.com.co/progresser/cotizar/XR-150L-20"

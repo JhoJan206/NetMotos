@@ -11,7 +11,21 @@ potencia_hp: 77.1
 potencia_rpm: 6100
 torque_nm: 106
 torque_rpm: 4000
-actualizado: "2026-12-19"
+transmision: "6 marchas"
+capacidad_tanque_l: 12
+peso_kg: 251
+base_peso: "En orden de marcha, ficha Colombia 2024"
+altura_asiento_mm: 690
+asiento_alternativo_mm: 700
+distancia_entre_ejes_mm: 1500
+llanta_delantero: "MT 90 B16"
+llanta_trasero: "150/80 R16"
+suspension_delantera: "Horquilla Showa de 47 mm"
+suspension_trasera: "Monoamortiguador con bieletas"
+freno_delantero: "Doble disco 310 mm Brembo"
+freno_trasero: "Disco 255 mm Nissin"
+abs: "ABS"
+actualizado: "2026-12-26"
 descripcion: "Variante Bobber con asiento individual y motor paralelo de 1200 cm³. Se utiliza la ficha técnica colombiana."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]

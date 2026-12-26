@@ -1,5 +1,6 @@
 ---
 import BaseLayout from './BaseLayout.astro'
+import ShareActions from '../components/ShareActions.astro'
 import AdSlot from '../components/AdSlot.astro'
 import { getCollection } from 'astro:content'
 import { findRelatedMotos, findRelatedArticles } from '../utils/related'
@@ -17,6 +18,8 @@ export interface Props {
     nota_revision?: string
     author?: string
     cover_image?: string
+    cover_alt?: string
+    cover_credit?: string
     body?: string
   }
   headings?: { depth:number; slug:string; text:string }[]
@@ -117,12 +120,14 @@ const schema = {
             </div>
             <h1>{post.title}</h1>
             <p class="blog-post-author">Por <a href={authorPath}>{authorName}</a></p>
+            <ShareActions title={post.title} path={`/blog/${post.slug}`} />
           </div>
 
           {post.cover_image && (
-            <div class="blog-post-cover">
-              <img src={post.cover_image} alt={post.title} fetchpriority="high" />
-            </div>
+            <figure class="blog-post-cover">
+              <img src={post.cover_image} alt={post.cover_alt || post.title} fetchpriority="high" />
+              {post.cover_credit && <figcaption>{post.cover_credit}</figcaption>}
+            </figure>
           )}
 
           {sections.length >= 3 && <nav class="article-toc" aria-label="Contenido del artículo"><h2>En este artículo</h2><ol>{sections.map(section=><li><a href={'#'+section.slug}>{section.text}</a></li>)}</ol></nav>}

@@ -11,7 +11,23 @@ torque_nm: 92
 torque_rpm: 8250
 altura_asiento_mm: 830
 asiento_alternativo_mm: 850
-actualizado: "2026-12-19"
+motor: "Bicilíndrico en V a 90°, 4 válvulas por cilindro, refrigeración líquida y distribución variable en admisión"
+alimentacion: "Inyección electrónica con acelerador electrónico"
+transmision: "6 marchas, cadena"
+capacidad_tanque_l: 19
+peso_kg: 202
+base_peso: "En orden de marcha sin combustible"
+suspension_delantera: "Horquilla invertida Marzocchi 45 mm, control electrónico Skyhook"
+suspension_trasera: "Monoamortiguador Sachs con regulación electrónica Skyhook"
+recorrido_delantero_mm: 170
+recorrido_trasero_mm: 170
+llanta_delantero: "120/70 ZR19"
+llanta_trasero: "170/60 ZR17"
+freno_delantero: "Doble disco de 320 mm Brembo"
+freno_trasero: "Disco de 265 mm"
+abs: "ABS en curva"
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "Multistrada de la familia V2 de 890 cm³. La altura del asiento admite la configuración alternativa indicada por la marca."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Altura de asiento configurable"]
@@ -19,4 +35,6 @@ contras: ["Peso omitido por discrepancia entre secciones de la ficha"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Multistrada V2 S"
     url: "https://www.ducaticolombia.co/multistrada-v2-s/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/multistrada/multistrada-v2"
 imagen: "/images/motos/ducati-multistrada-v2-s.png"

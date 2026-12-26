@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content'
+import SocialLinks from './SocialLinks.astro'
 import { slugify } from '../utils/slugify'
 
 const motos = await getCollection('motos')
@@ -9,8 +10,9 @@ const marcas = [...new Set(motos.map(moto => moto.data.marca))].sort((a, b) => a
 <footer class="footer">
     <div class="container footer-inner">
     <div class="footer-col">
-      <h4>NetMotos</h4>
+      <a href="/" class="footer-brand"><img src="/images/Logo.png" alt="" width="38" height="38"/><strong>NetMotos</strong></a>
       <p>Portal independiente de fichas técnicas de motos en Colombia.</p>
+      <SocialLinks compact />
     </div>
     <div class="footer-col">
       <h4>Herramientas</h4>

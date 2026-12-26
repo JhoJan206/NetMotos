@@ -19,10 +19,14 @@ llanta_delantero: "80/100 R17"
 llanta_trasero: "100/90 R17"
 suspension_trasera: "Monoamortiguador ajustable en precarga"
 nota_version: "Datos del catálogo colombiano de la Raider 125 carburada. El documento de la Raider FI es distinto y no debe usarse para confirmar la potencia de esta versión."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "Esta Raider utiliza carburador. Auteco también documenta una Raider FI con distinta potencia. Comprueba la versión al comparar ofertas. En la carburada, la ficha indica cinco marchas y 10 litros de tanque."
 pros: []
 contras: []
+precio_cop: 7799999
+precio_nota: "Precio de lista anterior al descuento publicado por Auteco para Raider 125 carburada; consulta del 26 de diciembre de 2026."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.auteco.com.co/tvs"
   - nombre: "Auteco · Raider 125 carburada"
     url: "https://blog.auteco.com.co/wp-content/uploads/2026/09/CATALOGO-DE-PARTES-RAIDER-125-CARB-09.26.2-1.pdf#page=67"

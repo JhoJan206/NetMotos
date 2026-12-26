@@ -12,7 +12,25 @@ potencia_hp: 113.5
 potencia_rpm: 10750
 torque_nm: 84
 torque_rpm: 8500
-actualizado: "2026-12-19"
+capacidad_tanque_l: 18.6
+peso_kg: 214
+base_peso: "En orden de marcha"
+altura_asiento_mm: 835
+distancia_entre_ejes_mm: 1422
+llanta_delantero: "120/70 R17"
+llanta_trasero: "180/55 R17"
+suspension_delantera: "Horquilla invertida Showa de 41 mm regulable"
+suspension_trasera: "Monoamortiguador Showa con precarga remota y ajuste de extensión"
+recorrido_delantero_mm: 150
+recorrido_trasero_mm: 150
+freno_delantero: "Doble disco 310 mm con pinzas radiales"
+freno_trasero: "Disco 255 mm Nissin"
+abs: "ABS en curva"
+consumo_km_l: 21.28
+consumo_nota: "Conversión de 4,7 L/100 km de la ficha europea."
+alcance_tecnico: "Las medidas y componentes fueron cotejados con la ficha de Triumph Colombia. Cuando se incluye consumo homologado europeo se identifica por separado; no equivale a una medición local."
+compresion: "13,2:1"
+actualizado: "2026-12-26"
 descripcion: "La Tiger Sport 800 utiliza un tricilíndrico de 798 cm³ distinto del de la Tiger 900."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]
@@ -20,4 +38,6 @@ contras: ["Consumo local no confirmado"]
 fuentes:
   - nombre: "Triumph — ficha colombiana Tiger Sport 800"
     url: "https://triumphcolombia.com/motos/adventure/nueva-tiger-sport-800/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://es.triumphmotorcycles.com/motorcycles/adventure/tiger-sport-800/specification"
 imagen: "/images/motos/triumph-tiger-sport-800.webp"

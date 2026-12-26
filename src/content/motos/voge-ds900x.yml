@@ -17,12 +17,16 @@ freno_delantero: "Doble disco Brembo ABS"
 freno_trasero: "Disco Brembo ABS"
 suspension_delantera: "Horquilla invertida KYB"
 suspension_trasera: "Monoamortiguador KYB ajustable"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "La DS900X utiliza un bicilíndrico de 895 cc, suspensiones KYB y frenos Brembo. Su depósito se publica en galones estadounidenses y se expresa aquí en litros."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Suspensión trasera con ajuste de extensión y precarga."]
 contras: ["La fuente web no indica el peso en una base definida."]
+precio_cop: 51990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aktmotos.com/motos-akt/akt-voge"
   - nombre: "Voge — ficha colombiana DS900X"
     url: "https://aktmotos.com/motos-akt/aventura/ds900x/"
 imagen: "/images/motos/voge-ds900x.webp"

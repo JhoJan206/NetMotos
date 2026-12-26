@@ -7,7 +7,27 @@ tipo: "Naked"
 cilindraje: 1160
 peso_kg: 198
 base_peso: "En orden de marcha"
-actualizado: "2026-12-19"
+potencia_hp: 177.55
+potencia_rpm: 10750
+torque_nm: 125
+torque_rpm: 9000
+motor: "Tricilíndrico en línea DOHC, refrigeración líquida"
+alimentacion: "Inyección electrónica secuencial multipunto"
+transmision: "6 marchas"
+capacidad_tanque_l: 15.5
+altura_asiento_mm: 830
+distancia_entre_ejes_mm: 1445
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+suspension_delantera: "Öhlins NIX30 de 43 mm regulable"
+suspension_trasera: "Öhlins TTX36 regulable"
+recorrido_delantero_mm: 120
+recorrido_trasero_mm: 120
+freno_delantero: "Doble disco 320 mm Brembo Stylema"
+freno_trasero: "Disco 220 mm Brembo"
+abs: "ABS optimizado para curvas"
+compresion: "13,2:1"
+actualizado: "2026-12-26"
 descripcion: "Modelo naked con motor de 1160 cm³ y peso declarado por el distribuidor colombiano."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]

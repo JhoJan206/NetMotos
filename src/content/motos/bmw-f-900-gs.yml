@@ -1,0 +1,39 @@
+id: "bmw-f-900-gs"
+slug: "bmw-f-900-gs"
+marca: "BMW"
+modelo: "F 900 GS"
+nombre_completo: "BMW F 900 GS"
+tipo: "Doble Propósito"
+anio: 2027
+cilindraje: 895
+potencia_hp: 103.26
+potencia_rpm: 8500
+torque_nm: 93
+torque_rpm: 6750
+motor: "Bicilíndrico en línea refrigerado por líquido"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 14.5
+consumo_km_l: 22.73
+consumo_nota: "Conversión de 4.4 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 219
+base_peso: "En orden de marcha, especificación europea"
+freno_delantero: "Dos discos de 305 mm"
+freno_trasero: "Disco de 265 mm"
+llanta_delantero: "90/90 -21"
+llanta_trasero: "150/70 R17"
+abs: "BMW Motorrad ABS"
+precio_cop: 74990000
+precio_nota: "Valor publicado para la versión Black (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 835 mm - 890 mm."
+descripcion: "Adventure bicilíndrica con rueda delantera de 21 pulgadas y depósito de 14,5 litros."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/adventure/f900gs/technicaldata.html"
+imagen: "/images/motos/bmw-f-900-gs.png"

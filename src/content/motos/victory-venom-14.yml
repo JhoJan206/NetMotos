@@ -13,12 +13,16 @@ torque_rpm: 7000
 freno_delantero: "Disco 256 mm"
 freno_trasero: "Disco 220 mm"
 motor: "Monocilíndrico cuatro tiempos SOHC"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Modelo de la familia Venom con chasis tipo trellis y motor de 149,4 cm³."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Disco en ambos ejes"]
 contras: ["Consumo local no confirmado"]
+precio_cop: 7299000
+precio_nota: "Valor de lista anunciado para la variante colombiana Trakku; puede variar según año o equipamiento."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.auteco.com.co/victory"
   - nombre: "Victory — ficha colombiana Venom 14"
     url: "https://www.auteco.com.co/moto-victory-venom-14-trakku/p"
 imagen: "/images/motos/victory-venom-14.png"

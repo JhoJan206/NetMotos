@@ -1,0 +1,41 @@
+id: "bmw-f-450-gs"
+slug: "bmw-f-450-gs"
+marca: "BMW"
+modelo: "F 450 GS"
+nombre_completo: "BMW F 450 GS"
+tipo: "Doble Propósito"
+anio: 2027
+cilindraje: 420
+potencia_hp: 46.94
+potencia_rpm: 8750
+torque_nm: 43
+torque_rpm: 6750
+motor: "Bicilíndrico en línea refrigerado por líquido"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 14
+consumo_km_l: 26.32
+consumo_nota: "Conversión de 3,8 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 178
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "Horquilla invertida de 43 mm"
+suspension_trasera: "Monoamortiguador"
+freno_delantero: "Disco de 310 mm"
+freno_trasero: "Disco de 240 mm"
+llanta_delantero: "100/90 -19"
+llanta_trasero: "130/80 -17"
+abs: "BMW Motorrad ABS Pro"
+precio_cop: 46990000
+precio_nota: "Valor publicado para la versión Black (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 830 mm - 860 mm."
+descripcion: "Adventure de 420 cc, ruedas de 19 y 17 pulgadas y motor bicilíndrico refrigerado por líquido."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/adventure/f450gs/technicaldata.html"
+imagen: "/images/motos/bmw-f-450-gs.png"

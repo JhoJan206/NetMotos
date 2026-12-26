@@ -137,3 +137,40 @@ Pendientes al 19 de diciembre de 2026: dos referencias de las que solo se locali
 - husqvarna-fs-450
 
 Las 14 fichas nuevas tienen imagen original con transparencia comprobada. Las referencias del catálogo colombiano se complementaron con imágenes de la misma versión en otros mercados cuando no se halló un archivo transparente local; las fuentes están en la tabla.
+
+
+## BMW Motorrad — actualización 2026-12-26
+
+Imágenes originales de catálogo, con canal alfa comprobado.
+
+- bmw-s-1000-rr: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/4f7e017c-e246-47dc-a949-af6a561df454___6c17e180e9f8c19c1e05f464631f4371.png (4f7e017c-e246-47dc-a949-af6a561df454___6c17e180e9f8c19c1e05f464631f4371.png, 1440 px).
+- bmw-f-450-rr: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/e3a094f3-4a29-4bbb-bd7a-d39764e2722b___d4edc39dc56ce2dbe42e60df7bcfeead.png (e3a094f3-4a29-4bbb-bd7a-d39764e2722b___d4edc39dc56ce2dbe42e60df7bcfeead.png, 1440 px).
+- bmw-m-1000-xr: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/410f20b9-99cb-4bb0-b360-1aa9e75e10f4___c02bfface61d0ebeccb5699e5b540f42.png (410f20b9-99cb-4bb0-b360-1aa9e75e10f4___c02bfface61d0ebeccb5699e5b540f42.png, 1440 px).
+- bmw-s-1000-xr: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/6aeb9247-a09e-4ac9-8cfd-ae25789a1002___54803b7af4018bbb67c34e04e80d6236.png (6aeb9247-a09e-4ac9-8cfd-ae25789a1002___54803b7af4018bbb67c34e04e80d6236.png, 1440 px).
+- bmw-m-1000-r: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/7a6c0da7-a36c-4032-bd90-d3427fd4e058___4fd2f782e185dbd40a0d4c189eda77c8.png (7a6c0da7-a36c-4032-bd90-d3427fd4e058___4fd2f782e185dbd40a0d4c189eda77c8.png, 1440 px).
+- bmw-s-1000-r: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/dbebd170-b267-4b0c-844b-a1943b667ba7___fb32e63824820f963c9c8a7a0d66338b.png (dbebd170-b267-4b0c-844b-a1943b667ba7___fb32e63824820f963c9c8a7a0d66338b.png, 1440 px).
+- bmw-f-900-r: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/d51d92d5-9a31-41a3-b597-bc9455c6cfe5___84c97be1c535362bc3b6bbaaad993779.png (d51d92d5-9a31-41a3-b597-bc9455c6cfe5___84c97be1c535362bc3b6bbaaad993779.png, 1440 px).
+- bmw-f-450-r: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/e3d86968-c863-4670-8931-4a209208d64b___45a029f7ab22ed227c95a67fa88414b3.png (e3d86968-c863-4670-8931-4a209208d64b___45a029f7ab22ed227c95a67fa88414b3.png, 1440 px).
+- bmw-r-1300-gs: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/38c91f62-42f1-49d4-94af-2a21009c0c74___6ea3617e9cdb118f3829054b6a8db8b7.png (38c91f62-42f1-49d4-94af-2a21009c0c74___6ea3617e9cdb118f3829054b6a8db8b7.png, 1440 px).
+- bmw-r-1300-gs-adventure: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/a64f89e6-c608-4ee7-9d38-26c48371dd82___3d36983ad80eaa08d8a4825b99b71e35.png (a64f89e6-c608-4ee7-9d38-26c48371dd82___3d36983ad80eaa08d8a4825b99b71e35.png, 1440 px).
+- bmw-f-900-gs-adventure: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/ea8c8f79-8d3b-4294-9b45-35bea288adcd___dac9d3d56a24de5e76bbf2e2ffb53b7e.png (ea8c8f79-8d3b-4294-9b45-35bea288adcd___dac9d3d56a24de5e76bbf2e2ffb53b7e.png, 1440 px).
+- bmw-f-800-gs: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/17849ae0-34c0-4205-a100-2c11a228a324___c441b6c1a22c3e256fbd7f8378c7a5b0.png (17849ae0-34c0-4205-a100-2c11a228a324___c441b6c1a22c3e256fbd7f8378c7a5b0.png, 1440 px).
+- bmw-c-400-gt: https://tiendaonlinebmwmotorrad.vtexassets.com/assets/vtex.file-manager-graphql/images/cb8ec8d5-f42f-4ebe-982c-a44ea87f95a1___8ed4e67f0c707295647ee4a359c8a6ab.png (cb8ec8d5-f42f-4ebe-982c-a44ea87f95a1___8ed4e67f0c707295647ee4a359c8a6ab.png, 1440 px).
+- bmw-f-900-xr: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (conf-bmw-f-900-xr.png, 1440 px).
+- bmw-r-1300-rt: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (conf-bmw-r-1300-rt.png, 1440 px).
+- bmw-f-900-gs: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (conf-bmw-f-900-gs.png, 1440 px).
+- bmw-f-450-gs: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (BMW-F-450-GS-Black-2026.png, 1440 px).
+- bmw-r-12-g-s: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (conf-bmw-r-12-g-s.png, 1440 px).
+- bmw-r-12-ninet: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (conf-bmw-r-12-ninet.png, 1440 px).
+- bmw-c-400-x: https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO (conf-bmw-c-400-x.png, 1440 px).
+
+- bmw-r-12: https://www.bmw-motorrad-co2moto.fr/data/upload/1040x735plan-de-travail-1-23kb1.png (distribuidor BMW Francia, imagen original con alfa; referencia visual de la misma familia).
+
+## Fotografías actualizadas 2026-12-26
+
+- cfmoto-1000mt-x: https://www.cfmoto.com/content/dam/cfmoto/site/global/product/motorcycle/mt----mult-touring/1000mtx/model/model4.png
+- cfmoto-675sr-r: https://cfimages.cfmoto.com/cfmoto/sr675srrmf_834816097c.png
+- tvs-apache-rtr-160: https://auteco.vtexassets.com/arquivos/ids/1599016/TVS-apache-160-FI-NG-Thumbnail.webp?v=639238083379700000
+- tvs-apache-rtr-200-4v-xc-fi-abs: https://auteco.vtexassets.com/arquivos/ids/1599067/TVS-Apache-200-FI-NG-Thumbnail.webp?v=639238088312570000
+- honda-nx500: https://catalogo.honda.motoshondaconcesionarios.com/images/reference/c29ee99c2f53f8-NX500-Blanca_0.png
+- kawasaki-z400: https://upload.wikimedia.org/wikipedia/commons/6/67/Z400_2023.png

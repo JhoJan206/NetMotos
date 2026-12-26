@@ -5,9 +5,32 @@ modelo: "Speed Twin 900"
 nombre_completo: "Triumph Speed Twin 900"
 tipo: "Clásica"
 cilindraje: 900
-motor: "Bicilíndrico paralelo, refrigeración líquida"
-alimentacion: "Inyección electrónica"
-actualizado: "2026-12-19"
+motor: "Bicilíndrico paralelo SOHC, refrigeración líquida"
+alimentacion: "Inyección electrónica multipunto"
+transmision: "5 marchas"
+capacidad_tanque_l: 12
+peso_kg: 216
+base_peso: "En orden de marcha"
+altura_asiento_mm: 780
+distancia_entre_ejes_mm: 1435
+llanta_delantero: "100/90-18"
+llanta_trasero: "150/70 R17"
+suspension_delantera: "Horquilla invertida Marzocchi 43 mm"
+suspension_trasera: "Doble Marzocchi con depósitos externos"
+recorrido_delantero_mm: 120
+recorrido_trasero_mm: 116
+freno_delantero: "Disco 320 mm"
+freno_trasero: "Disco 255 mm Nissin"
+abs: "ABS optimizado para curva"
+consumo_km_l: 25
+consumo_nota: "Conversión de 4,0 L/100 km de la ficha europea."
+alcance_tecnico: "Las medidas y componentes fueron cotejados con la ficha de Triumph Colombia. Cuando se incluye consumo homologado europeo se identifica por separado; no equivale a una medición local."
+potencia_hp: 64.1
+potencia_rpm: 7500
+torque_nm: 80
+torque_rpm: 3800
+compresion: "11:1"
+actualizado: "2026-12-26"
 descripcion: "Clásica de la familia Speed Twin con bicilíndrico de 900 cm³. Se prioriza la versión nueva del catálogo local."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]
@@ -15,4 +38,6 @@ contras: ["Consumo local no confirmado"]
 fuentes:
   - nombre: "Triumph — ficha colombiana Speed Twin 900"
     url: "https://triumphcolombia.com/motos/hidden/nueva-speed-twin-900/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://es.triumphmotorcycles.com/motorcycles/classic/bonneville-speed-twin-900/specification"
 imagen: "/images/motos/triumph-speed-twin-900.webp"

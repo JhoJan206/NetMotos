@@ -1,9 +1,11 @@
 ---
+import { socialProfiles } from '../utils/social'
 import Navbar from '../components/Navbar.astro'
 import Footer from '../components/Footer.astro'
 import CookieConsent from '../components/CookieConsent'
 import '../styles/global.css'
 import '../styles/components.css'
+import '../styles/polish.css'
 
 export interface Props {
   title: string
@@ -42,6 +44,7 @@ const schemas: any[] = canonical === '/' ? [
     '@id': new URL('/#organization', site).href,
     name: 'NetMotos',
     url: site.href,
+    ...(socialProfiles.some(profile => profile.url) ? { sameAs: socialProfiles.flatMap(profile => profile.url ? [profile.url] : []) } : {}),
     logo: { '@type': 'ImageObject', url: new URL('/images/logo-netmotos.png', site).href },
   },
 ] : []

@@ -1,0 +1,88 @@
+:root {
+  --color-bg:#f4f6f9;
+  --color-border:#dce3eb;
+  --color-text:#202d3b;
+  --color-text-muted:#526173;
+  --color-primary-dark:#ad2334;
+  --shadow-sm:0 2px 7px #182e4710;
+  --shadow-md:0 5px 18px #182e4715;
+  --shadow-lg:0 10px 32px #182e471c;
+  --radius-md:12px;
+  --radius-lg:16px;
+}
+.container{padding-inline:clamp(16px,3vw,28px)}
+.page-wrapper{padding-top:calc(var(--nav-height) + 32px)}
+h1,h2,h3{letter-spacing:-.025em}
+.section-title{gap:12px;margin-bottom:22px;padding-bottom:12px;border-bottom:1px solid var(--color-border)}
+.section-title::before{content:"";width:4px;height:1.25em;border-radius:4px;background:#e63946;flex:none}
+.section-title::after{display:none}
+.section-title h1,.section-title h2{white-space:normal;min-width:0;overflow-wrap:anywhere}
+.section-title h1{font-size:clamp(1.6rem,3vw,2rem)}
+.listing-intro{max-width:88ch;color:var(--color-text-muted)}
+.navbar{background:#1d3557;box-shadow:0 4px 14px #091a2e26}
+.navbar-brand:hover{color:white}
+.nav-menu{gap:3px}
+.nav-menu a{padding:9px 12px;color:#eef2f8}
+.nav-menu a.active{border-bottom:0;box-shadow:inset 0 -2px #ed5260;background:#ffffff19}
+.btn{border-radius:8px;min-height:42px;transition:background .18s,color .18s,border-color .18s,box-shadow .18s}
+.btn-primary{background:#c02b3b}
+.btn-outline{border-width:1px;border-color:#bd2939;color:#ad2334}
+.btn-sm{min-height:35px;padding:7px 13px}
+.btn-primary:hover,.btn-secondary:hover{transform:none}
+.moto-card,.blog-card,.tool-card,.directory-card,.sidebar-card,.calc-form{border:1px solid var(--color-border);border-radius:var(--radius-md);box-shadow:var(--shadow-sm)}
+.moto-card,.blog-card{display:flex;flex-direction:column;min-width:0;animation:none;transition:box-shadow .2s,border-color .2s,transform .2s}
+.moto-card:hover,.blog-card:hover,.tool-card:hover{transform:translateY(-2px);box-shadow:var(--shadow-md);border-color:#b9c7d5}
+.moto-card-image{height:auto;aspect-ratio:16/10;background:radial-gradient(ellipse at 50% 40%,#fff,#edf1f5);border-bottom:1px solid #e7ecf1}
+.moto-card-img{object-fit:contain;padding:12px}
+.moto-card-body,.blog-card-body{display:flex;flex-direction:column;flex:1;padding:17px;min-width:0}
+.moto-card-header{gap:7px;flex-wrap:wrap}
+.moto-marca{color:#ac2333}
+.moto-tipo{color:#405369;background:#edf1f5;border-radius:5px}
+.moto-card-title{line-height:1.25;overflow-wrap:anywhere}
+.moto-card-title a{font-size:1.15rem}
+.moto-card-specs{gap:6px;margin-top:auto}
+.moto-card-specs span{background:#f4f6f8;border-radius:6px;padding:5px 8px;color:#405369;font-weight:550}
+.moto-card-footer{gap:8px;flex-wrap:wrap;margin-top:auto}
+.moto-precio{font-variant-numeric:tabular-nums;font-size:clamp(.9rem,1.6vw,1.05rem)}
+.blog-card-image{height:auto;aspect-ratio:16/9;border-bottom:1px solid #e7ecf1}
+.blog-card-meta{gap:8px;flex-wrap:wrap}
+.blog-card-title{font-size:1.125rem;line-height:1.35}
+.blog-card-excerpt{line-height:1.6}
+.blog-card-footer{margin-top:auto}
+.tag{letter-spacing:.02em}
+.tag-guias{color:#8a4a0e}
+.tag-seguridad-vial{background:#ffd6e8;color:#8e2d5b}
+.ficha-header{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(20px,4vw,36px);align-items:start}
+.ficha-image{display:block;width:100%;height:auto;aspect-ratio:4/3;background:radial-gradient(ellipse at 50% 40%,#fff,#edf1f5);border:1px solid var(--color-border)}
+.ficha-img{object-fit:contain;padding:14px}
+.ficha-header-info h1{font-size:clamp(1.75rem,3.5vw,2.65rem);overflow-wrap:anywhere}
+.specs-table tr:nth-child(even){background:#f5f7fa}
+.specs-table td{overflow-wrap:anywhere}
+.blog-post-header h1{font-size:clamp(1.75rem,3.6vw,2.6rem);line-height:1.15;overflow-wrap:anywhere}
+.blog-post-cover{background:white;border:1px solid var(--color-border);box-shadow:var(--shadow-sm)}
+.blog-post-cover img{max-height:none}
+.blog-post-cover figcaption{font-size:.78rem;line-height:1.5;color:#526173;padding:9px 12px;background:#fff}
+.calc-field input,.calc-field select{border-radius:8px}
+.filtros-bar .search-input,.filtros-bar select{border:1px solid #c9d5e0;border-radius:8px;min-height:44px;background:#fff}
+.filtros-bar .search-input:focus,.filtros-bar select:focus{border-color:#ad2334}
+.filtros-bar .sort-select{border-width:1px!important;border-color:#c9d5e0!important}
+.directory-card:hover{color:#ad2334;box-shadow:var(--shadow-md)}
+.footer{background:#172d48;margin-top:48px;padding-top:40px}
+.footer-inner{grid-template-columns:1.3fr .9fr .9fr 1.4fr .9fr;gap:24px}
+.footer-col{min-width:0}
+.footer-col--marcas{columns:2;column-gap:14px}
+.footer-col--marcas h4{column-span:all}
+.footer-col .footer-brand{display:flex;align-items:center;gap:.65rem;color:white;font-size:1.25rem;margin-bottom:12px}
+.footer-brand img{border-radius:8px;background:white;object-fit:contain}
+.footer-col a:not(.social-link){overflow-wrap:anywhere}
+.footer-col a:not(.social-link):hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.footer-col .social-link{display:flex;background:#fff;color:#1d3557}
+.footer-col .social-link:hover{color:#ad2334}
+.footer-col .social-link .social-copy{display:flex;color:inherit;margin:0}
+.footer-bottom{border-top:1px solid #ffffff22;margin-top:24px;padding-top:18px;color:#c5d4e4;font-size:.82rem}
+#archivo-blog>div{min-width:0}
+#archivo-blog .blog-card{height:100%}
+@media(max-width:1024px){.footer-inner{grid-template-columns:1fr 1fr 1fr}.nav-menu a{padding-inline:9px}}
+@media(max-width:768px){.page-wrapper{padding-top:calc(var(--nav-height) + 24px)}.ficha-header{grid-template-columns:minmax(0,1fr)}.ficha-image{max-height:380px}.footer-inner{grid-template-columns:1fr 1fr}.footer-col--marcas{columns:1}.nav-menu a{padding:12px 16px}.grid-3{gap:16px}}
+@media(max-width:480px){.footer-inner{grid-template-columns:1fr 1fr;gap:20px}.footer-col:first-child,.footer-col--marcas{grid-column:1/-1}.footer-col--marcas{columns:2}.moto-card-body,.blog-card-body{padding:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.moto-card:hover,.blog-card:hover,.tool-card:hover{transform:none}}

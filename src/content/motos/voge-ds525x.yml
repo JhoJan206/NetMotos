@@ -15,12 +15,16 @@ altura_asiento_mm: 820
 distancia_suelo_mm: 200
 motor: "Bicilíndrico DOHC"
 freno_delantero: "Doble disco Nissin con ABS"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "La DS525X tiene un motor bicilíndrico de 494 cc. La ficha de AKT señala un depósito de 4,4 galones estadounidenses y una altura de sillín de 820 mm."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Distancia al suelo publicada de 200 mm."]
 contras: ["La cifra de tanque ha sido convertida de galones y redondeada."]
+precio_cop: 31990000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aktmotos.com/motos-akt/akt-voge"
   - nombre: "Voge — ficha colombiana DS525X"
     url: "https://aktmotos.com/motos-akt/aventura/ds525x/"
 imagen: "/images/motos/voge-ds525x.webp"

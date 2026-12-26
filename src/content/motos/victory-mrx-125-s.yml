@@ -24,12 +24,16 @@ freno_delantero: "Disco 267 mm"
 freno_trasero: "Tambor 130 mm"
 llanta_delantero: "90/90 R17"
 llanta_trasero: "110/90 R16"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Versión S de la MRX 125, con ruedas de 17 y 16 pulgadas y freno trasero de tambor según tabla técnica; el texto comercial contradice ese dato."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Asiento de 780 mm","Frenado combinado"]
 contras: ["Freno posterior de tambor según tabla"]
+precio_cop: 8290000
+precio_nota: "Valor de lista anunciado para la variante colombiana Trakku; puede variar según año o equipamiento."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.auteco.com.co/victory"
   - nombre: "Victory — ficha colombiana MRX 125 S"
     url: "https://www.auteco.com.co/moto-victory-mrx-125-s-trakku/p"
 imagen: "/images/motos/victory-mrx-125-s.png"

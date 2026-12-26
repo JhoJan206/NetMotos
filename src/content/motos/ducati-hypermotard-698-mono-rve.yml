@@ -8,7 +8,26 @@ cilindraje: 659
 potencia_hp: 76.4
 torque_nm: 63
 motor: "Monocilíndrico"
-actualizado: "2026-12-19"
+alimentacion: "Inyección electrónica, acelerador electrónico"
+transmision: "6 marchas, cadena"
+capacidad_tanque_l: 12
+peso_kg: 151
+base_peso: "En orden de marcha sin combustible"
+altura_asiento_mm: 904
+distancia_entre_ejes_mm: 1443
+suspension_delantera: "Marzocchi 45 mm ajustable"
+suspension_trasera: "Monoamortiguador Sachs regulable"
+recorrido_delantero_mm: 215
+recorrido_trasero_mm: 240
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "160/60 ZR17"
+freno_delantero: "Disco 330 mm Brembo"
+freno_trasero: "Disco 245 mm"
+abs: "Bosch en curva"
+consumo_km_l: 20.83
+consumo_nota: "Conversión de 4,8 L/100 km de la ficha Euro 5+."
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "Variante de la Hypermotard de un solo cilindro, con arquitectura distinta a la Hypermotard V2. La cifra de potencia se convirtió desde CV."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor monocilíndrico identificado"]
@@ -16,4 +35,6 @@ contras: ["Consumo local no publicado"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Hypermotard 698 Mono RVE"
     url: "https://www.ducaticolombia.co/hypermotard-698-mono-rve/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/motard/hypermotard-698-mono"
 imagen: "/images/motos/ducati-hypermotard-698-mono-rve.png"

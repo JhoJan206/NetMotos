@@ -22,12 +22,16 @@ suspension_delantera: "Telescópica hidráulica 33 mm"
 suspension_trasera: "Doble amortiguador, precarga ajustable"
 llanta_delantero: "100/80-14"
 llanta_trasero: "120/70-14"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Scooter de 149,2 cm³ con refrigeración líquida, inyección y frenos ABS."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["ABS","Asiento de 770 mm"]
 contras: ["Gasolina extra según fabricante"]
+precio_cop: 13090000
+precio_nota: "Valor de lista anunciado para la variante colombiana Trakku; puede variar según año o equipamiento."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.auteco.com.co/victory"
   - nombre: "Victory — ficha colombiana BET ABS"
     url: "https://www.auteco.com.co/moto-victory-bet-abs-trakku/p"
 imagen: "/images/motos/victory-bet-abs.png"

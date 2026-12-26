@@ -23,12 +23,16 @@ freno_delantero: "Disco 256 mm"
 freno_trasero: "Disco 220 mm"
 llanta_delantero: "80/90-17"
 llanta_trasero: "130/70-17"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Naked de estética deportiva y bastidor tipo trellis, con motor carburado de 199,5 cm³."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Discos en ambos ejes","Depósito de 14 litros"]
 contras: ["Sistema ABS no especificado"]
+precio_cop: 8649000
+precio_nota: "Valor de lista anunciado para la variante colombiana Trakku; puede variar según año o equipamiento."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://www.auteco.com.co/victory"
   - nombre: "Victory — ficha colombiana Venom 18"
     url: "https://www.auteco.com.co/moto-victory-venom-18-trakku/p"
 imagen: "/images/motos/victory-venom-18.png"

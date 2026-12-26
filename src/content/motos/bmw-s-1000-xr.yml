@@ -1,0 +1,41 @@
+id: "bmw-s-1000-xr"
+slug: "bmw-s-1000-xr"
+marca: "BMW"
+modelo: "S 1000 XR"
+nombre_completo: "BMW S 1000 XR"
+tipo: "Touring"
+anio: 2027
+cilindraje: 999
+potencia_hp: 167.63
+potencia_rpm: 11000
+torque_nm: 114
+torque_rpm: 9250
+motor: "Cuatro cilindros en línea, refrigeración líquida"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cadena"
+capacidad_tanque_l: 20
+consumo_km_l: 16.13
+consumo_nota: "Conversión de 6,2 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 227
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "Horquilla invertida de 45 mm, DDC"
+suspension_trasera: "Monoamortiguador de ajuste electrónico"
+freno_delantero: "Dos discos de 320 mm"
+freno_trasero: "Disco de 265 mm"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+abs: "BMW Motorrad ABS"
+precio_cop: 117990000
+precio_nota: "Valor publicado para la versión Dynamic (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 790 mm - 850 mm."
+descripcion: "La XR de cuatro cilindros combina un depósito de 20 litros con una configuración de turismo deportivo."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/sport/s1000xr/technicaldata.html"
+imagen: "/images/motos/bmw-s-1000-xr.png"

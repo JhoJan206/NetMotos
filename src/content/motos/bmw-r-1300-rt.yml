@@ -1,0 +1,41 @@
+id: "bmw-r-1300-rt"
+slug: "bmw-r-1300-rt"
+marca: "BMW"
+modelo: "R 1300 RT"
+nombre_completo: "BMW R 1300 RT"
+tipo: "Touring"
+anio: 2026
+cilindraje: 1300
+potencia_hp: 143.49
+potencia_rpm: 7750
+torque_nm: 149
+torque_rpm: 6500
+motor: "Bóxer bicilíndrico refrigerado por aire y líquido, ShiftCam"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cardán"
+capacidad_tanque_l: 24
+consumo_km_l: 20.41
+consumo_nota: "Conversión de 4.9 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 281
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "BMW EVO Telelever"
+suspension_trasera: "BMW Paralever con monoamortiguador"
+freno_delantero: "Dos discos de 310 mm"
+freno_trasero: "Disco de 285 mm"
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+abs: "BMW Motorrad ABS Pro"
+precio_cop: 149990000
+precio_nota: "Valor publicado para la versión Dynamic (2026) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 780 mm - 860 mm."
+descripcion: "Turismo de motor bóxer con transmisión por cardán, ruedas de 17 pulgadas y depósito de 24 litros."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/tour/r1300rt/technicaldata.html"
+imagen: "/images/motos/bmw-r-1300-rt.png"

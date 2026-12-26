@@ -1,0 +1,42 @@
+id: "bmw-r-1300-gs"
+slug: "bmw-r-1300-gs"
+marca: "BMW"
+modelo: "R 1300 GS"
+nombre_completo: "BMW R 1300 GS"
+tipo: "Doble Propósito"
+anio: 2027
+cilindraje: 1300
+potencia_hp: 143.49
+potencia_rpm: 7750
+torque_nm: 149
+torque_rpm: 6500
+motor: "Bóxer bicilíndrico refrigerado por aire y líquido, ShiftCam"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cardán"
+capacidad_tanque_l: 19
+consumo_km_l: 20.83
+consumo_nota: "Conversión de 4.8 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 237
+base_peso: "En orden de marcha, especificación europea"
+altura_asiento_mm: 850
+suspension_delantera: "BMW EVO Telelever"
+suspension_trasera: "BMW Paralever con monoamortiguador"
+freno_delantero: "Dos discos de 310 mm"
+freno_trasero: "Disco de 285 mm"
+llanta_delantero: "120/70 R19"
+llanta_trasero: "170/60 R17"
+abs: "BMW Motorrad ABS Pro"
+precio_cop: 129990000
+precio_nota: "Valor publicado para la versión Pure Red (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados."
+descripcion: "Maxitrail con motor bóxer de 1300 cc, cardán y suspensión Telelever y Paralever."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/adventure/r1300gs/technicaldata.html"
+imagen: "/images/motos/bmw-r-1300-gs.png"

@@ -7,7 +7,28 @@ tipo: "Naked"
 cilindraje: 890
 potencia_hp: 118
 potencia_rpm: 10750
-actualizado: "2026-12-19"
+motor: "Bicilíndrico en V a 90°, 4 válvulas por cilindro, refrigeración líquida y distribución variable en admisión"
+alimentacion: "Inyección electrónica con acelerador electrónico"
+transmision: "6 marchas, cadena"
+combustible: "Gasolina"
+abs: "Bosch con función en curva"
+capacidad_tanque_l: 15
+llanta_delantero: "120/70 ZR17"
+llanta_trasero: "190/55 ZR17"
+freno_delantero: "Doble disco de 320 mm Brembo M50"
+freno_trasero: "Disco de 245 mm"
+consumo_km_l: 18.87
+consumo_nota: "Conversión de 5,3 L/100 km declarados para la homologación Euro 5+; no es una medición colombiana."
+suspension_delantera: "Horquilla invertida Öhlins NIX30 de 43 mm regulable"
+suspension_trasera: "Monoamortiguador Öhlins regulable"
+altura_asiento_mm: 838
+peso_kg: 175
+base_peso: "En orden de marcha sin combustible (ficha internacional)"
+distancia_entre_ejes_mm: 1493
+recorrido_delantero_mm: 120
+recorrido_trasero_mm: 160
+alcance_tecnico: "Datos adicionales de la ficha oficial internacional de la versión indicada; las cifras y el equipamiento de la unidad colombiana pueden diferir. Se conservan los datos locales existentes."
+actualizado: "2026-12-26"
 descripcion: "Streetfighter sin carenado integral, equipada con el V2 de 890 cm³. El catálogo muestra discrepancias en par y peso de la versión S, por lo que no se consignan."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor y potencia identificados"]
@@ -15,4 +36,6 @@ contras: ["Consumo no confirmado"]
 fuentes:
   - nombre: "Ducati — ficha colombiana Streetfighter V2 S"
     url: "https://www.ducaticolombia.co/streetfighter-v2-s/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ww/en/bikes/streetfighter/streetfighter-v2"
 imagen: "/images/motos/ducati-streetfighter-v2-s.png"

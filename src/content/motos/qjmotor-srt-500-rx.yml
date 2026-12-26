@@ -25,12 +25,16 @@ transmision: "Mecánica"
 arranque: "Eléctrico"
 alimentacion: "Inyección Electrónica (EFI)"
 motor: "Refrigeración líquido"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Referencia doble propósito de QJMOTOR, con motor de 449.5 cc, consignada en el catálogo oficial colombiano."
 nota_version: "Referencia anunciada en preventa para la edición 2027 en Colombia. Entregas anunciadas desde marzo de 2027, sujetas a homologación y disponibilidad; no equivale a existencia inmediata."
 pros: ["Inyección Electrónica (EFI)","Mecánica"]
 contras: ["Disponibilidad física y especificaciones finales pendientes de confirmación"]
+precio_cop: 33990000
+precio_nota: "Precio oficial de lista referencial 2027; modelo en preventa, sin descontar bonos."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://qjmotorcolombia.com/es/precios"
   - nombre: "QJMOTOR - ficha oficial colombiana"
     url: "https://qjmotorcolombia.com/es/modelos/srt500rx-328"
 imagen: "/images/motos/qjmotor-srt-500-rx.png"

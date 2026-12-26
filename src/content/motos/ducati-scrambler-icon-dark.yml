@@ -12,7 +12,17 @@ torque_rpm: 7000
 motor: "Bicilíndrico en L, refrigerado por aire"
 alimentacion: "Inyección electrónica"
 transmision: "6 velocidades"
-actualizado: "2026-12-19"
+capacidad_tanque_l: 14.5
+peso_kg: 176
+base_peso: "Con depósito vacío según ficha oficial argentina"
+suspension_delantera: "Horquilla invertida KYB de 41 mm"
+suspension_trasera: "Amortiguador KYB con precarga ajustable"
+recorrido_delantero_mm: 150
+recorrido_trasero_mm: 150
+freno_delantero: "Disco de 330 mm Brembo"
+freno_trasero: "Disco de 245 mm"
+alcance_tecnico: "Datos complementarios de documentación oficial de otro mercado; verificar el año y el equipamiento de la unidad colombiana."
+actualizado: "2026-12-26"
 descripcion: "La Scrambler Icon Dark comparte el bicilíndrico de 803 cm³ de la familia Scrambler. Acabado monocromático y estética minimalista. La potencia se convirtió de kW a hp mecánicos."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Motor bicilíndrico refrigerado por aire","Configuración específica de la versión"]
@@ -20,4 +30,6 @@ contras: ["El catálogo no confirma consumo local ni inventario."]
 fuentes:
   - nombre: "Ducati — ficha colombiana Scrambler Icon Dark"
     url: "https://www.ducaticolombia.co/scrambler/moto/icon-dark/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://www.ducati.com/ar/es/news/ducati-carilo-verano-2026"
 imagen: "/images/motos/ducati-scrambler-icon-dark.png"

@@ -1,0 +1,41 @@
+id: "bmw-r-1300-gs-adventure"
+slug: "bmw-r-1300-gs-adventure"
+marca: "BMW"
+modelo: "R 1300 GS Adventure"
+nombre_completo: "BMW R 1300 GS Adventure"
+tipo: "Doble Propósito"
+anio: 2027
+cilindraje: 1300
+potencia_hp: 143.49
+potencia_rpm: 7750
+torque_nm: 149
+torque_rpm: 6500
+motor: "Bóxer bicilíndrico refrigerado por aire y líquido, ShiftCam"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cardán"
+capacidad_tanque_l: 30
+consumo_km_l: 20.41
+consumo_nota: "Conversión de 4.9 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 269
+base_peso: "En orden de marcha, especificación europea"
+suspension_delantera: "BMW EVO Telelever"
+suspension_trasera: "BMW Paralever con monoamortiguador"
+freno_delantero: "Dos discos de 310 mm"
+freno_trasero: "Disco de 285 mm"
+llanta_delantero: "120/70 R19"
+llanta_trasero: "170/60 R17"
+abs: "BMW Motorrad ABS Pro"
+precio_cop: 138990000
+precio_nota: "Valor publicado para la versión Premium Red Comfort (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados. Alturas de asiento publicadas: 880 mm / 900 mm."
+descripcion: "Variante Adventure de la R 1300 GS, diferenciada por su depósito de 30 litros y mayor peso en orden de marcha."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/adventure/r1300gs-adventure/technicaldata.html"
+imagen: "/images/motos/bmw-r-1300-gs-adventure.png"

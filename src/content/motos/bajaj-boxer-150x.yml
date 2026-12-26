@@ -20,10 +20,14 @@ arranque: "Eléctrico y de pedal"
 suspension_delantera: "Horquilla telescópica hidráulica, 125 mm de recorrido"
 suspension_trasera: "Brazo oscilante con suspensión SNS, 100 mm de recorrido"
 uso_diario: "La 150X lleva una marcha más que la CT100 ES. Si la vas a usar para reparto, pide el costo del kit de arrastre y compara el peso de las dos con la misma base de medición."
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 descripcion: "La Boxer 150X utiliza carburador y caja de cinco marchas. Su tanque de 11 litros admite medio litro más que el de la CT100 ES. El dato por sí solo no permite afirmar cuál llega más lejos."
 pros: []
 contras: []
+precio_cop: 7499000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://grupouma.com/colombia/motos/"
   - nombre: "Grupo UMA Colombia · documentación técnica"
     url: "https://grupouma.com/colombia/motos/boxer/boxer-150x"

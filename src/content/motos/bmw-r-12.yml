@@ -1,0 +1,42 @@
+id: "bmw-r-12"
+slug: "bmw-r-12"
+marca: "BMW"
+modelo: "R 12"
+nombre_completo: "BMW R 12"
+tipo: "Clásica"
+anio: 2027
+cilindraje: 1170
+potencia_hp: 93.87
+potencia_rpm: 6500
+torque_nm: 110
+torque_rpm: 6000
+motor: "Bóxer bicilíndrico de cuatro tiempos"
+alimentacion: "Inyección electrónica"
+combustible: "Gasolina"
+transmision: "6 velocidades, transmisión final por cardán"
+capacidad_tanque_l: 14
+consumo_km_l: 19.61
+consumo_nota: "Conversión de 5,1 L/100 km declarados bajo ciclo WMTC en la documentación europea; no equivale a una prueba local."
+peso_kg: 227
+base_peso: "En orden de marcha, especificación europea"
+altura_asiento_mm: 754
+suspension_delantera: "Horquilla invertida de 45 mm"
+suspension_trasera: "BMW Paralever con monoamortiguador"
+freno_delantero: "Dos discos de 310 mm"
+freno_trasero: "Disco de 265 mm"
+llanta_delantero: "100/90 R19"
+llanta_trasero: "150/80 R16"
+abs: "BMW Motorrad ABS Pro"
+precio_cop: 79990000
+precio_nota: "Valor publicado para la versión Premium (2027) en el catálogo colombiano; puede variar según la configuración."
+nota_version: "Modelo identificado en el catálogo oficial colombiano. Datos técnicos de BMW Motorrad España como referencia de la plataforma; equipamiento colombiano y existencia de unidades no confirmados."
+descripcion: "Clásica de motor bóxer y transmisión por cardán, con asiento bajo de 754 mm en la ficha de referencia."
+pros: []
+contras: []
+actualizado: "2026-12-26"
+fuentes:
+  - nombre: "BMW Motorrad Colombia — catálogo de modelos"
+    url: "https://www.bmw-motorrad.co/modelos-bmw-motorrad?country=CO"
+  - nombre: "BMW Motorrad — datos técnicos (España)"
+    url: "https://www.bmw-motorrad.es/es/models/heritage/r12/technicaldata.html"
+imagen: "/images/motos/bmw-r-12.png"

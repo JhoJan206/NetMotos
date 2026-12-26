@@ -8,13 +8,28 @@ cilindraje: 660
 motor: "Tricilíndrico en línea, refrigeración líquida, DOHC"
 alimentacion: "Inyección electrónica"
 transmision: "6 velocidades"
-potencia_hp: 79.9
-potencia_rpm: 10250
-torque_nm: 64
-torque_rpm: 6250
-actualizado: "2026-12-19"
+potencia_hp: 93.87
+potencia_rpm: 11250
+torque_nm: 68
+torque_rpm: 8250
+capacidad_tanque_l: 14
+llanta_delantero: "120/70 R17"
+llanta_trasero: "180/55 R17"
+suspension_delantera: "Horquilla invertida Showa de 41 mm"
+suspension_trasera: "Amortiguador Showa regulable en precarga y extensión"
+freno_delantero: "Doble disco 310 mm Nissin"
+freno_trasero: "Disco 255 mm"
+abs: "ABS optimizado para curvas"
+compresion: "12:1"
+peso_kg: 195
+base_peso: "En orden de marcha, ficha colombiana"
+altura_asiento_mm: 810
+distancia_entre_ejes_mm: 1402
+recorrido_delantero_mm: 120
+recorrido_trasero_mm: 130
+actualizado: "2026-12-26"
 descripcion: "Naked tricilíndrica con diseño retro moderno, en la configuración publicada por Triumph Colombia."
-nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
+nota_version: "Se utilizan las especificaciones de la generación actual del catálogo colombiano (70 kW). La imagen es referencial; no acredita el año de una unidad."
 pros: ["Datos de motor publicados en Colombia"]
 contras: ["Consumo local no confirmado"]
 fuentes:

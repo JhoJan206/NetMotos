@@ -1680,3 +1680,5 @@ a.tag {
   font-weight: 600;
   font-size: 0.9rem;
 }
+
+@media (min-width: 769px) and (max-width: 1010px){.nav-menu{gap:2px}.nav-menu a{padding:8px 8px;font-size:.82rem}.navbar-brand{flex-shrink:0}}

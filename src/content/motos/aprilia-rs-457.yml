@@ -20,12 +20,16 @@ freno_delantero: "Disco 320 mm"
 freno_trasero: "Disco 220 mm"
 suspension_delantera: "Invertida 41 mm, precarga ajustable"
 suspension_trasera: "Monoshock de precarga ajustable"
-actualizado: "2026-12-19"
+actualizado: "2026-12-26"
 descripcion: "Deportiva carenada de 457 cm³ con chasis de aluminio. Se emplea el folleto colombiano porque la tabla de la página contiene datos de otro modelo."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["ABS de dos canales","Datos corroborados en folleto específico"]
 contras: ["La página comercial contiene una tabla inconsistente"]
+precio_cop: 38490000
+precio_nota: "Precio de referencia publicado en Colombia, consultado el 26 de diciembre de 2026. No acredita existencia de unidades."
 fuentes:
+  - nombre: "Catálogo oficial colombiano — precio de referencia"
+    url: "https://aprilia-colombia.com/"
   - nombre: "Aprilia — ficha colombiana RS 457"
     url: "https://aprilia-colombia.com/wp-content/uploads/2024/11/BROCHURE-RS457-2025-LOS-COCHES-APRILIA.pdf"
 imagen: "/images/motos/aprilia-rs-457.png"

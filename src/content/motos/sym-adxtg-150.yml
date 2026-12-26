@@ -11,12 +11,24 @@ motor: "Refrigeración líquida"
 transmision: "Automática"
 abs: "Bosch en ambas ruedas"
 suspension_trasera: "Monoamortiguador"
-actualizado: "2026-12-19"
+potencia_hp: 14.5
+potencia_rpm: 7500
+torque_nm: 14.5
+torque_rpm: 6000
+freno_delantero: "Disco 260 mm con ABS"
+freno_trasero: "Disco 233 mm con ABS"
+peso_kg: 130
+base_peso: "En seco; tolerancia declarada ±6 kg"
+capacidad_tanque_l: 15
+compresion: "10,5:1"
+actualizado: "2026-12-26"
 descripcion: "La ADXTG 150 utiliza transmisión automática y frenos ABS en las dos ruedas. La ficha local no publica una cifra de potencia en su texto."
 nota_version: "Referencia del catálogo colombiano. Los valores de cilindrada y peso se conservan tal como aparecen en la documentación local; el stock por ciudad no se publica en tiempo real."
 pros: []
 contras: []
 fuentes:
+  - nombre: "Ficha técnica oficial Colombia"
+    url: "https://symcolombia.co/wp-content/uploads/FICHA-ADX150.pdf#page=1"
   - nombre: "SYM — ficha colombiana ADXTG 150"
     url: "https://symcolombia.co/producto/adxtg-150/"
 imagen: "/images/motos/sym-adxtg-150.webp"

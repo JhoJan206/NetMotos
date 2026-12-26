@@ -11,7 +11,27 @@ potencia_rpm: 8000
 torque_nm: 37.5
 torque_rpm: 6500
 alimentacion: "Inyección electrónica"
-actualizado: "2026-12-19"
+transmision: "6 marchas, cadena"
+combustible: "Gasolina"
+capacidad_tanque_l: 13
+base_peso: "En orden de marcha"
+abs: "ABS en ambas ruedas"
+consumo_km_l: 28.57
+consumo_nota: "Conversión del dato oficial europeo de 3,5 L/100 km; no corresponde a una prueba colombiana."
+peso_kg: 179
+altura_asiento_mm: 835
+distancia_entre_ejes_mm: 1418
+llanta_delantero: "100/90-19"
+llanta_trasero: "140/80-17"
+suspension_delantera: "Horquilla invertida de 43 mm"
+suspension_trasera: "Monoamortiguador a gas con precarga regulable"
+recorrido_delantero_mm: 150
+recorrido_trasero_mm: 150
+freno_delantero: "Disco de 320 mm, pinza radial de cuatro pistones"
+freno_trasero: "Disco de 230 mm"
+alcance_tecnico: "Las medidas y componentes fueron cotejados con la ficha de Triumph Colombia. Cuando se incluye consumo homologado europeo se identifica por separado; no equivale a una medición local."
+compresion: "12:1"
+actualizado: "2026-12-26"
 descripcion: "Estética scrambler y configuración diferenciada de la Speed 400. Ambas referencias comparten cilindrada y cifras de motor."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]
@@ -19,4 +39,6 @@ contras: ["Consumo local no confirmado"]
 fuentes:
   - nombre: "Triumph — ficha colombiana Scrambler 400 X"
     url: "https://triumphcolombia.com/motos/modern-classics/scrambler-400x/"
+  - nombre: "Ficha técnica oficial internacional (datos complementarios)"
+    url: "https://es.triumphmotorcycles.com/motorcycles/classic/scrambler-400-x/specification"
 imagen: "/images/motos/triumph-scrambler-400-x.webp"

@@ -12,7 +12,21 @@ potencia_rpm: 7000
 torque_nm: 110
 torque_rpm: 4250
 transmision: "6 velocidades"
-actualizado: "2026-12-19"
+compresion: "11:1"
+capacidad_tanque_l: 15
+peso_kg: 228
+base_peso: "En orden de marcha"
+altura_asiento_mm: 820
+distancia_entre_ejes_mm: 1525
+llanta_delantero: "90/90-21"
+llanta_trasero: "150/70 R17"
+suspension_delantera: "Horquilla invertida Marzocchi"
+recorrido_delantero_mm: 170
+suspension_trasera: "Dos amortiguadores Marzocchi con precarga regulable"
+freno_delantero: "Doble disco 310 mm Nissin"
+freno_trasero: "Disco 255 mm Nissin"
+abs: "ABS"
+actualizado: "2026-12-26"
 descripcion: "Modelo de la familia Scrambler 1200 con escape lateral elevado, identificado por la X en la ficha local."
 nota_version: "Referencia publicada en el catálogo colombiano; la existencia de unidades específicas no se verifica en tiempo real."
 pros: ["Datos de motor publicados en Colombia"]

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
+import SocialLinks from '../components/SocialLinks.astro'
 import MotoCard from '../components/MotoCard.astro'
 import BlogCard from '../components/BlogCard.astro'
 import { getCollection } from 'astro:content'
@@ -22,7 +23,7 @@ const destacadas = idsDestacadas
   <section class="portada">
     <div class="container apertura">
       <div class="apertura-copy">
-        <h1>¿Qué moto encaja en tu día a día?</h1>
+        <h1>El universo de las motos en Colombia.</h1>
         <p>Compara el precio, el tamaño y el equipo de {motos.length} motos en Colombia. Lleva tus dos favoritas al comparador y calcula cuánto te costaría recorrer tu ruta.</p>
         <form class="portada-buscar" action="/fichas-tecnicas" method="get" role="search">
           <label for="buscar-portada">Encuentra una moto</label>
@@ -64,6 +65,7 @@ const destacadas = idsDestacadas
     </div>
   </section>
 
+  <section class="container section"><div class="social-home"><div><h2>NetMotos en redes</h2><p>Noticias del sector, explicaciones de fichas y novedades del catálogo en formato corto.</p></div><SocialLinks /><a class="social-home-link" href="/redes">Todos los canales y novedades</a></div></section>
   <section class="container section">
     <div class="section-title">
       <h2>Herramientas</h2>
@@ -118,7 +120,8 @@ const destacadas = idsDestacadas
 </BaseLayout>
 
 <style>
-  .portada {padding:calc(var(--nav-height) + 3rem) 0 2.4rem;background:#112638;color:#eef4f5}
+  .social-home{background:linear-gradient(125deg,#152a41,#294b70);color:white;border-radius:16px;padding:clamp(1.2rem,3vw,2rem);display:grid;gap:1rem;grid-template-columns:1fr auto;align-items:center}.social-home h2{color:white}.social-home p{color:#d9e4ef;margin-top:.45rem}.social-home-link{color:#fff;text-decoration:underline;font-weight:600;grid-column:1/-1}.social-home-link:hover{color:#fff}@media(max-width:760px){.social-home{grid-template-columns:1fr}}
+  .portada {padding:calc(var(--nav-height) + 3rem) 0 2.4rem;background:radial-gradient(ellipse at 75% 12%,#294b70 0%,#182f48 45%,#112638 100%);color:#eef4f5}
   .apertura {display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:stretch}
   .apertura-copy {align-self:center;padding:1rem 0}
   .apertura h1 {color:white;font-size:clamp(2.6rem,4.7vw,4.4rem);line-height:1.02;letter-spacing:-.052em;max-width:15ch}
@@ -130,7 +133,7 @@ const destacadas = idsDestacadas
   .accesos {margin-top:1rem;display:flex;flex-wrap:wrap;gap:1.5rem}
   .accesos a,.portada-foto {color:white}
   .accesos a {text-decoration:underline;text-underline-offset:.25em}
-  .portada-foto {min-height:290px;position:relative;overflow:hidden;border-radius:.75rem;isolation:isolate;background:#33534b}
+  .portada-foto {min-height:290px;position:relative;overflow:hidden;border-radius:16px;isolation:isolate;background:#33534b;box-shadow:0 12px 32px #080f1d40}
   .portada-foto img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
   .portada-foto::before {content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(5,18,28,.95));z-index:-1}
   .portada-foto span {position:absolute;inset:auto 1.4rem 1.3rem;color:white;font-size:.9rem}
@@ -138,5 +141,5 @@ const destacadas = idsDestacadas
   .colecciones {border-bottom:1px solid #cfdae0;background:white}
   .colecciones div {display:flex;flex-wrap:wrap;align-items:center;gap:.65rem 1.45rem;padding-block:1.1rem}
   .colecciones a {color:#9e1927;font-weight:600}
-  @media(max-width:760px){.portada {padding:calc(var(--nav-height) + 1.3rem) 0 1.2rem}.apertura{grid-template-columns:1fr;gap:1.1rem}.apertura-copy{padding:0}.portada-foto{min-height:190px}.colecciones div{gap:.5rem .9rem}.apertura h1{font-size:2.85rem}}
+  @media(max-width:760px){.portada {padding:calc(var(--nav-height) + 1.3rem) 0 1.2rem}.apertura{grid-template-columns:1fr;gap:1.1rem}.apertura-copy{padding:0}.portada-foto{min-height:190px}.colecciones div{gap:.5rem .9rem}.apertura h1{font-size:clamp(2.2rem,8vw,2.85rem)}}
 </style>
